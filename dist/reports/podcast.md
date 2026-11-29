@@ -1,6 +1,6 @@
 # 播客源检测报告
 
-生成时间: 2026-11-28T01:59:30.390Z
+生成时间: 2026-11-29T00:39:02.617Z
 
 活跃规则: 仅保留最近 1 个月内有音频条目更新的 RSS/Atom 源。
 
@@ -43,7 +43,7 @@
    ```text
    https://bowuzhi.fm/feed/audio.xml
    ```
-   错误: This operation was aborted
+   错误: fetch failed
 
 6. 太医来了
    地址:
@@ -199,89 +199,89 @@
    ```
    错误: not RSS/Atom XML
 
-28. Talk三联
-   地址:
-   ```text
-   https://www.ximalaya.com/album/55884537.xml
-   ```
-   错误: This operation was aborted
-
-29. 过刊
+28. 过刊
    地址:
    ```text
    https://www.ximalaya.com/album/36470328.xml
    ```
    错误: not updated in last month, latest audio update 2026-10-27T13:39:51.000Z
 
-30. 普通读者
+29. 普通读者
    地址:
    ```text
    https://anchor.fm/s/3bd8896c/podcast/rss
    ```
    错误: not updated in last month, latest audio update 2026-10-17T15:18:22.000Z
 
-31. 例外状态 State of Exception
+30. 例外状态 State of Exception
    地址:
    ```text
    https://anchor.fm/s/5d9c1a28/podcast/rss
    ```
    错误: not updated in last month, latest audio update 2026-10-27T03:16:53.000Z
 
-32. 蜜獾吃书
+31. 蜜獾吃书
    地址:
    ```text
    https://www.ximalaya.com/album/64689453.xml
    ```
    错误: not updated in last month, latest audio update 2026-07-11T11:59:09.000Z
 
-33. 漂浮绿洲 Floating Oasis
+32. 漂浮绿洲 Floating Oasis
    地址:
    ```text
    https://anchor.fm/s/e60787d0/podcast/rss
    ```
    错误: not RSS/Atom XML
 
-34. 好青年荼毒室
+33. 好青年荼毒室
    地址:
    ```text
    https://anchor.fm/s/3f94b8a0/podcast/rss
    ```
    错误: not updated in last month, latest audio update 2026-08-25T23:03:00.000Z
 
-35. 互不联网
+34. 互不联网
    地址:
    ```text
    https://www.ximalaya.com/album/77112790.xml
    ```
    错误: not updated in last month, latest audio update 2026-08-26T07:45:02.000Z
 
-36. 姬羊同笼（新）
+35. 姬羊同笼（新）
    地址:
    ```text
    https://sheepchick.typlog.io/feed/audio.xml
    ```
    错误: not updated in last month, latest audio update 2026-08-09T23:55:00.000Z
 
-37. 当户织-木兰的播客
+36. 当户织-木兰的播客
    地址:
    ```text
    https://www.ximalaya.com/album/69138237.xml
    ```
    错误: not updated in last month, latest audio update 2026-10-25T10:26:00.000Z
 
-38. 上海80后故事
+37. 上海80后故事
    地址:
    ```text
    http://www.ximalaya.com/album/15702148.xml
    ```
    错误: not updated in last month, latest audio update 2026-10-27T08:46:52.000Z
 
-39. 无人知晓
+38. 无人知晓
    地址:
    ```text
    https://feed.xyzfm.space/ypn9dydpbxpc
    ```
    错误: not RSS/Atom XML
+
+39. 范特西码后炮
+   地址:
+   ```text
+   https://anchor.fm/s/6ade80f4/podcast/rss
+   ```
+   错误: not updated in last month, latest audio update 2026-10-28T06:59:46.000Z
 
 40. 这刺聊点啥
    地址:
