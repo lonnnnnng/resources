@@ -5,7 +5,6 @@
 1分钟推理,https://rscdn.ajmide.com/r_3183/nglive_3183.m3u8
 500 Çin Altın Şarkısı,http://ls.qingting.fm/live/3412131.m3u8?bitrate=64
 50首经典古典音乐,https://lhttp-hw.qtfm.cn/live/5022308/64k.mp3
-80后音悦台,https://live.ximalaya.com/radio-first-page-app/live/2684/64.m3u8?transcode=ts
 80后音悦台·河南网络电台,https://play-radio-stream3.hndt.com/now/SFZeH2cb/chunklist.m3u8
 891线上音乐台,https://live.fm891.net/96k.aac
 891线上音乐台 高清,https://live.fm891.net/192k.aac
@@ -13,13 +12,10 @@
 947爱乐厅·中国现场,https://rscdn.ajmide.com/r_3829/nglive_3829.m3u8
 947爱乐厅·欧洲现场,https://rscdn.ajmide.com/r_3830/nglive_3830.m3u8
 A Radio for OST,https://hkradio.myaddr.io/listen/a_radio_for_ost/radio.aac
-AikosRadio,https://stream.zeno.fm/7tlyb215x5xtv
-AKB48 Lover,https://stream.zeno.fm/paxe8r07y98uv
 Alxa Chinese Radio,http://lhttp.qingting.fm/live/5022521/64k.mp3
 Alxa Mongolian Radio,http://lhttp.qingting.fm/live/5022555/64k.mp3
 ANISON.FM,https://anison.fm/anison.m3u
 Anison动漫音乐台,http://pool.anison.fm:9000/AniSonFM(320)?
-Asia Extreme FM,https://stream.zeno.fm/v4a0afms4awvv
 AsiaFM HD音乐台【HTTPS】,https://lhttp.qtfm.cn/live/15318341/64k.mp3
 AsiaFM HD音樂臺,http://asiafm.hk:8000/asiahd
 AsiaFM 亚洲热歌台【2023.10.17】,http://hot.asiafm.net:8000/asiafm
@@ -35,8 +31,6 @@ Big B Radio - Cpop,https://antares.dribbcast.com/proxy/cpop?mp=/s
 Big B Radio亚洲音乐台,https://antares.dribbcast.com/proxy/apop?mp=/s
 BIG BIG MIX – 乐享音乐 标清,https://lhttp-hw.qtfm.cn/live/4913/64k.mp3
 Bridge Radio - BEATS E.D.M.,https://das-edge14-live365-dal02.cdnstream.com/a19203_2
-Bridge Radio - BEATS E.D.M. （2）,https://streaming.live365.com/a19203_2
-Bridge Radio - HOT MIX UNCENSORED,https://streaming.live365.com/a36860
 Bridge Radio - 华语 HITS,https://das-edge11-live365-dal03.cdnstream.com/a57743_2
 Bridge Radio - 华语 HITS （2）,https://das-edge14-live365-dal02.cdnstream.com/a57743_2
 BRTV京津冀之声,https://brtv-radiolive.rbc.cn/alive/fm1006.m3u8
@@ -109,7 +103,6 @@ CNR-16 中国乡村之声,http://satellitepull.cnr.cn/live/wxxczs/playlist.m3u8?
 CNR-17 قازاقشا راديو,http://satellitepull.cnr.cn/live/wxhygb/playlist.m3u8?wsSession=5047841c34cc76f1a161d1fe-174726561703025&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
 CNR-2 经济之声,https://satellitepull.cnr.cn/live/wxjjzs/playlist.m3u8?wsSession=5849bb6c90cf7fc1a7e3eae9-174908108209742&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3
 CNR-3,https://ngcdn001.cnr.cn/live/jjzs/index.m3u8
-CNR-3 音乐之声,http://antiserver.kuwo.cn/anti.s?rid=MUSIC_190038250&response=res&format=mp3|aac&type=convert_url&br=128kmp3&agent=iPhone&callback=getlink&jpcallback=getlink.mp3
 CNR-3 音乐之声,https://satellitepull.cnr.cn/live/wxyyzs/playlist.m3u8?wsSession=28e11e3debee46427a9d53dc-174908117055114&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3
 CNR-3 音乐之声,https://ngcdn001.cnr.cn/live/yyzs/index.m3u8
 CNR-4 经典音乐广播,http://satellitepull.cnr.cn/live/wxdszs/playlist.m3u8?wsSession=d8a4b41c6557ba30cfeebcdb-174709298057895&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
@@ -275,7 +268,6 @@ Supreme Master TV,https://radio.suprememastertv.com/128K
 彰化花園廣播電台,http://test.taiwan-radio.tw:8000/CH.FM88.7
 彰化關懷電台,http://test.taiwan-radio.tw:8000/CH.FM91.1
 彰化靉友廣播電台 FM97.3,http://43.254.16.40:8000/CH.FM97.3
-快樂聯播網,https://happyradio.com.tw/live
 新客家廣播電台,http://live.fm935newhakka.com.tw:5006/live
 新竹之音,http://test.taiwan-radio.tw:8000/HC.FM97.9
 新竹勞工之聲,http://202.39.43.67:1935/live/RA000101/chunklist.m3u8
@@ -402,7 +394,6 @@ Bat Sound Good News Broadcast,https://live.xmcdn.com/live/1428/64.m3u8
 Bayannaoer Comprehensive Broadcasting 107.0,http://live.xmcdn.com/live/2598/64.m3u8
 Bayannaoer Traffic Radio 95.8,http://live.xmcdn.com/live/1096/64.m3u8
 Bayingoleng Traffic Radio 107.7,https://lhttp.qingting.fm/live/5022104/64k.mp3
-Bayuquan Comprehensive News Broadcast,http://live.xmcdn.com/live/2733/64.m3u8
 Bazhong Comprehensive Broadcasting 88.5,https://lhttp.qtfm.cn/live/20210239/64k.mp3
 Bazhong Transportation and Tourism Broadcasting 94.0/88.5,https://lhttp.qtfm.cn/live/20209340/64k.mp3
 Bazhou People's Broadcasting Station 930,http://lhttp.qingting.fm/live/20211658/64k.mp3
@@ -548,6 +539,7 @@ Dingtao People's Broadcasting Station,http://lhttp.qingting.fm/live/20211680/64k
 Dingzhou People's Broadcasting Station,http://lhttp.qingting.fm/live/20211638/64k.mp3
 DLR-1 Dalian News Broadcasting 882/103.3,https://live.xmcdn.com/live/2732/64.m3u8
 DLR-3 Dalian Sports Broadcasting 105.7,https://lhttp.qingting.fm/live/1085/64k.mp3
+Donggang Radio Comprehensive Broadcasting,http://lhttp.qingting.fm/live/5022186/64k.mp3
 Dongying Comprehensive Broadcasting 105.3,http://lhttp.qingting.fm/live/20144/64k.mp3
 Dongying Life Broadcasting,http://lhttp.qingting.fm/live/20211580/64k.mp3
 Dongying Traffic Music Broadcasting,http://lhttp.qingting.fm/live/20142/64k.mp3
@@ -586,7 +578,6 @@ Gensokyo Radio,https://stream.gensokyoradio.net/1/
 Golden State Broadcasting,https://lhttp.qingting.fm/live/15318307/64k.mp3
 Gongyi Comprehensive Broadcasting 98.2,https://lhttp.qingting.fm/live/5022551/64k.mp3
 Gongzhuling Traffic Sound 89.2,https://lhttp.qingting.fm/live/20212386/64k.mp3
-Guang'an Traffic and Tourism Broadcasting 101.2,http://live1.gatv.com.cn:85/live/LYJT.m3u8
 Guangdong City Voice 103.6,http://satellitepull.cnr.cn/live/wxgdcszs/playlist.m3u8
 Guangdong Cultural and Sports Broadcasting 107.7,http://satellitepull.cnr.cn/live/wxgdwtgb/playlist.m3u8
 Guangdong News Broadcasting 91.4/648,http://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8
@@ -692,6 +683,8 @@ Hengshui Comprehensive Broadcasting,https://live.xmcdn.com/live/2763/64.m3u8
 Hengyang Comprehensive Broadcasting,https://live.xmcdn.com/live/1185/64.m3u8
 Hengyang Transportation Economic Broadcasting 101.8,https://lhttp.qtfm.cn/live/15318385/64k.mp3
 Heshan People's Broadcasting Station 104.7,http://ls.qingting.fm/live/1286.m3u8
+Hohhot Comprehensive Broadcasting 92.9,https://lhttp.qingting.fm/live/5021543/64k.mp3
+Hohhot Traffic Broadcasting 107.4,https://lhttp.qingting.fm/live/5021545/64k.mp3
 Hopei Travel Radio,http://ls.qingting.fm/live/1651.m3u8
 Hotse Music Radio,http://live.hznet.tv:1935/live/live918/32K/tzwj_video.m3u8
 Hotse News Radio,http://live.hznet.tv:1935/live/live875/32K/tzwj_video.m3u8
@@ -788,8 +781,6 @@ Jincheng Comprehensive Broadcasting 107.2,https://lhttp.qtfm.cn/live/1188/64k.mp
 Jincheng Traffic Broadcasting 93.5,https://lhttp.qtfm.cn/live/1189/64k.mp3
 Jingyang People's Broadcasting Station,http://live.xmcdn.com/live/2604/64.m3u8
 Jinjiang People's Broadcasting Station,http://stream.jinjiang.tv/2/sd/live.m3u8
-Jingmen Comprehensive Broadcasting 89.7/1161,http://stream.jmtv.com.cn/aac_xwzhpl/playlist.m3u8
-Jingmen Traffic Music Broadcasting 105.7,http://stream.jmtv.com.cn/aac_jtyypl/playlist.m3u8
 Jingzhou Comprehensive Broadcasting,https://lhttp.qtfm.cn/live/20500011/64k.mp3
 Jinhu Comprehensive Broadcasting,https://lhttp.qingting.fm/live/15318464/64k.mp3
 Jining Comprehensive Broadcasting 101.8,https://lhttp.qtfm.cn/live/4901/64k.mp3
@@ -904,11 +895,8 @@ Luoyang Music Broadcasting 106.5,https://live.xmcdn.com/live/493/64.m3u8
 Luoyang Traffic Broadcasting 92.7,https://live.xmcdn.com/live/492/64.m3u8
 Luquan People's Broadcasting Station 99.9,http://lhttp.qingting.fm/live/20211668/64k.mp3
 Luzhou Agricultural Economic Life Broadcasting,http://lhttp.qingting.fm/live/5021565/64k.mp3
-Luzhou Agricultural Economic Life Broadcasting,http://live.cms.luzhoubs.com/audio/s10001-fm1038/index.m3u8
 Luzhou Comprehensive Broadcasting,http://lhttp.qingting.fm/live/5021557/64k.mp3
-Luzhou Comprehensive Broadcasting,http://live.cms.luzhoubs.com/audio/s10001-fm970/index.m3u8
 Luzhou Traffic Music Broadcasting 104.6,http://lhttp.qingting.fm/live/5021559/64k.mp3
-Luzhou Traffic Music Broadcasting 104.6,http://live.cms.luzhoubs.com/audio/s10001-fm1046/index.m3u8
 Maitreya People's Broadcasting Station,https://lhttp.qingting.fm/live/5022531/64k.mp3
 Maoming Comprehensive Broadcasting 101.1,http://lhttp.qingting.fm/live/20500088/64k.mp3
 Meihekou People's Broadcasting Station,https://lhttp.qtfm.cn/live/20500115/64k.mp3
@@ -959,7 +947,6 @@ Panjin Traffic Art Broadcast 91.4,http://live.xmcdn.com/live/350/64.m3u8
 Panshan People's Broadcasting Station,https://live.xmcdn.com/live/1069/64.m3u8
 Peony River News Radio 684/100.7,http://lhttp.qingting.fm/live/5022434/64k.mp3
 Peony River Traffic Radio 98.2,http://lhttp.qingting.fm/live/5022354/64k.mp3
-Pingding County Classic Pop 1011,https://lhttp.qingting.fm/live/5022407/64k.mp3
 Pingxiang Traffic Art Broadcast 99.3,https://lhttp.qtfm.cn/live/5022409/64k.mp3
 Pizhou People's Broadcasting Station,http://lhttp.qingting.fm/live/2809/64k.mp3
 Public Security County Comprehensive Broadcasting,https://lhttp.qtfm.cn/live/5063/64k.mp3
@@ -986,6 +973,7 @@ Qinghai News Comprehensive Broadcasting,http://satellitepull.cnr.cn/live/wx32qhw
 Qinghai Tibetan Radio,http://satellitepull.cnr.cn/live/wx32qhzygb/playlist.m3u8
 Qinghai Traffic Music Broadcasting 97.2,http://satellitepull.cnr.cn/live/wx32qhjtyygb/playlist.m3u8
 Qingyuan Comprehensive Broadcasting 88.7,http://lhttp.qingting.fm/live/15318668/64k.mp3
+Qingyuan People's Broadcasting Station,http://lhttp.qingting.fm/live/5021803/64k.mp3
 Qinhuangdao Sports Music Radio 97.3,https://live.xmcdn.com/live/522/64.m3u8
 Qinhuangdao Tourism Economic Broadcasting 97.3,https://live.xmcdn.com/live/1122/64.m3u8
 Qinhuangdao Traffic Radio 100.4,https://live.xmcdn.com/live/523/64.m3u8
@@ -1097,6 +1085,7 @@ Suyu People's Broadcasting Station 106.3,https://lhttp.qingting.fm/live/5005/64k
 Suzhou Children's Broadcasting,http://lhttp.qingting.fm/live/2807/64k.mp3
 Suzhou Comprehensive Broadcasting 100.8,https://lhttp.qtfm.cn/live/5022399/64k.mp3
 Suzhou Life Broadcasting 96.5,http://lhttp.qingting.fm/live/2801/64k.mp3
+Suzhou Literature and Art Broadcasting,https://lhttp.qtfm.cn/live/5022400/64k.mp3
 Suzhou News Broadcast 91.1,http://lhttp.qingting.fm/live/2808/64k.mp3
 Suzhou Opera Broadcasting,http://lhttp.qingting.fm/live/20211622/64k.mp3
 Suzhou People's Broadcasting Station 106.6,https://lhttp.qingting.fm/live/15318602/64k.mp3
@@ -1363,6 +1352,7 @@ Zhejiang Minsheng Information Broadcasting 99.6,http://satellitepull.cnr.cn/live
 Zhejiang Music Broadcasting 96.8,http://satellitepull.cnr.cn/live/wxzj968/playlist.m3u8
 Zhejiang Satellite TV Sound,http://satellitepull.cnr.cn/live/wxzjws/playlist.m3u8
 Zhejiang Traffic Voice 93.0,http://satellitepull.cnr.cn/live/wxzjjtgb/playlist.m3u8
+Zhengyang Comprehensive Radio Station 96.1,https://lhttp.qtfm.cn/live/20212397/64k.mp3
 Zhengzhou People's Broadcasting Station Classic Music,https://lhttp.qingting.fm/live/1223/64k.mp3
 Zhengzhou People's Broadcasting Station Culture and Entertainment Broadcasting,http://lhttp.qingting.fm/live/1222/64k.mp3
 Zhengzhou People's Broadcasting Station Economic Broadcasting 93.1,http://lhttp.qingting.fm/live/1221/64k.mp3
@@ -1381,6 +1371,7 @@ Zhongshan Comprehensive Broadcasting 967,https://lhttp.qingting.fm/live/1277/64k
 Zhongshan Environmental Protection Tourism Voice Happy 88.8,https://lhttp.qingting.fm/live/1278/64k.mp3
 Zhoushan Comprehensive Broadcasting 99.8,https://live.xmcdn.com/live/683/64.m3u8
 Zhoushan Economic Broadcasting 97.0,https://live.xmcdn.com/live/684/64.m3u8
+Zhuanghe People's Broadcasting Station 97.0,http://lhttp.qingting.fm/live/5022473/64k.mp3
 Zhuhai Pioneer 95.1,http://lhttp.qingting.fm/live/1274/64k.mp3
 Zhuhai Transportation 87.5,http://lhttp.qingting.fm/live/1275/64k.mp3
 Zhuji People's Broadcasting Station,http://lhttp.qingting.fm/live/5022482/64k.mp3
@@ -1436,7 +1427,6 @@ Police Radio National Public Security and Traffic Network,http://stream.pbs.gov.
 Police Radio Taichung Station,http://stream.pbs.gov.tw:1935/live/TCS/playlist.m3u8
 Police Radio Taipei Station 94.3,http://stream.pbs.gov.tw:1935/live/TPS/playlist.m3u8
 FuDa Voice Internship Radio,http://140.136.115.115:8000/fjuvoice885.mp3
-UFO Network 92.1,http://n05a-eu.rcs.revma.com/4yevzvbeewzuv.m4a?1616990709=&rj-tok=AAABfdqxI7cAD9NeeVarQoQ0NQ&rj-ttl=5
 https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8?wsSession=99789a08add4ecdbfe9421e3-173752435390509&wsIPSercert=74983ed8210fffe44d53c2a258bb9a5d,https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8?wsSession=99789a08add4ecdbfe9421e3-173752435390509&wsIPSercert=74983ed8210fffe44d53c2a258bb9a5d
 RTHK Radio-1,http://stm.rthk.hk/radio1
 RTHK Radio-2,http://stm.rthk.hk/radio2
