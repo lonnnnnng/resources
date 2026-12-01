@@ -1,6 +1,6 @@
 # 播客源检测报告
 
-生成时间: 2026-11-30T01:20:47.388Z
+生成时间: 2026-12-01T08:57:12.443Z
 
 活跃规则: 仅保留最近 1 个月内有音频条目更新的 RSS/Atom 源。
 
@@ -190,7 +190,7 @@
    ```text
    http://rss.lizhi.fm/rss/1063597.xml
    ```
-   错误: not updated in last month, latest audio update 2026-05-11T04:28:21.000Z
+   错误: This operation was aborted
 
 27. 同SC倾下偈｜粤语播客
    地址:

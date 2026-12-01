@@ -1,17 +1,17 @@
 # 电视直播源检测报告
 
-生成时间: 2026-11-30T01:20:47.388Z
+生成时间: 2026-12-01T08:57:12.443Z
 
 测速: 已开启，按实测分片下载速度降序择优（每频道取最快 N 条）
 
-已测速: 197/219 可用条目
+已测速: 192/212 可用条目
 
-速度中位数: 335 KB/s，最快: 11.2 MB/s
+速度中位数: 386 KB/s，最快: 13.3 MB/s
 
 总数: 379
-可用: 219
-失败: 37
-跳过: 123
+可用: 212
+失败: 62
+跳过: 105
 
 ## 失败项
 
@@ -20,21 +20,21 @@
    ```text
    http://8.138.7.223/tv/btime.php?id=bjws4k
    ```
-   错误: HTTP 403
+   错误: This operation was aborted
 
 2. 湖南卫视
    地址:
    ```text
    http://8.138.7.223/tv/api.php?id=hnws4k
    ```
-   错误: This operation was aborted
+   错误: fetch failed
 
-3. 河北卫视
+3. 江苏卫视
    地址:
    ```text
-   http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+   http://8.138.7.223/tv/jsws4k.php
    ```
-   错误: fetch failed
+   错误: This operation was aborted
 
 4. 浙江卫视
    地址:
@@ -146,7 +146,7 @@
    ```text
    http://8.138.7.223/tv/1905.php?id=LIVE3YPYZ30E7V1R0
    ```
-   错误: HTTP 423
+   错误: This operation was aborted
 
 20. 河南卫视
    地址:
@@ -160,7 +160,7 @@
    ```text
    http://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=2510710360&k=3d44740039027301acf8341d7361ab59
    ```
-   错误: fetch failed
+   错误: HTTP 403
 
 22. 东南卫视
    地址:
@@ -172,170 +172,345 @@
 23. CCTV-3
    地址:
    ```text
-   http://183.223.157.33:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+   http://222.89.19.13:808/hls/3/index.m3u8
    ```
    错误: This operation was aborted
 
-24. CCTV-5
+24. CCTV-4
+   地址:
+   ```text
+   http://222.89.19.13:808/hls/4/index.m3u8
+   ```
+   错误: This operation was aborted
+
+25. CCTV-5
    地址:
    ```text
    http://110.72.84.64:808/hls/14/index.m3u8
    ```
    错误: This operation was aborted
 
-25. CCTV-13
+26. CCTV-6
+   地址:
+   ```text
+   http://222.89.19.13:808/hls/6/index.m3u8
+   ```
+   错误: This operation was aborted
+
+27. CCTV-8
+   地址:
+   ```text
+   http://101.66.195.24:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+28. CCTV-9
+   地址:
+   ```text
+   https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=ce32845c9e729d647e73f4c3dd944c3c
+   ```
+   错误: This operation was aborted
+
+29. CCTV-9
+   地址:
+   ```text
+   https://v4-e6b1c5baf4e240fe63adbf68dda23435.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2102cf321f6e997ac06463e1dc22849f
+   ```
+   错误: This operation was aborted
+
+30. CCTV-10
+   地址:
+   ```text
+   http://101.66.195.24:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+31. CCTV-11
+   地址:
+   ```text
+   http://101.66.195.24:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+32. CCTV-13
    地址:
    ```text
    https://event.pull.hebtv.com/jishi/cp1.m3u8
    ```
    错误: fetch failed
 
-26. CCTV-14
+33. CCTV-15
    地址:
    ```text
-   https://event.pull.hebtv.com/jishi/cp2.m3u8
+   http://101.66.199.74:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
    ```
-   错误: fetch failed
+   错误: This operation was aborted
 
-27. 天津卫视
+34. CCTV-15
+   地址:
+   ```text
+   http://101.66.195.24:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+35. 天津卫视
    地址:
    ```text
    http://110.72.84.47:808/hls/1009/index.m3u8
    ```
    错误: This operation was aborted
 
-28. 天津卫视
+36. 天津卫视
    地址:
    ```text
    http://110.72.84.64:808/hls/20/index.m3u8
    ```
    错误: This operation was aborted
 
-29. 天津卫视
+37. 天津卫视
    地址:
    ```text
    http://110.72.84.47:808/hls/20/index.m3u8
    ```
    错误: This operation was aborted
 
-30. 河南卫视
+38. 江苏卫视
+   地址:
+   ```text
+   http://183.223.157.33:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+   ```
+   错误: This operation was aborted
+
+39. 河北卫视
+   地址:
+   ```text
+   http://222.89.19.13:808/hls/42/index.m3u8
+   ```
+   错误: This operation was aborted
+
+40. 河南卫视
+   地址:
+   ```text
+   http://101.66.195.24:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+41. 河南卫视
    地址:
    ```text
    http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=157ac08abbc58a96eec5df99a77f84b0&wsTime=1795982602
    ```
    错误: HTTP 403
 
-31. 海南卫视
+42. 海南卫视
+   地址:
+   ```text
+   http://222.89.19.13:808/hls/57/index.m3u8
+   ```
+   错误: This operation was aborted
+
+43. 海南卫视
    地址:
    ```text
    http://110.72.84.64:808/hls/1/index.m3u8
    ```
    错误: This operation was aborted
 
-32. 海南卫视
+44. 海南卫视
    地址:
    ```text
    http://61.138.99.166:10080/hls/99/index.m3u8
    ```
    错误: fetch failed
 
-33. 东南卫视
+45. 山西卫视
+   地址:
+   ```text
+   http://101.66.195.24:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+46. 山西卫视
+   地址:
+   ```text
+   http://101.66.198.117:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+47. 山西卫视
+   地址:
+   ```text
+   http://101.66.194.79:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+48. 东南卫视
    地址:
    ```text
    http://61.138.99.166:10080/hls/88/index.m3u8
    ```
    错误: fetch failed
 
-34. 重庆卫视
+49. 重庆卫视
    地址:
    ```text
-   http://110.72.84.47:808/hls/33/index.m3u8
+   http://222.89.19.13:808/hls/50/index.m3u8
    ```
    错误: This operation was aborted
 
-35. 重庆卫视
+50. 重庆卫视
    地址:
    ```text
-   http://110.72.84.64:808/hls/33/index.m3u8
+   http://110.72.84.44:808/hls/33/index.m3u8
    ```
    错误: This operation was aborted
 
-36. 宁夏卫视
+51. 黑龙江卫视
+   地址:
+   ```text
+   http://222.89.19.13:808/hls/36/index.m3u8
+   ```
+   错误: This operation was aborted
+
+52. 宁夏卫视
+   地址:
+   ```text
+   http://110.72.84.64:808/hls/50/index.m3u8
+   ```
+   错误: This operation was aborted
+
+53. 宁夏卫视
    地址:
    ```text
    http://61.138.99.166:10080/hls/93/index.m3u8
    ```
    错误: fetch failed
 
-37. 宁夏卫视
+54. 宁夏卫视
    地址:
    ```text
    http://110.72.84.44:808/hls/50/index.m3u8
    ```
    错误: This operation was aborted
 
+55. 陕西卫视
+   地址:
+   ```text
+   http://101.66.198.117:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+56. 陕西卫视
+   地址:
+   ```text
+   http://101.66.194.79:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+57. 吉林卫视
+   地址:
+   ```text
+   http://222.89.19.13:808/hls/51/index.m3u8
+   ```
+   错误: This operation was aborted
+
+58. 吉林卫视
+   地址:
+   ```text
+   http://101.66.199.175:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+59. 吉林卫视
+   地址:
+   ```text
+   http://101.66.199.74:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+60. 吉林卫视
+   地址:
+   ```text
+   http://101.66.194.79:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+61. 云南卫视
+   地址:
+   ```text
+   http://101.66.195.24:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
+62. 云南卫视
+   地址:
+   ```text
+   http://101.66.194.79:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
+   ```
+   错误: This operation was aborted
+
 ## 跳过项
 
-1. 江苏卫视
+1. 宁夏卫视
    地址:
    ```text
-   https://stream2.jlntv.cn/sytv/sd/live.m3u8
+   http://60.13.52.236:65500/newlive/live/hls/46/live.m3u8
    ```
-   原因: 超过每频道 5 条上限
+   原因: 超过每频道 5 条上限，实测 41 KB/s
 
-2. 江苏卫视
-   地址:
-   ```text
-   http://8.138.7.223/tv/jsws4k.php
-   ```
-   原因: 超过每频道 5 条上限
-
-3. 宁夏卫视
-   地址:
-   ```text
-   http://113.25.252.226:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 62 KB/s
-
-4. 宁夏卫视
+2. 宁夏卫视
    地址:
    ```text
    http://192.151.150.154/live/nxws.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-5. 宁夏卫视
-   地址:
-   ```text
-   http://110.72.84.64:808/hls/50/index.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-6. 宁夏卫视
+3. 宁夏卫视
    地址:
    ```text
    http://120.76.248.139/live/bfgd/4200000118.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-7. CCTV-1
+4. CCTV-1
    地址:
    ```text
-   http://118.193.115.2:9901/tsfile/live/0001_1.m3u8?key=txiptv
+   http://222.240.44.42:12810/newlive/live/hls/1/live.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 55 KB/s
+   原因: 超过每频道 5 条上限，实测 309 KB/s
 
-8. CCTV-1
+5. CCTV-1
    地址:
    ```text
    http://120.237.39.10:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&down=1
    ```
-   原因: 超过每频道 5 条上限，实测 26 KB/s
+   原因: 超过每频道 5 条上限，实测 194 KB/s
+
+6. CCTV-1
+   地址:
+   ```text
+   http://173.208.212.130:8181/720p/cctv1.m3u8
+   ```
+   原因: 超过每频道 5 条上限，实测 193 KB/s
+
+7. CCTV-1
+   地址:
+   ```text
+   http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
+   ```
+   原因: 超过每频道 5 条上限
+
+8. CCTV-1
+   地址:
+   ```text
+   http://173.208.234.146/live/cctv1.m3u8
+   ```
+   原因: 超过每频道 5 条上限
 
 9. CCTV-1
    地址:
    ```text
-   http://173.208.234.146/live/cctv1.m3u8
+   http://198.204.228.26/live/cctv1hd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
@@ -346,791 +521,665 @@
    ```
    原因: 超过每频道 5 条上限
 
-11. CCTV-1
+11. CCTV-2
    地址:
    ```text
-   http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
+   http://113.90.154.189:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限
+   原因: 超过每频道 5 条上限，实测 68 KB/s
 
-12. CCTV-1
-   地址:
-   ```text
-   http://198.204.228.26/live/cctv1hd.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-13. CCTV-1
-   地址:
-   ```text
-   http://74.91.26.218:82/live/cctv1hd.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-14. CCTV-2
+12. CCTV-2
    地址:
    ```text
    http://204.12.221.218:8181/3m1080p/cctv2.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-15. CCTV-2
+13. CCTV-2
    地址:
    ```text
    http://74.91.26.218:82/live/cctv2hd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-16. CCTV-2
+14. CCTV-2
    地址:
    ```text
    http://sagrad.org:8181/3m1080p/cctv2.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-17. CCTV-2
-   地址:
-   ```text
-   https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-18. CCTV-3
+15. CCTV-3
    地址:
    ```text
    http://192.151.150.154/live/cctv3hd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-19. CCTV-3
+16. CCTV-3
    地址:
    ```text
    http://74.91.26.218:82/live/cctv3hd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-20. CCTV-4
+17. CCTV-4
    地址:
    ```text
    http://222.223.41.27:8888/hls/4/index.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 84 KB/s
+   原因: 超过每频道 5 条上限，实测 232 KB/s
 
-21. CCTV-4
+18. CCTV-4
    地址:
    ```text
-   http://fuxin.yunjifei.top:999/tsfile/live/0004_1.m3u8?key=txiptv
+   http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 75 KB/s
+   原因: 超过每频道 5 条上限，实测 212 KB/s
 
-22. CCTV-4
-   地址:
-   ```text
-   http://183.129.255.66:8480/hls/4/index.m3u8
-   ```
-   原因: 超过每频道 5 条上限，实测 65 KB/s
-
-23. CCTV-4
-   地址:
-   ```text
-   http://221.226.51.220:50081/newlive/live/hls/4/live.m3u8
-   ```
-   原因: 超过每频道 5 条上限，实测 58 KB/s
-
-24. CCTV-4
+19. CCTV-4
    地址:
    ```text
    http://219.147.245.238:25480/newlive/live/hls/4/live.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 41 KB/s
+   原因: 超过每频道 5 条上限，实测 78 KB/s
 
-25. CCTV-5
+20. CCTV-4
    地址:
    ```text
-   http://221.226.51.220:50081/newlive/live/hls/6/live.m3u8
+   http://fuxin.yunjifei.top:999/tsfile/live/0004_1.m3u8?key=txiptv
    ```
-   原因: 超过每频道 5 条上限，实测 110 KB/s
+   原因: 超过每频道 5 条上限，实测 44 KB/s
 
-26. CCTV-5
+21. CCTV-5
+   地址:
+   ```text
+   http://113.90.154.189:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+   ```
+   原因: 超过每频道 5 条上限，实测 138 KB/s
+
+22. CCTV-5
+   地址:
+   ```text
+   http://222.223.41.27:8888/hls/5/index.m3u8
+   ```
+   原因: 超过每频道 5 条上限，实测 63 KB/s
+
+23. CCTV-5
    地址:
    ```text
    http://124.228.160.3:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 66 KB/s
+   原因: 超过每频道 5 条上限，实测 21 KB/s
 
-27. CCTV-5
-   地址:
-   ```text
-   http://221.226.51.220:50081/newlive/live/hls/5/live.m3u8
-   ```
-   原因: 超过每频道 5 条上限，实测 25 KB/s
-
-28. CCTV-5
+24. CCTV-5
    地址:
    ```text
    http://104.152.209.49:8181/720p/cctv5p.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-29. CCTV-6
+25. CCTV-6
    地址:
    ```text
-   http://204.12.221.218:8181/3m1080p/cctv6.m3u8
+   http://173.208.234.146/live/cctv6.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-30. CCTV-6
-   地址:
-   ```text
-   http://120.40.39.246:352/newlive/live/hls/7/live.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-31. CCTV-7
-   地址:
-   ```text
-   http://104.152.209.49:8181/720p/cctv7.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-32. CCTV-7
+26. CCTV-7
    地址:
    ```text
    http://74.91.26.218:82/live/cctv7hd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-33. CCTV-8
+27. CCTV-7
    地址:
    ```text
-   http://173.208.212.130:8181/1080p/cctv8.m3u8
+   http://104.152.209.49:8181/720p/cctv7.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 189 KB/s
+   原因: 超过每频道 5 条上限
 
-34. CCTV-8
-   地址:
-   ```text
-   http://fuxin.yunjifei.top:999/tsfile/live/0008_1.m3u8?key=txiptv
-   ```
-   原因: 超过每频道 5 条上限，实测 132 KB/s
-
-35. CCTV-8
+28. CCTV-8
    地址:
    ```text
    http://124.228.160.3:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 61 KB/s
+   原因: 超过每频道 5 条上限，实测 68 KB/s
 
-36. CCTV-8
+29. CCTV-8
    地址:
    ```text
-   http://204.12.221.218:8181/3m1080p/cctv8.m3u8
+   http://fuxin.yunjifei.top:999/tsfile/live/0008_1.m3u8?key=txiptv
    ```
-   原因: 超过每频道 5 条上限
+   原因: 超过每频道 5 条上限，实测 33 KB/s
 
-37. CCTV-8
-   地址:
-   ```text
-   http://sagrad.org:8181/3m1080p/cctv8.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-38. CCTV-8
+30. CCTV-8
    地址:
    ```text
    http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009
    ```
    原因: 超过每频道 5 条上限
 
-39. CCTV-8
-   地址:
-   ```text
-   http://192.151.150.154/live/cctv8hd.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-40. CCTV-8
-   地址:
-   ```text
-   http://198.204.228.26/live/cctv8hd.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-41. CCTV-8
+31. CCTV-8
    地址:
    ```text
    http://74.91.26.218:82/live/cctv8hd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-42. CCTV-9
+32. CCTV-8
    地址:
    ```text
-   http://218.13.139.26:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+   http://204.12.221.218:8181/3m1080p/cctv8.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 369 KB/s
+   原因: 超过每频道 5 条上限
 
-43. CCTV-9
+33. CCTV-8
    地址:
    ```text
-   http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
+   http://198.204.228.26/live/cctv8hd.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 368 KB/s
+   原因: 超过每频道 5 条上限
 
-44. CCTV-9
+34. CCTV-8
+   地址:
+   ```text
+   http://192.151.150.154/live/cctv8hd.m3u8
+   ```
+   原因: 超过每频道 5 条上限
+
+35. CCTV-8
+   地址:
+   ```text
+   http://sagrad.org:8181/3m1080p/cctv8.m3u8
+   ```
+   原因: 超过每频道 5 条上限
+
+36. CCTV-9
    地址:
    ```text
    http://113.90.154.189:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 367 KB/s
+   原因: 超过每频道 5 条上限，实测 217 KB/s
 
-45. CCTV-9
+37. CCTV-9
    地址:
    ```text
-   http://153.0.171.163:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+   http://119.39.9.8:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 310 KB/s
+   原因: 超过每频道 5 条上限，实测 202 KB/s
 
-46. CCTV-9
+38. CCTV-9
+   地址:
+   ```text
+   http://183.129.255.66:8480/hls/10/index.m3u8
+   ```
+   原因: 超过每频道 5 条上限，实测 75 KB/s
+
+39. CCTV-9
    地址:
    ```text
    http://fuxin.yunjifei.top:999/tsfile/live/0009_1.m3u8?key=txiptv
    ```
-   原因: 超过每频道 5 条上限，实测 158 KB/s
+   原因: 超过每频道 5 条上限，实测 61 KB/s
 
-47. CCTV-9
-   地址:
-   ```text
-   http://221.226.51.220:50081/newlive/live/hls/10/live.m3u8
-   ```
-   原因: 超过每频道 5 条上限，实测 49 KB/s
-
-48. CCTV-9
+40. CCTV-9
    地址:
    ```text
    http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009
    ```
    原因: 超过每频道 5 条上限
 
-49. CCTV-9
+41. CCTV-9
    地址:
    ```text
-   http://183.129.255.66:8480/hls/10/index.m3u8
+   https://xykt-fix.github.io/Y77.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-50. CCTV-9
+42. CCTV-9
    地址:
    ```text
    http://play.kankanlive.com/live/1698423397390920.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-51. CCTV-10
-   地址:
-   ```text
-   http://107.150.60.122/live/cctv10hd.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-52. CCTV-11
+43. CCTV-11
    地址:
    ```text
    http://59.39.89.130:60901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 108 KB/s
+   原因: 超过每频道 5 条上限，实测 139 KB/s
 
-53. CCTV-11
-   地址:
-   ```text
-   http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 106 KB/s
-
-54. CCTV-11
-   地址:
-   ```text
-   http://222.223.41.27:8888/hls/11/index.m3u8
-   ```
-   原因: 超过每频道 5 条上限，实测 50 KB/s
-
-55. CCTV-11
+44. CCTV-11
    地址:
    ```text
    http://124.228.160.3:9901/tsfile/live/0011_2.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 23 KB/s
+   原因: 超过每频道 5 条上限，实测 103 KB/s
 
-56. CCTV-11
+45. CCTV-11
    地址:
    ```text
-   http://74.91.26.218:82/live/cctv11hd.m3u8
+   http://219.147.245.238:25480/newlive/live/hls/12/live.m3u8
    ```
-   原因: 超过每频道 5 条上限
+   原因: 超过每频道 5 条上限，实测 68 KB/s
 
-57. CCTV-11
+46. CCTV-11
+   地址:
+   ```text
+   http://120.40.39.246:352/newlive/live/hls/12/live.m3u8
+   ```
+   原因: 超过每频道 5 条上限，实测 62 KB/s
+
+47. CCTV-11
+   地址:
+   ```text
+   http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+   ```
+   原因: 超过每频道 5 条上限，实测 59 KB/s
+
+48. CCTV-11
    地址:
    ```text
    http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009
    ```
    原因: 超过每频道 5 条上限
 
-58. CCTV-11
+49. CCTV-11
+   地址:
+   ```text
+   http://74.91.26.218:82/live/cctv11hd.m3u8
+   ```
+   原因: 超过每频道 5 条上限
+
+50. CCTV-11
    地址:
    ```text
    http://104.152.209.49:8181/720p/cctv11.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-59. CCTV-11
+51. CCTV-12
    地址:
    ```text
-   http://120.40.39.246:352/newlive/live/hls/12/live.m3u8
+   http://173.208.234.146/live/cctv12.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-60. CCTV-11
+52. CCTV-13
    地址:
    ```text
-   http://219.147.245.238:25480/newlive/live/hls/12/live.m3u8
+   http://49.70.189.149:60001/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限
+   原因: 超过每频道 5 条上限，实测 387 KB/s
 
-61. CCTV-12
+53. CCTV-13
    地址:
    ```text
-   http://74.91.26.218:82/live/cctv12hd.m3u8
+   http://58.54.146.106:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限
+   原因: 超过每频道 5 条上限，实测 127 KB/s
 
-62. CCTV-13
+54. CCTV-13
    地址:
    ```text
-   http://112.27.5.218:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+   http://58.56.162.102:4466/newlive/live/hls/14/live.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 155 KB/s
+   原因: 超过每频道 5 条上限，实测 77 KB/s
 
-63. CCTV-13
-   地址:
-   ```text
-   http://119.39.9.8:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 105 KB/s
-
-64. CCTV-13
-   地址:
-   ```text
-   http://218.13.139.26:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 68 KB/s
-
-65. CCTV-13
+55. CCTV-13
    地址:
    ```text
    http://219.147.245.238:25480/newlive/live/hls/14/live.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 42 KB/s
+   原因: 超过每频道 5 条上限，实测 65 KB/s
 
-66. CCTV-13
-   地址:
-   ```text
-   http://173.208.234.146/live/cctv13.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-67. CCTV-13
-   地址:
-   ```text
-   http://192.151.150.154/live/cctv13hd.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-68. CCTV-13
+56. CCTV-13
    地址:
    ```text
    http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
    ```
    原因: 超过每频道 5 条上限
 
-69. CCTV-13
+57. CCTV-13
+   地址:
+   ```text
+   http://173.208.234.146/live/cctv13.m3u8
+   ```
+   原因: 超过每频道 5 条上限
+
+58. CCTV-13
+   地址:
+   ```text
+   http://192.151.150.154/live/cctv13hd.m3u8
+   ```
+   原因: 超过每频道 5 条上限
+
+59. CCTV-13
    地址:
    ```text
    http://74.91.26.218:82/live/cctv13hd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-70. CCTV-13
+60. CCTV-13
    地址:
    ```text
    http://104.152.209.49:8181/720p/cctv13.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-71. CCTV-14
-   地址:
-   ```text
-   http://120.40.39.246:352/newlive/live/hls/15/live.m3u8
-   ```
-   原因: 超过每频道 5 条上限，实测 79 KB/s
-
-72. CCTV-14
-   地址:
-   ```text
-   http://113.25.252.226:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 67 KB/s
-
-73. CCTV-14
+61. CCTV-14
    地址:
    ```text
    http://fuxin.yunjifei.top:999/tsfile/live/0014_1.m3u8?key=txiptv
    ```
-   原因: 超过每频道 5 条上限，实测 33 KB/s
+   原因: 超过每频道 5 条上限，实测 145 KB/s
 
-74. CCTV-14
+62. CCTV-14
+   地址:
+   ```text
+   http://120.40.39.246:352/newlive/live/hls/15/live.m3u8
+   ```
+   原因: 超过每频道 5 条上限，实测 98 KB/s
+
+63. CCTV-14
+   地址:
+   ```text
+   http://124.90.45.52:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+   ```
+   原因: 超过每频道 5 条上限，实测 92 KB/s
+
+64. CCTV-14
+   地址:
+   ```text
+   http://113.25.252.226:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
+   ```
+   原因: 超过每频道 5 条上限，实测 75 KB/s
+
+65. CCTV-14
    地址:
    ```text
    http://173.208.234.146/live/cctv14.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-75. CCTV-14
-   地址:
-   ```text
-   http://74.91.26.218:82/live/cctv14hd.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-76. CCTV-14
+66. CCTV-14
    地址:
    ```text
    http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
    ```
    原因: 超过每频道 5 条上限
 
-77. CCTV-14
+67. CCTV-14
    地址:
    ```text
    http://104.152.209.49:8181/720p/cctv14.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-78. CCTV-15
+68. CCTV-14
    地址:
    ```text
-   http://58.54.146.106:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+   http://74.91.26.218:82/live/cctv14hd.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 176 KB/s
+   原因: 超过每频道 5 条上限
 
-79. CCTV-15
+69. CCTV-15
    地址:
    ```text
-   http://153.0.171.163:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+   http://222.223.41.27:8888/hls/15/index.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 173 KB/s
+   原因: 超过每频道 5 条上限，实测 174 KB/s
 
-80. CCTV-15
-   地址:
-   ```text
-   http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 134 KB/s
-
-81. CCTV-15
-   地址:
-   ```text
-   http://59.39.89.130:60901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 102 KB/s
-
-82. CCTV-15
-   地址:
-   ```text
-   http://219.147.245.238:25480/newlive/live/hls/16/live.m3u8
-   ```
-   原因: 超过每频道 5 条上限，实测 41 KB/s
-
-83. CCTV-15
+70. CCTV-15
    地址:
    ```text
    http://124.228.160.3:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 10 KB/s
+   原因: 超过每频道 5 条上限，实测 101 KB/s
 
-84. CCTV-15
+71. CCTV-15
+   地址:
+   ```text
+   http://219.147.245.238:25480/newlive/live/hls/16/live.m3u8
+   ```
+   原因: 超过每频道 5 条上限，实测 71 KB/s
+
+72. CCTV-15
+   地址:
+   ```text
+   http://58.54.146.106:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+   ```
+   原因: 超过每频道 5 条上限，实测 54 KB/s
+
+73. CCTV-15
    地址:
    ```text
    http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009
    ```
    原因: 超过每频道 5 条上限
 
-85. CCTV-15
+74. CCTV-15
    地址:
    ```text
    http://74.91.26.218:82/live/cctv15hd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-86. CCTV-15
+75. CCTV-15
    地址:
    ```text
    http://198.204.228.26/live/cctv15hd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-87. 天津卫视
+76. 天津卫视
    地址:
    ```text
-   http://119.39.9.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
+   http://60.220.167.61:9003/hls/21/index.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 199 KB/s
+   原因: 超过每频道 5 条上限
 
-88. 安徽卫视
+77. 安徽卫视
+   地址:
+   ```text
+   http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+   ```
+   原因: 超过每频道 5 条上限，实测 240 KB/s
+
+78. 安徽卫视
    地址:
    ```text
    http://118.122.144.115:8888/newlive/live/hls/40/live.m3u8
    ```
    原因: 超过每频道 5 条上限，实测 168 KB/s
 
-89. 安徽卫视
-   地址:
-   ```text
-   http://59.39.89.130:60901/tsfile/live/0125_6.m3u8?key=txiptv&playlive=1&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 108 KB/s
-
-90. 广东卫视
+79. 广东卫视
    地址:
    ```text
    http://120.40.39.246:352/newlive/live/hls/34/live.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 91 KB/s
+   原因: 超过每频道 5 条上限，实测 40 KB/s
 
-91. 广西卫视
+80. 广西卫视
    地址:
    ```text
    http://107.150.60.122/live/gxwshd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-92. 江西卫视
+81. 江西卫视
    地址:
    ```text
    http://124.90.45.52:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 16 KB/s
+   原因: 超过每频道 5 条上限，实测 55 KB/s
 
-93. 江西卫视
+82. 江西卫视
    地址:
    ```text
    http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd
    ```
    原因: 超过每频道 5 条上限
 
-94. 辽宁卫视
+83. 辽宁卫视
+   地址:
+   ```text
+   http://60.220.167.80:9003/hls/34/index.m3u8
+   ```
+   原因: 超过每频道 5 条上限，实测 364 KB/s
+
+84. 辽宁卫视
    地址:
    ```text
    http://61.143.43.2:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 146 KB/s
+   原因: 超过每频道 5 条上限，实测 277 KB/s
 
-95. 辽宁卫视
-   地址:
-   ```text
-   http://218.13.139.26:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 115 KB/s
-
-96. 辽宁卫视
-   地址:
-   ```text
-   http://59.39.89.130:60901/tsfile/live/0125_13.m3u8?key=txiptv&playlive=1&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 109 KB/s
-
-97. 辽宁卫视
+85. 辽宁卫视
    地址:
    ```text
    http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 75 KB/s
+   原因: 超过每频道 5 条上限，实测 191 KB/s
 
-98. 辽宁卫视
+86. 辽宁卫视
+   地址:
+   ```text
+   http://59.39.89.130:60901/tsfile/live/0125_13.m3u8?key=txiptv&playlive=1&authid=0
+   ```
+   原因: 超过每频道 5 条上限，实测 84 KB/s
+
+87. 辽宁卫视
    地址:
    ```text
    http://198.204.228.26/live/lnwshd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-99. 重庆卫视
-   地址:
-   ```text
-   http://112.123.243.37:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 336 KB/s
-
-100. 重庆卫视
-   地址:
-   ```text
-   http://222.89.19.13:808/hls/50/index.m3u8
-   ```
-   原因: 超过每频道 5 条上限，实测 183 KB/s
-
-101. 重庆卫视
+88. 重庆卫视
    地址:
    ```text
    http://119.39.9.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 177 KB/s
+   原因: 超过每频道 5 条上限，实测 232 KB/s
 
-102. 重庆卫视
+89. 重庆卫视
    地址:
    ```text
    http://124.90.45.52:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 75 KB/s
+   原因: 超过每频道 5 条上限，实测 163 KB/s
 
-103. 重庆卫视
+90. 重庆卫视
    地址:
    ```text
    http://192.151.150.154/live/cqwshd.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-104. 黑龙江卫视
+91. 重庆卫视
+   地址:
+   ```text
+   http://60.187.246.34:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+   ```
+   原因: 超过每频道 5 条上限
+
+92. 重庆卫视
+   地址:
+   ```text
+   http://110.72.84.47:808/hls/33/index.m3u8
+   ```
+   原因: 超过每频道 5 条上限
+
+93. 黑龙江卫视
    地址:
    ```text
    http://112.123.243.37:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 291 KB/s
+   原因: 超过每频道 5 条上限，实测 227 KB/s
 
-105. 黑龙江卫视
-   地址:
-   ```text
-   http://222.89.19.13:808/hls/36/index.m3u8
-   ```
-   原因: 超过每频道 5 条上限，实测 182 KB/s
-
-106. 黑龙江卫视
-   地址:
-   ```text
-   http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
-   ```
-   原因: 超过每频道 5 条上限，实测 88 KB/s
-
-107. 黑龙江卫视
+94. 黑龙江卫视
    地址:
    ```text
    http://124.90.45.52:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 21 KB/s
+   原因: 超过每频道 5 条上限，实测 92 KB/s
 
-108. 吉林卫视
+95. 黑龙江卫视
    地址:
    ```text
-   http://101.66.199.74:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+   http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 107 KB/s
+   原因: 超过每频道 5 条上限，实测 55 KB/s
 
-109. 吉林卫视
-   地址:
-   ```text
-   http://124.90.45.52:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 79 KB/s
-
-110. 吉林卫视
-   地址:
-   ```text
-   http://101.66.194.79:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 65 KB/s
-
-111. 吉林卫视
-   地址:
-   ```text
-   http://107.150.60.122/live/jlwshd.m3u8
-   ```
-   原因: 超过每频道 5 条上限
-
-112. 云南卫视
-   地址:
-   ```text
-   http://101.66.198.121:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 114 KB/s
-
-113. 云南卫视
-   地址:
-   ```text
-   http://101.66.194.79:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
-   ```
-   原因: 超过每频道 5 条上限，实测 81 KB/s
-
-114. 云南卫视
+96. 云南卫视
    地址:
    ```text
    http://204.12.221.218:8181/3m1080p/ynws.m3u8
    ```
    原因: 超过每频道 5 条上限
 
-115. 新疆卫视
+97. 新疆卫视
    地址:
    ```text
-   http://live.wjyanghu.com/live/CH1.m3u8
+   http://115.57.90.137:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 146 KB/s
+   原因: 超过每频道 5 条上限，实测 123 KB/s
 
-116. 新疆卫视
+98. 新疆卫视
    地址:
    ```text
    http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
    ```
-   原因: 超过每频道 5 条上限，实测 115 KB/s
+   原因: 超过每频道 5 条上限，实测 116 KB/s
 
-117. 新疆卫视
+99. 新疆卫视
    地址:
    ```text
    http://59.39.89.130:60901/tsfile/live/0125_17.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 110 KB/s
+   原因: 超过每频道 5 条上限，实测 111 KB/s
 
-118. 新疆卫视
+100. 新疆卫视
    地址:
    ```text
-   http://58.56.162.102:4466/newlive/live/hls/44/live.m3u8
+   http://live.wjyanghu.com/live/CH1.m3u8
    ```
-   原因: 超过每频道 5 条上限，实测 94 KB/s
+   原因: 超过每频道 5 条上限，实测 110 KB/s
 
-119. 新疆卫视
+101. 新疆卫视
    地址:
    ```text
    http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
    ```
    原因: 超过每频道 5 条上限
 
-120. 西藏卫视
+102. 西藏卫视
    地址:
    ```text
-   http://59.39.89.130:60901/tsfile/live/0125_4.m3u8?key=txiptv&playlive=1&authid=0
+   http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 172 KB/s
+   原因: 超过每频道 5 条上限，实测 170 KB/s
 
-121. 西藏卫视
-   地址:
-   ```text
-   http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8
-   ```
-   原因: 超过每频道 5 条上限，实测 162 KB/s
-
-122. 西藏卫视
+103. 西藏卫视
    地址:
    ```text
    http://59.39.89.130:60901/tsfile/live/0125_3.m3u8?key=txiptv&playlive=1&authid=0
    ```
-   原因: 超过每频道 5 条上限，实测 107 KB/s
+   原因: 超过每频道 5 条上限，实测 114 KB/s
 
-123. 西藏卫视
+104. 西藏卫视
+   地址:
+   ```text
+   http://59.39.89.130:60901/tsfile/live/0125_4.m3u8?key=txiptv&playlive=1&authid=0
+   ```
+   原因: 超过每频道 5 条上限，实测 106 KB/s
+
+105. 西藏卫视
    地址:
    ```text
    http://38.75.136.137:98/gslb/dsdqpub/xzws.m3u8?auth=testpub
