@@ -1,6 +1,6 @@
 # 播客源检测报告
 
-生成时间: 2026-12-02T15:36:54.565Z
+生成时间: 2026-12-03T20:09:59.103Z
 
 活跃规则: 仅保留最近 1 个月内有音频条目更新的 RSS/Atom 源。
 
@@ -190,7 +190,7 @@
    ```text
    http://rss.lizhi.fm/rss/1063597.xml
    ```
-   错误: This operation was aborted
+   错误: not updated in last month, latest audio update 2026-05-11T04:28:21.000Z
 
 27. 同SC倾下偈｜粤语播客
    地址:
@@ -206,75 +206,75 @@
    ```
    错误: not updated in last month, latest audio update 2026-10-27T13:39:51.000Z
 
-29. 普通读者
+29. 剧谈社
+   地址:
+   ```text
+   https://www.ximalaya.com/album/43127335.xml
+   ```
+   错误: not updated in last month, latest audio update 2026-11-03T16:07:27.000Z
+
+30. 普通读者
    地址:
    ```text
    https://anchor.fm/s/3bd8896c/podcast/rss
    ```
    错误: not updated in last month, latest audio update 2026-10-17T15:18:22.000Z
 
-30. 例外状态 State of Exception
+31. 例外状态 State of Exception
    地址:
    ```text
    https://anchor.fm/s/5d9c1a28/podcast/rss
    ```
    错误: not updated in last month, latest audio update 2026-10-27T03:16:53.000Z
 
-31. 蜜獾吃书
+32. 蜜獾吃书
    地址:
    ```text
    https://www.ximalaya.com/album/64689453.xml
    ```
    错误: not updated in last month, latest audio update 2026-07-11T11:59:09.000Z
 
-32. 漂浮绿洲 Floating Oasis
+33. 漂浮绿洲 Floating Oasis
    地址:
    ```text
    https://anchor.fm/s/e60787d0/podcast/rss
    ```
    错误: not RSS/Atom XML
 
-33. 好青年荼毒室
+34. 好青年荼毒室
    地址:
    ```text
    https://anchor.fm/s/3f94b8a0/podcast/rss
    ```
    错误: not updated in last month, latest audio update 2026-08-25T23:03:00.000Z
 
-34. 互不联网
+35. 互不联网
    地址:
    ```text
    https://www.ximalaya.com/album/77112790.xml
    ```
    错误: not updated in last month, latest audio update 2026-08-26T07:45:02.000Z
 
-35. 姬羊同笼（新）
+36. 姬羊同笼（新）
    地址:
    ```text
    https://sheepchick.typlog.io/feed/audio.xml
    ```
    错误: not updated in last month, latest audio update 2026-08-09T23:55:00.000Z
 
-36. 蘑菇食堂
+37. 蘑菇食堂
    地址:
    ```text
    https://open.firstory.me/rss/user/ckiobtbtwcoqv08505mkge1kg
    ```
    错误: not updated in last month, latest audio update 2026-11-01T12:02:06.000Z
 
-37. 当户织-木兰的播客
+38. 当户织-木兰的播客
    地址:
    ```text
    https://www.ximalaya.com/album/69138237.xml
    ```
    错误: not updated in last month, latest audio update 2026-10-25T10:26:00.000Z
-
-38. 上海80后故事
-   地址:
-   ```text
-   http://www.ximalaya.com/album/15702148.xml
-   ```
-   错误: not updated in last month, latest audio update 2026-10-27T08:46:52.000Z
 
 39. 无人知晓
    地址:
@@ -337,7 +337,7 @@
    ```text
    http://rss.lizhi.fm/rss/171448272.xml
    ```
-   错误: This operation was aborted
+   错误: not updated in last month, latest audio update 2025-01-27T03:53:37.000Z
 
 48. 南方聲活
    地址:

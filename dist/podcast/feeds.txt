@@ -35,7 +35,6 @@ https://www.ximalaya.com/album/76473718.xml
 https://www.ximalaya.com/album/41421414.xml
 https://www.ximalaya.com/album/55884537.xml
 https://www.ximalaya.com/album/41317943.xml
-https://www.ximalaya.com/album/43127335.xml
 http://www.ximalaya.com/album/49894767.xml
 http://www.ximalaya.com/album/47008946.xml
 https://anchor.fm/s/fcb6c04/podcast/rss
@@ -45,6 +44,7 @@ https://oneatatime.typlog.io/feed/audio.xml
 https://feeds.fireside.fm/tianyu2/rss
 https://open.firstory.me/rss/user/cjyqpmw8l2qci07437m3pfqe6
 https://www.ximalaya.com/album/33643029.xml
+http://www.ximalaya.com/album/15702148.xml
 https://www.ximalaya.com/album/49570973.xml
 https://feeds.acast.com/public/shows/63a20fba6ac81a0010a9553c
 https://www.ximalaya.com/album/26765985.xml
