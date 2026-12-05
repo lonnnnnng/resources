@@ -72,13 +72,22 @@
     "bitrate": 0
   },
   {
-    "name": "80后音悦台·河南网络电台",
-    "url": "https://play-radio-stream3.hndt.com/now/SFZeH2cb/chunklist.m3u8",
-    "favicon": "https://radio5.cn/file/2023/04/2023051012135064.jpeg",
+    "name": "891线上音乐台",
+    "url": "https://live.fm891.net/96k.aac",
+    "favicon": "https://cdn.onlineradiobox.com/img/l/2/147542.v9.png",
     "tags": "",
     "country": "CN",
-    "codec": "UNKNOWN",
-    "bitrate": 0
+    "codec": "MP3",
+    "bitrate": 96
+  },
+  {
+    "name": "891线上音乐台 高清",
+    "url": "https://live.fm891.net/192k.aac",
+    "favicon": "https://pic.qtfm.cn/2025/1001/20251001070637.png",
+    "tags": "internet radio,music",
+    "country": "CN",
+    "codec": "AAC+",
+    "bitrate": 2
   },
   {
     "name": "90.7mixfm",
@@ -117,6 +126,24 @@
     "bitrate": 300
   },
   {
+    "name": "AikosRadio",
+    "url": "https://stream.zeno.fm/7tlyb215x5xtv",
+    "favicon": "https://zeno.fm/_ipx/f_webp&q_85&fit_cover&s_288x288/https://images.zeno.fm/MhQ8IBSotEfp2jy0J5Fn1p_6zqhpQDwEpGrkcqkAWko/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvODk4NzkwM2UtNDViMS00ZjYxLTkyNTctZTA5MTQ3YjZmNTE0L2ltYWdlLz91PTE3MTY4MTQ2MzMwMDA.webp",
+    "tags": "chinese",
+    "country": "CN",
+    "codec": "MP3",
+    "bitrate": 48
+  },
+  {
+    "name": "AKB48 Lover",
+    "url": "https://stream.zeno.fm/paxe8r07y98uv",
+    "favicon": "",
+    "tags": "chinese",
+    "country": "CN",
+    "codec": "MP3",
+    "bitrate": 128
+  },
+  {
     "name": "Alxa Chinese Radio",
     "url": "http://lhttp.qingting.fm/live/5022521/64k.mp3",
     "favicon": "",
@@ -151,6 +178,15 @@
     "country": "CN",
     "codec": "MP3",
     "bitrate": 320
+  },
+  {
+    "name": "Asia Extreme FM",
+    "url": "https://stream.zeno.fm/v4a0afms4awvv",
+    "favicon": "https://zeno.fm/_next/image/?url=https://images.zeno.fm/n8BeRAfmIFGXgfMKXgRmwxVp5iO8M4Jov2ikVGBmKsY/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzgwMmQ5YTdhLTgzZDctNDUxYS1hYjJlLWNlYWFlM2VkNGI5Yy9pbWFnZS8_dXBkYXRlZD0xNjkyODUzNTQ3MDAw.webp&w=750&q=100",
+    "tags": "music",
+    "country": "CN",
+    "codec": "MP3",
+    "bitrate": 128
   },
   {
     "name": "AsiaFM HD音乐台【HTTPS】",
@@ -234,28 +270,10 @@
     "bitrate": 0
   },
   {
-    "name": "AsiaFM郫都区综合广播",
-    "url": "https://lhttp.qingting.fm/live/4581/64k.mp3?",
-    "favicon": "",
-    "tags": "96.5,96.5 fm,music,pop,亚洲音乐96.5",
-    "country": "CN",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
     "name": "Auto FM汽车联播网",
     "url": "https://lhttp.qtfm.cn/live/15318569/64k.mp3",
     "favicon": "",
     "tags": "music",
-    "country": "CN",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
-    "name": "Beijing Art",
-    "url": "https://lhttp.qingting.fm/live/333/64k.mp3",
-    "favicon": "https://ui-avatars.com/api/?name=Beijing+Art&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-    "tags": "china,cn,far-east",
     "country": "CN",
     "codec": "MP3",
     "bitrate": 0
@@ -297,15 +315,6 @@
     "bitrate": 128
   },
   {
-    "name": "BIG BIG MIX – 乐享音乐 标清",
-    "url": "https://lhttp-hw.qtfm.cn/live/4913/64k.mp3",
-    "favicon": "http://www.bigbigmix.com/wp-content/uploads/2023/09/cropped-MIX-LOGO-INDEX.png",
-    "tags": "music,oldies",
-    "country": "CN",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
     "name": "Bridge Radio - BEATS E.D.M.",
     "url": "https://das-edge14-live365-dal02.cdnstream.com/a19203_2",
     "favicon": "https://new.brg-radio.com/wp-content/uploads/2022/10/cropped-65-1.png",
@@ -313,6 +322,24 @@
     "country": "CN",
     "codec": "AAC+",
     "bitrate": 192
+  },
+  {
+    "name": "Bridge Radio - BEATS E.D.M. （2）",
+    "url": "https://streaming.live365.com/a19203_2",
+    "favicon": "https://new.brg-radio.com/wp-content/uploads/2022/10/cropped-65-1.png",
+    "tags": "edm,electronic,music",
+    "country": "CN",
+    "codec": "AAC+",
+    "bitrate": 192
+  },
+  {
+    "name": "Bridge Radio - HOT MIX UNCENSORED",
+    "url": "https://streaming.live365.com/a36860",
+    "favicon": "https://new.brg-radio.com/wp-content/uploads/2022/10/cropped-65-1.png",
+    "tags": "music,pop",
+    "country": "CN",
+    "codec": "AAC+",
+    "bitrate": 128
   },
   {
     "name": "Bridge Radio - 华语 HITS",
@@ -855,6 +882,15 @@
     "bitrate": 0
   },
   {
+    "name": "CNR-1 中国之声",
+    "url": "https://satellitepull.cnr.cn/live/wxzgzs/playlist.m3u8?wsSession=28e11e3debee46427a9d53dc-174908087306150&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3",
+    "favicon": "https://ytmedia.radio.cn/CCYT/202302/09/16/ooaRWbtET4tHDAMFR2023020916528.png",
+    "tags": "information,news",
+    "country": "CN",
+    "codec": "UNKNOWN",
+    "bitrate": 0
+  },
+  {
     "name": "CNR-10 老年之声",
     "url": "http://satellitepull.cnr.cn/live/wxlnzs/playlist.m3u8?wsSession=b560e2b8d5c24aef0be2a5c7-174709253203252&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6",
     "favicon": "https://ytmedia.radio.cn/CCYT/202302/10/14/9iLXHwkkaOWXQtMFpl2023021014630.png",
@@ -922,6 +958,33 @@
     "url": "https://rscdn.ajmide.com/r_2919/nglive_2919.m3u8",
     "favicon": "https://upload-qn.ajmide.com/p/image/202109/16/340-8CincjdD8r1631802015104_638x638.png@350w_1l",
     "tags": "traffic radio broadcast",
+    "country": "CN",
+    "codec": "UNKNOWN",
+    "bitrate": 0
+  },
+  {
+    "name": "CNR-16 中国乡村之声",
+    "url": "http://satellitepull.cnr.cn/live/wxxczs/playlist.m3u8?wsSession=91f6d734b85656e7f586e4ea-174708860424584&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6",
+    "favicon": "https://mpuser.ysp.cctv.cn/media-icon/gsm58sl4kpa1646793784871.jpeg?imageMogr2/thumbnail/192x|imageMogr2/format/webp/thumbnail/192x",
+    "tags": "agriculture",
+    "country": "CN",
+    "codec": "UNKNOWN",
+    "bitrate": 0
+  },
+  {
+    "name": "CNR-17 قازاقشا راديو",
+    "url": "http://satellitepull.cnr.cn/live/wxhygb/playlist.m3u8?wsSession=5047841c34cc76f1a161d1fe-174726561703025&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6",
+    "favicon": "https://ytmedia.radio.cn/25010/adfile/202310/13/17/Vdr0aD733JLDXao4HZ5HYR6osONcAvIV1hZRiZOzTon2023101317621.jpg",
+    "tags": "full service",
+    "country": "CN",
+    "codec": "UNKNOWN",
+    "bitrate": 0
+  },
+  {
+    "name": "CNR-2 经济之声",
+    "url": "https://satellitepull.cnr.cn/live/wxjjzs/playlist.m3u8?wsSession=5849bb6c90cf7fc1a7e3eae9-174908108209742&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3",
+    "favicon": "https://ytmedia.radio.cn/CCYT/202302/09/16/Ugh1gKpGMpZRjhaxOz3lk4xS2023020916974.png",
+    "tags": "economics",
     "country": "CN",
     "codec": "UNKNOWN",
     "bitrate": 0
@@ -1278,15 +1341,6 @@
     "bitrate": 128
   },
   {
-    "name": "大連都市之聲廣播",
-    "url": "https://lhttp-hw.qtfm.cn/live/1086/64k.mp3",
-    "favicon": "https://pic.baike.soso.com/ugc/baikepic2/17726/20160809183723-1630520041.jpg/0",
-    "tags": "entertainment",
-    "country": "HK",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
     "name": "悟道法师讲经台",
     "url": "https://v.hwadzan.info/liveedge/_definst_/smil:wdmaster.smil/playlist.m3u8",
     "favicon": "",
@@ -1294,15 +1348,6 @@
     "country": "HK",
     "codec": "UNKNOWN",
     "bitrate": 828
-  },
-  {
-    "name": "深圳交通廣播",
-    "url": "https://lhttp-hw.qtfm.cn/live/1272/64k.mp3",
-    "favicon": "https://so1.360tres.com/t016784d7db69638713.jpg",
-    "tags": "chinese",
-    "country": "HK",
-    "codec": "MP3",
-    "bitrate": 0
   },
   {
     "name": "深圳新聞廣播",
@@ -1807,15 +1852,6 @@
     "country": "TW",
     "codec": "MP3",
     "bitrate": 191
-  },
-  {
-    "name": "中國華藝廣播公司 AM873",
-    "url": "https://lhttp-hw.qtfm.cn/live/20500139/64k.mp3",
-    "favicon": "https://pic.qtfm.cn/sso/48/1648623555209_ZdXzVjyE7.jpeg",
-    "tags": "information,music",
-    "country": "TW",
-    "codec": "MP3",
-    "bitrate": 0
   },
   {
     "name": "中廣 I GO",
@@ -2538,6 +2574,33 @@
     "bitrate": 0
   },
   {
+    "name": "民本廣播 AM 1296",
+    "url": "https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am1296/playlist.m3u8",
+    "favicon": "https://ui-avatars.com/api/?name=%E6%B0%91%E6%9C%AC%E5%BB%A3%E6%92%AD+AM+1296&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+    "tags": "far-east,taiwan,tw",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 66
+  },
+  {
+    "name": "民本電台-1",
+    "url": "https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am1296/chunklist.m3u8",
+    "favicon": "",
+    "tags": "talk",
+    "country": "TW",
+    "codec": "UNKNOWN",
+    "bitrate": 0
+  },
+  {
+    "name": "民本電台-2",
+    "url": "https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am855/chunklist.m3u8",
+    "favicon": "",
+    "tags": "talk",
+    "country": "TW",
+    "codec": "UNKNOWN",
+    "bitrate": 0
+  },
+  {
     "name": "泉州金門-大金廣播電台",
     "url": "http://61.220.75.207:8106/",
     "favicon": "https://api.radiotw.com/images/tw/tw_484407.jpg",
@@ -2571,6 +2634,438 @@
     "tags": "chinese",
     "country": "TW",
     "codec": "UNKNOWN",
+    "bitrate": 0
+  },
+  {
+    "name": "101.1 BIG HEART FM",
+    "url": "http://162.220.162.10:8011/stream",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqDYrujwxE2yBwEKh2u8RjH7tmi6LGsImmWeCugDjLUQ&s",
+    "tags": "variety,world music",
+    "country": "MO",
+    "codec": "MP3",
+    "bitrate": 128
+  },
+  {
+    "name": "90.1 NBC FM - Narwee - 90.1 FM (AAC)",
+    "url": "https://studio.901nbcfm.com.au:8902/newstream",
+    "favicon": "https://i.ibb.co/L683p7B/147954-d2e590e6ccda4d25a7213e2565ed7274-mv2.png",
+    "tags": "community radio,local",
+    "country": "AU",
+    "codec": "AAC",
+    "bitrate": 0
+  },
+  {
+    "name": "91.5 HIT FM MACAU (成都）",
+    "url": "http://lhttp.qingting.fm/live/15318703/64k.mp3",
+    "favicon": "https://upload.wikimedia.org/wikipedia/zh/1/1b/CRI_Hit_FM_logo.png",
+    "tags": "hot ac,pop,top 40",
+    "country": "MO",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "CHAH \"My Radio 580\" Edmonton, AB",
+    "url": "https://ais-sa1.streamon.fm/7681_64k.mp3",
+    "favicon": "",
+    "tags": "multicultural,multilingual",
+    "country": "CA",
+    "codec": "MP3",
+    "bitrate": 70
+  },
+  {
+    "name": "CITYPlus FM",
+    "url": "https://stream.rcs.revma.com/9ykdmcawe1bwv",
+    "favicon": "https://cityplusfm.my/wp-content/uploads/2025/07/LOGO_画板-1-300x300.png",
+    "tags": "chinese,mandarin",
+    "country": "MY",
+    "codec": "AAC",
+    "bitrate": 0
+  },
+  {
+    "name": "Eight无限 FM",
+    "url": "https://stream.rcs.revma.com/qp0xrd9mtd3vv",
+    "favicon": "https://assets-mpa.eight.audio/media/Logo/logo-eight-wu-xian-1000x1000-09.jpg",
+    "tags": "contemporary hit radio",
+    "country": "MY",
+    "codec": "AAC",
+    "bitrate": 0
+  },
+  {
+    "name": "M80 Radio Macau - 80s",
+    "url": "https://stream-icy.bauermedia.pt/m8080.aac",
+    "favicon": "",
+    "tags": "classic hits",
+    "country": "MO",
+    "codec": "AAC",
+    "bitrate": 127
+  },
+  {
+    "name": "ma",
+    "url": "https://rfimandingue64k.ice.infomaniak.ch/rfimandingue-64k.mp3",
+    "favicon": "",
+    "tags": "info",
+    "country": "FR",
+    "codec": "MP3",
+    "bitrate": 64
+  },
+  {
+    "name": "Neon Current",
+    "url": "https://stream.neoncurrent.dev/radio.mp3",
+    "favicon": "https://radio.neoncurrent.dev/static/brand/icon-512.png",
+    "tags": "ai music,electronic,jazz,mandopop,original music,pop,reggae,rock,talk,various",
+    "country": "SG",
+    "codec": "MP3",
+    "bitrate": 192
+  },
+  {
+    "name": "Radio Maria Chinese",
+    "url": "https://onair7.xdevel.com/proxy/xautocloud_nwct_1310?mp=/;stream/",
+    "favicon": "",
+    "tags": "catholic,christian",
+    "country": "CN",
+    "codec": "MP3",
+    "bitrate": 128
+  },
+  {
+    "name": "Radio Top 80 Macau 強電台 - 89.9 FM",
+    "url": "http://live.top80.fm:8086/;",
+    "favicon": "https://img.radios.com.br/radio/xl/radio232214_1699645003.jpg",
+    "tags": "2000s,80s,90s,classic hits,retro",
+    "country": "MO",
+    "codec": "MP3",
+    "bitrate": 320
+  },
+  {
+    "name": "RTHK Putonghua Channel",
+    "url": "http://stm.rthk.hk/radiopth",
+    "favicon": "",
+    "tags": "hong kong",
+    "country": "CN",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "RTP Macau - 97.1 FM",
+    "url": "https://radiocast.rtp.pt/antena1madeira80a.mp3",
+    "favicon": "https://madeira.rtp.pt/favicon.ico",
+    "tags": "music,news",
+    "country": "MO",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "SBS PopAsia",
+    "url": "https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web",
+    "favicon": "https://www.sbs.com.au/_next/static/img/language/app-icon_128x128-18ef105.png",
+    "tags": "c-pop,cantonese,chinese pop,cpop,hong kong music,j-pop,japanese music,jpop,k-pop,korean music,kpop,multicultural,pop music,taiwanese pop",
+    "country": "AU",
+    "codec": "AAC+",
+    "bitrate": 97
+  },
+  {
+    "name": "Singapore Chinese POP YES FM 933",
+    "url": "https://22893.live.streamtheworld.com/YES933_SC?dist=radiosingapore",
+    "favicon": "",
+    "tags": "pop",
+    "country": "SG",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Sound of Hope Australia Mandarin",
+    "url": "https://ozvoice.out.airtime.pro/ozvoice_a",
+    "favicon": "",
+    "tags": "australia,mandarin",
+    "country": "AU",
+    "codec": "MP3",
+    "bitrate": 128
+  },
+  {
+    "name": "警察廣播電台 - 全國治安交通網",
+    "url": "http://stream.pbs.gov.tw:1935/live/mp3:PBS/playlist.m3u8",
+    "favicon": "",
+    "tags": "local news,traffic",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 128
+  },
+  {
+    "name": "警察廣播電台 - 台北台",
+    "url": "http://stream.pbs.gov.tw:1935/live/TPS/playlist.m3u8",
+    "favicon": "",
+    "tags": "local news,traffic",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 128
+  },
+  {
+    "name": "警察廣播電臺 - 全國治安交通網 FM 104.9",
+    "url": "https://stream.pbs.gov.tw/live/PBS/playlist.m3u8",
+    "favicon": "https://www.pbs.npa.gov.tw/static/images/favicon.ico",
+    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 128
+  },
+  {
+    "name": "警察廣播電臺 - 宜蘭分臺 FM 101.3",
+    "url": "https://stream.pbs.gov.tw/live/ELS/playlist.m3u8",
+    "favicon": "https://www.pbs.npa.gov.tw/static/images/favicon.ico",
+    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 128
+  },
+  {
+    "name": "警察廣播電臺 - 新竹分臺 AM 1512",
+    "url": "https://stream.pbs.gov.tw/live/SCS/playlist.m3u8",
+    "favicon": "https://www.pbs.npa.gov.tw/static/images/favicon.ico",
+    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 128
+  },
+  {
+    "name": "警察廣播電臺 - 臺中分臺 FM 94.5",
+    "url": "https://stream.pbs.gov.tw/live/TCS/playlist.m3u8",
+    "favicon": "",
+    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 128
+  },
+  {
+    "name": "警察廣播電臺 - 臺北分臺 FM 94.3",
+    "url": "https://stream.pbs.gov.tw/live/TPS/playlist.m3u8",
+    "favicon": "https://www.pbs.npa.gov.tw/static/images/favicon.ico",
+    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 128
+  },
+  {
+    "name": "警察廣播電臺 - 臺南分臺 AM 1314",
+    "url": "https://stream.pbs.gov.tw/live/TNS/playlist.m3u8",
+    "favicon": "https://www.pbs.npa.gov.tw/static/images/favicon.ico",
+    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 128
+  },
+  {
+    "name": "警察廣播電臺 - 臺東分臺 FM 94.3",
+    "url": "https://stream.pbs.gov.tw/live/TTS/playlist.m3u8",
+    "favicon": "https://www.pbs.npa.gov.tw/static/images/favicon.ico",
+    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 128
+  },
+  {
+    "name": "警察廣播電臺 - 花蓮分臺 FM 94.3",
+    "url": "https://stream.pbs.gov.tw/live/HLS/playlist.m3u8",
+    "favicon": "https://www.pbs.npa.gov.tw/static/images/favicon.ico",
+    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 128
+  },
+  {
+    "name": "警察廣播電臺 - 高雄分臺 FM 93.1",
+    "url": "https://stream.pbs.gov.tw/live/KSS/playlist.m3u8",
+    "favicon": "https://www.pbs.npa.gov.tw/static/images/favicon.ico",
+    "tags": "emergency & public safety,government,local traffic & weather,news,traffic,weather",
+    "country": "TW",
+    "codec": "AAC",
+    "bitrate": 128
+  },
+  {
+    "name": "A1中文电台",
+    "url": "http://s2.voscast.com:9530/",
+    "favicon": "https://www.a1chineseradio.ca/images/a1_logo_114x114.png",
+    "tags": "chinese,news,talk",
+    "country": "CA",
+    "codec": "MP3",
+    "bitrate": 64
+  },
+  {
+    "name": "C-Pop (Chinese Popular Music)",
+    "url": "http://213.141.131.10:8000/cpop",
+    "favicon": "http://radcap.ru/graf2/radcaplogo.png",
+    "tags": "chinese pop,cpop",
+    "country": "RU",
+    "codec": "AAC+",
+    "bitrate": 320
+  },
+  {
+    "name": "Gachi Station #1",
+    "url": "https://stream.zeno.fm/y513614qvzzuv",
+    "favicon": "https://images.zeno.fm/vbDcIPCT67c4hqHWfhezqD6K2482ISHirz9sZK9SsTM/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNnNGRtNjZBc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNRaG9MWWx3Z01vZ0VFZW1WdWJ3L2ltYWdlLz91PTE3MjU4MzkwNDYwNTQ.webp",
+    "tags": "chinese,gachibass,gachimuchi,gachiremix,jazz,meme music,music,pop music,rap,russian,russian hits,russian pop,russian rock,trap,ukrainian,гачи,диско,классическая музыка,лëгкая музыка,металл,поп-музыка,популярная музыка,россия,русская популярная музыка,современная музыка,электронная музыка",
+    "country": "AQ",
+    "codec": "MP3",
+    "bitrate": 128
+  },
+  {
+    "name": "Gachi Station #2",
+    "url": "https://stream.zeno.fm/p7ume1dmbd0uv",
+    "favicon": "https://images.zeno.fm/8hwRuEzG_asll1FvW-o7fWkMB6MNRZ_ZQdspvZ9rw_A/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNnNGRtNjZBc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURRdk95bWtnc01vZ0VFZW1WdWJ3L2ltYWdlLz91PTE3MjU4Mzk1Mzg0MzQ.webp",
+    "tags": "chinese,gachi,gachibass,gachimuchi,gachiremix,local music,music,philosophy,pop music,regional music,russia,russian,russian hits,russian music,russian pop,russian rock,ukrainian,классическая музыка,лëгкая музыка,музыка,поп-музыка,популярная музыка,разная музыка,русская популярная музыка,русский,русский рок,русский шансон,современная музыка,танцевальная музыка,электронная музыка",
+    "country": "AQ",
+    "codec": "MP3",
+    "bitrate": 128
+  },
+  {
+    "name": "Jujube Radio Chinese Classics",
+    "url": "https://jujuberadio.com/chinese",
+    "favicon": "https://jujuberadio.com/favicon.ico",
+    "tags": "cantopop,chinese pop,mandopop",
+    "country": "CY",
+    "codec": "MP3",
+    "bitrate": 192
+  },
+  {
+    "name": "KQEV 104.7 Walnut, California",
+    "url": "http://livecast1.soundofhope.org:2086/KQEVLPlive",
+    "favicon": "https://i0.wp.com/fm1047.net/wp-content/uploads/2017/07/vola_fb-e1535406187945.jpg",
+    "tags": "chinese pop",
+    "country": "US",
+    "codec": "MP3",
+    "bitrate": 128
+  },
+  {
+    "name": "Melody FM",
+    "url": "https://stream.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8",
+    "favicon": "",
+    "tags": "chinese,music,pop",
+    "country": "MY",
+    "codec": "AAC",
+    "bitrate": 22
+  },
+  {
+    "name": "MY FM",
+    "url": "https://stream.rcs.revma.com/hc3unrtbv4uvv/hls.m3u8",
+    "favicon": "",
+    "tags": "chinese,music,pop",
+    "country": "MY",
+    "codec": "AAC",
+    "bitrate": 22
+  },
+  {
+    "name": "Radio Caprice - Cantopop",
+    "url": "http://79.120.12.130:8000/cantopop",
+    "favicon": "http://radcap.ru/favicon.ico",
+    "tags": "cantopop,chinese pop,radcap,radio caprice",
+    "country": "RU",
+    "codec": "AAC+",
+    "bitrate": 320
+  },
+  {
+    "name": "Russian Chinese Music Radio 俄中音乐台",
+    "url": "https://stream.zeno.fm/txtltqtgns3vv",
+    "favicon": "https://zeno.fm/_ipx/s_144x144/https://images.zeno.fm/mbJSwjdvufKSZwd5muvETvRtJzrpGbRPcDzloeSzJMc/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvNjVhMTJkM2EtYWM4NC00Njg4LTlmYjktN2RmZjZmMTgzMWNhL2ltYWdlLz91PTE3Mzg4NTk2NzIwMDA.webp",
+    "tags": "chinese,chinese pop,russian,russian pop",
+    "country": "CN",
+    "codec": "MP3",
+    "bitrate": 128
+  },
+  {
+    "name": "Shenzhen Music Radio 深圳飞扬971",
+    "url": "https://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8",
+    "favicon": "https://sao.fm/wp-content/uploads/20220725223526776-300x300.jpg",
+    "tags": "chinese music,guangzhou info",
+    "country": "CN",
+    "codec": "UNKNOWN",
+    "bitrate": 229
+  },
+  {
+    "name": "Translation of the Quran in Chinese",
+    "url": "https://serverkw.quran-uni.com:8138/;",
+    "favicon": "",
+    "tags": "chinese,islam,islamic,quran,religion",
+    "country": "KW",
+    "codec": "MP3",
+    "bitrate": 128
+  },
+  {
+    "name": "UFM100.3",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac",
+    "favicon": "",
+    "tags": "chinese,mandopop,pop,singapore",
+    "country": "SG",
+    "codec": "AAC+",
+    "bitrate": 64
+  },
+  {
+    "name": "Universal Health Radio (中文)",
+    "url": "https://radio.universalhealthradio.org/uhr-zh.mp3",
+    "favicon": "https://universalhealthradio.org/favicon.png",
+    "tags": "cdc,chinese,education,fda,health,news,public health,who",
+    "country": "CN",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "德兴之声国际广播 DeXing International",
+    "url": "http://player4.juyun.tv/camera/158562106.m3u8?",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/b21bb051f8198618367a8d10d6bf39738bd4b31c485e?x-bce-process=image/format,f_auto/watermark,image_d2F0ZXIvYmFpa2UyNzI,g_7,xp_5,yp_5,P_20",
+    "tags": "chinese",
+    "country": "CN",
+    "codec": "UNKNOWN",
+    "bitrate": 0
+  },
+  {
+    "name": "新西兰中文广播电台 FM90.6 Radio Chinese",
+    "url": "https://s26.myradiostream.com:20274/listen.mp3",
+    "favicon": "https://fm906.co.nz/images/nzc-logo.jpg",
+    "tags": "chinese,culture,information,lifestyle,music,new zealand",
+    "country": "NZ",
+    "codec": "MP3",
+    "bitrate": 128
+  },
+  {
+    "name": "江苏经典流行音乐广播",
+    "url": "https://lhttp.qtfm.cn/live/4938/64k.mp3",
+    "favicon": "https://www.vojs.cn/favicon.ico",
+    "tags": "chinese pop",
+    "country": "CN",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "美国中文电台-旧金山",
+    "url": "http://radiokest.serverroom.us:6670/;?type=http&nocache=3295",
+    "favicon": "",
+    "tags": "chinese,news,public radio",
+    "country": "US",
+    "codec": "MP3",
+    "bitrate": 32
+  },
+  {
+    "name": "美国中文电台-西雅图",
+    "url": "http://kxparadio.serverroom.us:5852/stream.mp3",
+    "favicon": "",
+    "tags": "chinese,news",
+    "country": "US",
+    "codec": "MP3",
+    "bitrate": 128
+  },
+  {
+    "name": "邢台新闻广播",
+    "url": "http://lhttp.qingting.fm/live/20211628/64k.mp3",
+    "favicon": "",
+    "tags": "chinese,hopei,news,public radio",
+    "country": "CN",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "青岛FM9.26",
+    "url": "https://lhttp.qtfm.cn/live/20176/64k.mp3",
+    "favicon": "http://pic.qtfm.cn/2022/0928/20220928050416.jpeg",
+    "tags": "chinese pop,life,local radio",
+    "country": "CN",
+    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -2790,15 +3285,6 @@
     "bitrate": 0
   },
   {
-    "name": "Anqing Rural Radio 1584/90.3",
-    "url": "https://lhttp.qingting.fm/live/1966/64k.mp3",
-    "favicon": "https://www.programmes-radio.com/media/stream/d6399d4e-c49c-4985-9fd3-40e84e04ec13_31828E074C0973B76199D7689B833467_201961502112470030.jpg",
-    "tags": "Variety;News",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
     "name": "Anshun Comprehensive Broadcasting 105.9",
     "url": "http://lhttp.qingting.fm/live/5022203/64k.mp3",
     "favicon": "https://pic.qingting.fm/2018/0719/20180719103548.jpeg!200",
@@ -2821,6 +3307,24 @@
     "url": "https://lhttp.qingting.fm/live/20209339/64k.mp3",
     "favicon": "http://epg.guojitv.com/upfile/9758d9b4-bcbf-4ad0-a50c-75028ec2d3fc.jpg",
     "tags": "Variety;News",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Anyang News Comprehensive Broadcasting",
+    "url": "https://lhttp.qtfm.cn/live/15318224/64k.mp3",
+    "favicon": "http://pic.qingting.fm/2021/0215/20210215102555.png",
+    "tags": "News;Public",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Anyang Life Broadcasting 100.8",
+    "url": "https://lhttp.qingting.fm/live/2123/64k.mp3",
+    "favicon": "http://www.aynews.net.cn/_CMS_NEWS_IMG_/upload1/20190313/92201552452557980.jpg",
+    "tags": "Lifestyle;Culture",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -2880,15 +3384,6 @@
     "bitrate": 0
   },
   {
-    "name": "AsiaFM HD Music Station",
-    "url": "https://lhttp.qingting.fm/live/5022405/64k.mp3",
-    "favicon": "https://pic.qingting.fm/2015/0909/20150909150229198.jpg!200",
-    "tags": "80s;Hits",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
     "name": "Attitude Radio",
     "url": "http://lhttp.qingting.fm/live/4917/64k.mp3",
     "favicon": "http://weiyinyue.music.sina.com.cn/movie_game/1418886199232.jpg",
@@ -2934,9 +3429,9 @@
     "bitrate": 0
   },
   {
-    "name": "Baoshan Comprehensive Broadcasting 98.7",
-    "url": "https://lhttp.qingting.fm/live/5022446/64k.mp3",
-    "favicon": "https://pic.qingting.fm/2015/0730/20150730170512634.jpg!200",
+    "name": "Baohe People's Broadcasting Station",
+    "url": "http://lhttp.qingting.fm/live/5022668/64k.mp3",
+    "favicon": "https://kuasark.com/files/stations-logos/default4.png",
     "tags": "News;Talk",
     "country": "",
     "codec": "MP3",
@@ -3012,6 +3507,15 @@
     "tags": "Traffic;News",
     "country": "",
     "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Bayuquan Comprehensive News Broadcast",
+    "url": "http://live.xmcdn.com/live/2733/64.m3u8",
+    "favicon": "https://imagev2.xmcdn.com/storages/a7e0-audiofreehighqps/18/F9/CMCoOR8DgRKtAAI5ngBlxOjc.png!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios",
+    "tags": "News;Public",
+    "country": "",
+    "codec": "HLS",
     "bitrate": 0
   },
   {
@@ -3102,15 +3606,6 @@
     "tags": "Traffic;Talk",
     "country": "",
     "codec": "HLS",
-    "bitrate": 0
-  },
-  {
-    "name": "Bengbu Comprehensive Broadcasting 107.9",
-    "url": "http://lhttp.qingting.fm/live/20154/64k.mp3",
-    "favicon": "https://cdn-radiotime-logos.tunein.com/s112177d.png",
-    "tags": "News;Talk",
-    "country": "",
-    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -3393,6 +3888,15 @@
     "bitrate": 0
   },
   {
+    "name": "Changshu People's Broadcasting Station",
+    "url": "http://lhttp.qingting.fm/live/2792/64k.mp3",
+    "favicon": "https://pic3.zhimg.com/v2-5888e7724c4ab0da372f834fca91819e_b.jpg",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Changxing Radio",
     "url": "https://lhttp.qingting.fm/live/5022311/64k.mp3",
     "favicon": "https://pic.qingting.fm/2017/07/05/partner_04371f9ac0c7bd267ff5611a81e24e2b.png",
@@ -3408,6 +3912,33 @@
     "tags": "News;Talk",
     "country": "",
     "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Chaochow News Radio",
+    "url": "http://ls.qingting.fm/live/4596.m3u8",
+    "favicon": "http://pic.qingting.fm/2015/0427/20150427150434900.jpg",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Chaochow Opera Radio",
+    "url": "http://ls.qingting.fm/live/4595.m3u8",
+    "favicon": "http://pic.qingting.fm/2015/0427/20150427150246450.jpg",
+    "tags": "Folk;Opera",
+    "country": "",
+    "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Chaochow Traffic & Music Radio",
+    "url": "http://ls.qingting.fm/live/4594.m3u8",
+    "favicon": "http://pic.qingting.fm/2012/0906/20120906035229820.jpg",
+    "tags": "Traffic;News",
+    "country": "",
+    "codec": "HLS",
     "bitrate": 0
   },
   {
@@ -3456,6 +3987,33 @@
     "bitrate": 0
   },
   {
+    "name": "Chaozhou Traffic Music Broadcasting 91.4",
+    "url": "http://lhttp.qingting.fm/live/4594/64k.mp3",
+    "favicon": "https://pic.qtfm.cn/2012/0906/20120906035229820.jpg!200",
+    "tags": "News;Traffic",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Chaozhou Opera Broadcasting 103.1",
+    "url": "http://lhttp.qingting.fm/live/4595/64k.mp3",
+    "favicon": "https://pic.qtfm.cn/2015/0427/20150427150246450.jpg!200",
+    "tags": "Opera;Folk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Chaozhou Comprehensive Broadcasting 94.0",
+    "url": "http://lhttp.qingting.fm/live/4596/64k.mp3",
+    "favicon": "https://m.mlzhongguo.com/uploads/image/05/15892605753112.jpg",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Chengde News Comprehensive Broadcasting 89.1",
     "url": "http://lhttp.qingting.fm/live/20500052/64k.mp3",
     "favicon": "https://pic.qingting.fm/2020/0417/20200417062536.png!200",
@@ -3492,12 +4050,48 @@
     "bitrate": 0
   },
   {
+    "name": "Chengdu Economic Broadcasting 105.6",
+    "url": "http://livecdn.pull.cdbs.com.cn/live/fm1056/playlist.m3u8",
+    "favicon": "http://www.tcvox.com/uploadfile/2017/0316/20170316030019976.png",
+    "tags": "Business;News",
+    "country": "",
+    "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Chengdu News Broadcast 99.8",
+    "url": "http://livecdn.pull.cdbs.com.cn/live/fm998/playlist.m3u8",
+    "favicon": "http://pic.qingting.fm/2015/1216/20151216141201263.jpg",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "HLS",
+    "bitrate": 0
+  },
+  {
     "name": "Chengdu People's Broadcasting Station 103.1",
     "url": "https://lhttp.qingting.fm/live/20211637/64k.mp3",
     "favicon": "http://www.tvyan.com/uploads/dianshi/chengwu1.jpg",
     "tags": "News;Talk",
     "country": "",
     "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Chengdu Traffic Arts Broadcasting 91.4",
+    "url": "http://livecdn.pull.cdbs.com.cn/live/fm914/playlist.m3u8",
+    "favicon": "http://www.cdbs.com.cn/statics/images/weixin/fm91.4a.jpg",
+    "tags": "News;Traffic",
+    "country": "",
+    "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Chengdu Story Broadcasting 88.2",
+    "url": "http://livecdn.pull.cdbs.com.cn/live/fm882/playlist.m3u8",
+    "favicon": "http://www.cdbs.com.cn/statics/images/weixin/fm88.2.jpg",
+    "tags": "Culture;Education",
+    "country": "",
+    "codec": "HLS",
     "bitrate": 0
   },
   {
@@ -3516,6 +4110,24 @@
     "tags": "Culture;Pop",
     "country": "",
     "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Chengtu News Radio",
+    "url": "http://ls.qingting.fm/live/4897.m3u8",
+    "favicon": "http://pic.qingting.fm/2015/1216/20151216141201263.jpg",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Chengtu Story Radio 88.2",
+    "url": "http://lhttp.qingting.fm/live/5022004/64k.mp3",
+    "favicon": "https://www.onlineradiobin.com/radio-icon/cn/cn.chengtustory.webp",
+    "tags": "Variety;News",
+    "country": "",
+    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -3588,15 +4200,6 @@
     "tags": "News;Talk",
     "country": "",
     "codec": "HLS",
-    "bitrate": 0
-  },
-  {
-    "name": "China Traffic Broadcasting 100.4",
-    "url": "http://live02.rfi.fr/rfienchinois-64.mp3",
-    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG8JoYGZmo3qfoZqI-CBoiDQ-u7avLio9Yly8-UnYjG7Ln4iVCxQ7HH0yvRNrQUYvkJK8&usqp=CAU",
-    "tags": "News;Traffic",
-    "country": "",
-    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -3969,6 +4572,15 @@
     "bitrate": 0
   },
   {
+    "name": "Dalian Jinpu New District Comprehensive Radio 104.3",
+    "url": "http://lhttp.qingting.fm/live/15318307/64k.mp3",
+    "favicon": "https://upload.wikimedia.org/wikipedia/zh/5/52/Dalian_TV_logo.jpg",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Dalian Music Broadcasting 106.7",
     "url": "http://lhttp.qingting.fm/live/1084/64k.mp3",
     "favicon": "https://pic.qingting.fm/2019/0321/20190321102601.jpeg!200",
@@ -4095,15 +4707,6 @@
     "bitrate": 0
   },
   {
-    "name": "Dehong Transportation and Tourism Broadcasting",
-    "url": "https://lhttp.qingting.fm/live/5022548/64k.mp3",
-    "favicon": "https://cdnproduce.yunshicloud.com/dehong/FABU_YUNSHI/7EBB071086CD4CF7B43C09D83DEB6B38/8AB0B9A517C940A98656229C553DF1A6.jpg",
-    "tags": "Traffic;Tourism",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
     "name": "Dehui Comprehensive Broadcasting",
     "url": "http://stream11.jlntv.cn/dehuigb/playlist.m3u8",
     "favicon": "http://www.tvyan.com/uploads/dianshi/dehuitai.jpg",
@@ -4117,15 +4720,6 @@
     "url": "https://lhttp.qtfm.cn/live/5022077/64k.mp3",
     "favicon": "https://imgsa.baidu.com/forum/pic/item/c51928a85edf8db1c24ba8330923dd54574e74fd.jpg",
     "tags": "Oldies;News",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
-    "name": "Dengfeng People's Broadcasting Station 89.1",
-    "url": "https://lhttp.qingting.fm/live/5022077/64k.mp3",
-    "favicon": "https://c-ssl.duitang.com/uploads/item/201802/12/20180212025923_riiok.jpg",
-    "tags": "News;Talk",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -4158,6 +4752,15 @@
     "bitrate": 0
   },
   {
+    "name": "Dingxi Traffic Broadcasting 88.5",
+    "url": "http://lhttp.qingting.fm/live/20212230/64k.mp3",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/fd039245d688d43f51c94ea5721ed21b0ef43b01?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2UxMTY=,g_7,xp_5,yp_5",
+    "tags": "News;Traffic",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Dingzhou People's Broadcasting Station",
     "url": "http://lhttp.qingting.fm/live/20211638/64k.mp3",
     "favicon": "http://www.tvyan.com/uploads/dianshi/dingzhoutai.jpg",
@@ -4180,6 +4783,15 @@
     "url": "https://lhttp.qingting.fm/live/1085/64k.mp3",
     "favicon": "https://pic.qtfm.cn/sso/198/1572602808032_aLDLW2SXN.jpeg!200",
     "tags": "Sports;Talk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "DLR-5 Dalian Music Broadcasting 106.7",
+    "url": "https://lhttp.qingting.fm/live/1084/64k.mp3",
+    "favicon": "https://www.programmes-radio.com/media/stream/659f6c4a-9c6b-4b55-84c8-d499c4181461_228F92824316BC912D92D3E34F72EB0D_guangbo6.jpg",
+    "tags": "Pop;Youth",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -4230,6 +4842,15 @@
     "bitrate": 0
   },
   {
+    "name": "Dunhua Comprehensive Broadcasting",
+    "url": "http://stream9.jlntv.cn/dhgb/playlist.m3u8",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/95eef01f3a292df5e0fe51000a614b6034a85edfd5df?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2U4MA==,g_7,xp_5,yp_5/format,f_auto",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "HLS",
+    "bitrate": 0
+  },
+  {
     "name": "Early Morning Music Station",
     "url": "http://lhttp.qingting.fm/live/4915/64k.mp3",
     "favicon": "https://h5.sinaimg.cn/m/weibo-lite/appicon.png",
@@ -4245,6 +4866,24 @@
     "tags": "News;Talk",
     "country": "",
     "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Enshi Traffic Music Broadcasting 94.0",
+    "url": "https://live.xmcdn.com/live/1434/64.m3u8",
+    "favicon": "https://imagev2.xmcdn.com/group75/M06/D6/27/wKgO3V6G9RuBy8EtAAFfL6v34e0115.png!strip=1&quality=7&magick=webp&op_type=5&upload_type=cover&name=web_large&device_type=ios",
+    "tags": "News;Traffic",
+    "country": "",
+    "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Ezhou Comprehensive Broadcasting",
+    "url": "https://lhttp.qingting.fm/live/21025/64k.mp3",
+    "favicon": "https://www.tvchinese.net/uploads/tv/ezggpd.jpg",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -4446,6 +5085,15 @@
     "bitrate": 0
   },
   {
+    "name": "Gansu News Comprehensive Broadcasting",
+    "url": "http://lhttp.qingting.fm/live/5022622/64k.mp3",
+    "favicon": "https://pic.qingting.fm/2020/0521/20200521042916.jpeg!200",
+    "tags": "Talk;News",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Gansu Rural Radio 92.2",
     "url": "http://lhttp.qingting.fm/live/3941/64k.mp3",
     "favicon": "https://static-media.streema.com/media/cache/4e/5a/4e5a949173821307aecd05404fab9695.jpg",
@@ -4458,24 +5106,6 @@
     "name": "Gansu Traffic Broadcasting 103.5",
     "url": "https://lhttp.qingting.fm/live/3939/64k.mp3",
     "favicon": "https://pic.qingting.fm/2020/0405/20200405122429.jpeg!200",
-    "tags": "Traffic;News",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
-    "name": "Ganzhou Comprehensive Broadcasting 93.7",
-    "url": "https://lhttp.qingting.fm/live/20266/64k.mp3",
-    "favicon": "https://pic.qtfm.cn/2020/0406/20200406074531.jpeg!200",
-    "tags": "News;Talk",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
-    "name": "Ganzhou Traffic Music Broadcasting 94.5",
-    "url": "https://lhttp.qingting.fm/live/4942/64k.mp3",
-    "favicon": "https://pic.qtfm.cn/2023/0504/20230504054309.png!200",
     "tags": "Traffic;News",
     "country": "",
     "codec": "MP3",
@@ -4506,6 +5136,24 @@
     "tags": "Anime;Soundtracks",
     "country": "",
     "codec": "AUDIO",
+    "bitrate": 0
+  },
+  {
+    "name": "Golden State Broadcasting",
+    "url": "https://lhttp.qingting.fm/live/15318307/64k.mp3",
+    "favicon": "https://cdn-radiotime-logos.tunein.com/s164279d.png",
+    "tags": "Lifestyle;News",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Gongyi Comprehensive Broadcasting 98.2",
+    "url": "https://lhttp.qingting.fm/live/5022551/64k.mp3",
+    "favicon": "http://www.666scly.com/img/logo/20150824162437870.jpg",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -4551,6 +5199,15 @@
     "tags": "news;talk",
     "country": "",
     "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Guangdong Radio Suixi Station 104.8",
+    "url": "https://lhttp.qtfm.cn/live/1284/64k.mp3",
+    "favicon": "https://pic.qingting.fm/2019/0807/20190807055844.png",
+    "tags": "talk;news",
+    "country": "",
+    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -4860,6 +5517,15 @@
     "bitrate": 0
   },
   {
+    "name": "Haikow Comprehensive Broadcasting 101.8",
+    "url": "https://lhttp.qtfm.cn/live/5022015/64k.mp3?app",
+    "favicon": "https://imgsa.baidu.com/forum/pic/item/1c4cf9dde71190efd85a8f9ace1b9d16fcfa604f.jpg",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Haikow Music Radio 91.6",
     "url": "http://live.xmcdn.com/live/1586/64.m3u8",
     "favicon": "http://pic.qingting.fm/2018/0102/20180102115350.jpeg",
@@ -4878,10 +5544,10 @@
     "bitrate": 0
   },
   {
-    "name": "Haimen Traffic Music Station 100.6",
-    "url": "https://lhttp.qtfm.cn/live/5022640/64k.mp3",
-    "favicon": "https://pic.qtfm.cn/2015/0925/20150925142756536.jpg",
-    "tags": "Oldies;Hits",
+    "name": "Haikow News Radio",
+    "url": "http://lhttp.qingting.fm/live/5022015/64k.mp3",
+    "favicon": "http://pic.qingting.fm/2017/0309/20170309042216.jpeg",
+    "tags": "News;Talk",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -5445,10 +6111,55 @@
     "bitrate": 0
   },
   {
+    "name": "Hohhot Comprehensive Broadcasting 92.9",
+    "url": "https://lhttp.qingting.fm/live/5021543/64k.mp3",
+    "favicon": "http://www.0471tv.org.cn/favicon.ico",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Hohhot Traffic Broadcasting 107.4",
+    "url": "https://lhttp.qingting.fm/live/5021545/64k.mp3",
+    "favicon": "https://pic.qingting.fm/2015/0324/20150324134601677.jpg!200",
+    "tags": "Traffic;News",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Hopei Travel Radio",
     "url": "http://ls.qingting.fm/live/1651.m3u8",
     "favicon": "http://www.hebtv.com/favicon.ico",
     "tags": "Tourism;Culture",
+    "country": "",
+    "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Hotse Music Radio",
+    "url": "http://live.hznet.tv:1935/live/live918/32K/tzwj_video.m3u8",
+    "favicon": "https://www.thehandbook.com/cdn-cgi/image/width=300,height=300,fit=cover,q=80,format=webp/https://files.thehandbook.com/uploads/2021/03/aauvwnhsrd3eoldpx7sxwjwr7oj8qo5mx0oghgqhhhkys800-c-k-c0x00ffffff-no-rj.jpg",
+    "tags": "Pop;Rock",
+    "country": "",
+    "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Hotse News Radio",
+    "url": "http://live.hznet.tv:1935/live/live875/32K/tzwj_video.m3u8",
+    "favicon": "https://www.thehandbook.com/cdn-cgi/image/width=300,height=300,fit=cover,q=80,format=webp/https://files.thehandbook.com/uploads/2021/03/aauvwnhsrd3eoldpx7sxwjwr7oj8qo5mx0oghgqhhhkys800-c-k-c0x00ffffff-no-rj.jpg",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Hotse Traffic Radio",
+    "url": "http://live.hznet.tv:1935/live/live948/32K/tzwj_video.m3u8",
+    "favicon": "https://www.thehandbook.com/cdn-cgi/image/width=300,height=300,fit=cover,q=80,format=webp/https://files.thehandbook.com/uploads/2021/03/aauvwnhsrd3eoldpx7sxwjwr7oj8qo5mx0oghgqhhhkys800-c-k-c0x00ffffff-no-rj.jpg",
+    "tags": "News;Traffic",
     "country": "",
     "codec": "HLS",
     "bitrate": 0
@@ -5460,15 +6171,6 @@
     "tags": "News;Public",
     "country": "",
     "codec": "HLS",
-    "bitrate": 0
-  },
-  {
-    "name": "Huadu People's Broadcasting Station 100.5",
-    "url": "https://lhttp.qingting.fm/live/1263/64k.mp3",
-    "favicon": "https://pic.qingting.fm/2020/0929/20200929113150.jpeg!200",
-    "tags": "Talk;News",
-    "country": "",
-    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -5589,6 +6291,15 @@
     "bitrate": 0
   },
   {
+    "name": "Huaiyuan Radio",
+    "url": "https://lhttp.qingting.fm/live/5021993/64k.mp3",
+    "favicon": "http://tiebapic.baidu.com/forum/pic/item/50446ccf3bc79f3deafe67d9ffa1cd11738b29b1.jpg",
+    "tags": "Hits;Lounge",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Huanren People's Broadcasting Station 96.5",
     "url": "http://lhttp.qingting.fm/live/5022699/64k.mp3",
     "favicon": "https://pic.qtfm.cn/2022/1101/20221101044926.jpeg!200",
@@ -5656,6 +6367,15 @@
     "url": "http://lhttp.qingting.fm/live/20207782/64k.mp3",
     "favicon": "https://bkimg.cdn.bcebos.com/pic/2fdda3cc7cd98d10e11cacc5243fb80e7aec907e?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2UyNzI=,g_7,xp_5,yp_5",
     "tags": "Variety;News",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Huizhou Comprehensive Broadcasting 100.0",
+    "url": "https://lhttp.qtfm.cn/live/5016/64k.mp3",
+    "favicon": "https://pic.qingting.fm/2021/0810/20210810093440.jpeg",
+    "tags": "News;Talk",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -5760,10 +6480,10 @@
     "bitrate": 0
   },
   {
-    "name": "Huzhou Comprehensive Broadcasting 105.0",
-    "url": "https://lhttp.qingting.fm/live/2810/64k.mp3",
-    "favicon": "http://imagev2.xmcdn.com/group77/M00/94/0E/wKgO316C-BCCNS5kAABGYp1oTJE013.png!op_type=5&upload_type=cover&device_type=ios&name=small",
-    "tags": "News;Talk",
+    "name": "Huojia People's Broadcasting Station",
+    "url": "http://lhttp.qingting.fm/live/5021919/64k.mp3",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/caef76094b36acaf2edd03c5c1909a1001e9390136fa?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2U5Mg==,g_7,xp_5,yp_5",
+    "tags": "Lifestyle;Culture",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -5815,15 +6535,6 @@
   },
   {
     "name": "Inner Mongolia Traffic Voice 105.6",
-    "url": "http://lhttp.qingting.fm/live/1884/64k.mp3",
-    "favicon": "http://img.nmtv.cn/material/live/img/177x130/2017/07/20170730191712sCci.png",
-    "tags": "Traffic;News",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
-    "name": "Inner Mongolia Traffic Voice 105.6",
     "url": "http://satellitepull.cnr.cn/live/wx32nmgjtgb/playlist.m3u8",
     "favicon": "http://n.sinaimg.cn/sinacn16/267/w640h427/20180826/9c42-hifuvph1069926.jpg",
     "tags": "News;Traffic",
@@ -5856,6 +6567,24 @@
     "tags": "News;Talk",
     "country": "",
     "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Jiangmen Radio Travel Voice",
+    "url": "http://lhttp.qingting.fm/live/1283/64k.mp3",
+    "favicon": "https://pic.qtfm.cn/2013/channel_logo/1283.jpg!200",
+    "tags": "Tourism;Lifestyle",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Jiangmen Radio Comprehensive Broadcasting",
+    "url": "http://lhttp.qingting.fm/live/1282/64k.mp3",
+    "favicon": "http://www.jmtv.cn//img/jmtv_new.ico",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -6024,6 +6753,15 @@
     "name": "Jiangyin People's Broadcasting Station 90.7",
     "url": "http://lhttp.qingting.fm/live/2789/64k.mp3",
     "favicon": "https://bkimg.cdn.bcebos.com/pic/adaf2edda3cc7cd98d1092fbf448363fb80e7bec3bf5?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2U4MA==,g_7,xp_5,yp_5",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Jiaozuo News Comprehensive Broadcasting 96.3",
+    "url": "https://lhttp.qtfm.cn/live/5022557/64k.mp3",
+    "favicon": "https://pic.qtfm.cn/2018/0912/20180912062044.jpeg",
     "tags": "News;Talk",
     "country": "",
     "codec": "MP3",
@@ -6282,15 +7020,6 @@
     "bitrate": 0
   },
   {
-    "name": "Jinshan People's Broadcasting Station 105.1",
-    "url": "https://lhttp.qingting.fm/live/4022/64k.mp3",
-    "favicon": "https://tva1.sinaimg.cn/crop.0.0.179.179.180/7e50ec1egw1egsnfht2dhj20500503yi.jpg?KID=imgbed,tva&Expires=1603037154&ssig=WQelSCiohL",
-    "tags": "News;Talk",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
     "name": "Jintang People's Broadcasting Station",
     "url": "http://lhttp.qingting.fm/live/20211686/64k.mp3",
     "favicon": "http://www.tvyan.com/uploads/dianshi/jingtangtai.jpg",
@@ -6358,15 +7087,6 @@
     "url": "https://lhttp.qingting.fm/live/20212210/64k.mp3",
     "favicon": "https://pic.qingting.fm/2018/1219/20181219142100824.png!200",
     "tags": "Oldies;Classics",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
-    "name": "Jiujiang Traffic Broadcasting 88.4",
-    "url": "https://lhttp.qingting.fm/live/5021918/64k.mp3",
-    "favicon": "https://pic.qingting.fm/2014/0730/20140730120433890.png!200",
-    "tags": "Traffic;News",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -6772,15 +7492,6 @@
     "url": "https://lhttp.qingting.fm/live/15318178/64k.mp3",
     "favicon": "https://pic.qingting.fm/2015/1229/20151229082622360.jpg!200",
     "tags": "News;Talk",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
-    "name": "Liang Ping's Voice 88.7",
-    "url": "https://lhttp.qtfm.cn/live/20211646/64k.mp3",
-    "favicon": "http://imgsrc.baidu.com/forum/wh=1024,768/sign=6c33e65a33fa828bd17695e2cd2d7518/c8a39dcb39dbb6fd826b87790924ab18972b3732.jpg",
-    "tags": "News;Public",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -7246,11 +7957,20 @@
   },
   {
     "name": "Luzhou Agricultural Economic Life Broadcasting",
-    "url": "http://live.cms.luzhoubs.com/audio/s10001-fm1038/index.m3u8",
-    "favicon": "http://www.666scly.com/img/logo/2015021016132358.jpg",
+    "url": "http://lhttp.qingting.fm/live/5021565/64k.mp3",
+    "favicon": "https://p3-pc.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_294155187adbe51c408f7e2d7142d143.jpeg?from=2956013662",
     "tags": "Pop",
     "country": "",
-    "codec": "HLS",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Luzhou Comprehensive Broadcasting",
+    "url": "http://lhttp.qingting.fm/live/5021557/64k.mp3",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/4ec2d5628535e5dde711f41c7d8ab0efce1b9c16c496?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -7260,6 +7980,15 @@
     "tags": "News;Talk",
     "country": "",
     "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Luzhou Traffic Music Broadcasting 104.6",
+    "url": "http://lhttp.qingting.fm/live/5021559/64k.mp3",
+    "favicon": "https://pic.qtfm.cn/2015/0210/20150210161235657.jpg!200",
+    "tags": "Traffic;News",
+    "country": "",
+    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -7713,10 +8442,10 @@
     "bitrate": 0
   },
   {
-    "name": "Pizhou People's Broadcasting Station",
-    "url": "http://lhttp.qingting.fm/live/2809/64k.mp3",
-    "favicon": "http://pic.rmb.bdstatic.com/f64ffabc8f9f4b2d08a08628c7066c5e.jpeg@w_200,h_200,q_100",
-    "tags": "Variety;News",
+    "name": "Pingding County Classic Pop 1011",
+    "url": "https://lhttp.qingting.fm/live/5022407/64k.mp3",
+    "favicon": "http://imgsrc.baidu.com/forum/pic/item/402bbd86c9177f3eb08de7a87dcf3bc79e3d5639.jpg",
+    "tags": "Classic;Oldies",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -8025,6 +8754,15 @@
     "tags": "News;Traffic",
     "country": "",
     "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Qujing Traffic Radio 91.0",
+    "url": "http://live.xmcdn.com/live/2015/64.m3u8",
+    "favicon": "http://pic.qingting.fm/2015/0420/2015042010225530.png!200",
+    "tags": "News;Traffic",
+    "country": "",
+    "codec": "HLS",
     "bitrate": 0
   },
   {
@@ -8529,6 +9267,15 @@
     "tags": "News;Talk",
     "country": "",
     "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Shenyang Xinmin Radio 103.9",
+    "url": "http://lhttp.qingting.fm/live/5022535/64k.mp3",
+    "favicon": "https://kuasark.com/files/stations-logos/default5.png",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -9063,15 +9810,6 @@
     "bitrate": 0
   },
   {
-    "name": "Taizhou Music Broadcasting",
-    "url": "https://lhttp.qingting.fm/live/1144/64k.mp3",
-    "favicon": "http://www.666scly.com/img/logo/20170210072207.jpeg",
-    "tags": "Fashion;Variety",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
     "name": "Taizhou Traffic Broadcasting 102.7",
     "url": "https://lhttp.qingting.fm/live/1146/64k.mp3",
     "favicon": "https://pic.qingting.fm/2013/channel_logo/1146.jpg!200",
@@ -9432,6 +10170,15 @@
     "bitrate": 0
   },
   {
+    "name": "Urumqi Midong District People's Broadcasting Station",
+    "url": "http://lhttp.qingting.fm/live/21001/64k.mp3",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5SoP5rZYzsfVpHIUFNiDvqNzZgsFC6jtO4mw6fEIAALVgDyDU5BnVkeznhAdbi2t3ua0&usqp=CAU",
+    "tags": "Variety;News",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Urumqi News Broadcasting 100.7",
     "url": "https://lhttp.qingting.fm/live/1918/64k.mp3",
     "favicon": "https://pic.qtfm.cn/2018/1225/20181225105550.jpeg!200",
@@ -9504,15 +10251,6 @@
     "bitrate": 0
   },
   {
-    "name": "Voice of Dazu 103.3",
-    "url": "http://lhttp.qingting.fm/live/20211676/64k.mp3",
-    "favicon": "https://pic.qtfm.cn/2018/0626/20180626012804.jpeg!200",
-    "tags": "Lifestyle;News",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
     "name": "Voice of Guangdong Traffic",
     "url": "http://satellitepull.cnr.cn/live/wxgdycjtt/playlist.m3u8",
     "favicon": "http://www.radio.cn/img/default/2014/10/13/1413189768306.jpg",
@@ -9576,6 +10314,15 @@
     "bitrate": 0
   },
   {
+    "name": "Voice of Hubei 774/104.6",
+    "url": "https://lhttp.qingting.fm/live/1303/64k.mp3",
+    "favicon": "https://n.sinaimg.cn/sinakd10202/347/w173h174/20200407/a596-irtymmw7823558.jpg",
+    "tags": "news;talk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Voice of Hunan Golden Eagle 95.5",
     "url": "http://satellitepull.cnr.cn/live/wx32955/playlist.m3u8",
     "favicon": "https://pic.qingting.fm/2018/08/27/partner_04a372a853a4b37100fc0f2330e49812.png",
@@ -9627,6 +10374,15 @@
     "tags": "Talk;News",
     "country": "",
     "codec": "HLS",
+    "bitrate": 0
+  },
+  {
+    "name": "Voice of Ruzhou",
+    "url": "https://lhttp.qtfm.cn/live/5022650/64k.mp3",
+    "favicon": "https://pic.qtfm.cn/2015/0930/20150930105907142.jpg",
+    "tags": "Variety;News",
+    "country": "",
+    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -9714,15 +10470,6 @@
     "name": "Voice of Zhejiang 101.6",
     "url": "https://lhttp.qingting.fm/live/4518/64k.mp3",
     "favicon": "http://o.cztvcloud.com/195/4727937/images/logo.png",
-    "tags": "News;Talk",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
-    "name": "Voice of Zhenxiong Nanguang 92.9",
-    "url": "https://lhttp.qtfm.cn/live/20210752/64k.mp3",
-    "favicon": "https://pic.qingting.fm/2017/0822/20170822110051790.jpg",
     "tags": "News;Talk",
     "country": "",
     "codec": "MP3",
@@ -9819,19 +10566,10 @@
     "bitrate": 0
   },
   {
-    "name": "Weihai Traffic Radio 95.0/102.2",
-    "url": "http://lhttp.qingting.fm/live/20671/64k.mp3",
-    "favicon": "https://pic.qtfm.cn/2018/0829/20180829040638.jpeg!200",
-    "tags": "News;Traffic",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
-    "name": "Weinan Comprehensive Broadcasting",
-    "url": "https://lhttp.qingting.fm/live/5022388/64k.mp3",
-    "favicon": "https://pic.qingting.fm/2015/0401/20150401235051698.jpg!200",
-    "tags": "Talk;News",
+    "name": "Weinan Music Radio 101.3",
+    "url": "https://lhttp.qingting.fm/live/5022389/64k.mp3",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/7aec54e736d12f2e579b1dcf41c2d56284356887?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2U4MA==,g_7,xp_5,yp_5",
+    "tags": "Rock;Pop",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -9936,10 +10674,28 @@
     "bitrate": 0
   },
   {
+    "name": "Wuchuan Comprehensive Broadcasting",
+    "url": "https://lhttp.qtfm.cn/live/20211643/64k.mp3",
+    "favicon": "https://pic.qtfm.cn/2018/0420/20180420103528851.jpg",
+    "tags": "News;Oldies",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Wudi People's Broadcasting Station",
     "url": "https://lhttp.qingting.fm/live/5022198/64k.mp3",
     "favicon": "https://pic.rmb.bdstatic.com/324774b12c8c85b077dad15f5cd5af79.jpeg@w_200,h_200,q_100",
     "tags": "Variety;News",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Wuhai Comprehensive Broadcasting",
+    "url": "http://lhttp.qingting.fm/live/15318706/64k.mp3",
+    "favicon": "https://pic.qingting.fm/2017/0223/20170223120547248.jpg!200",
+    "tags": "News;Talk",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -10026,6 +10782,15 @@
     "bitrate": 0
   },
   {
+    "name": "Wuxue People's Broadcasting Station 98.0",
+    "url": "http://lhttp.qingting.fm/live/20150/64k.mp3",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/0ff41bd5ad6eddc44b9737943edbb6fd52663368?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2UxODA=,g_7,xp_5,yp_5",
+    "tags": "Variety;News",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Xia County People's Broadcasting Station",
     "url": "http://lhttp.qingting.fm/live/15318194/64k.mp3",
     "favicon": "http://www.tvyan.com/uploads/dianshi/xiaxiantai.jpg",
@@ -10089,6 +10854,15 @@
     "bitrate": 0
   },
   {
+    "name": "Xiangzhou People's Broadcasting Station 89.0",
+    "url": "https://lhttp.qingting.fm/live/20500108/64k.mp3",
+    "favicon": "https://pic.qingting.fm/sso/198/1627896201476_n7riSB6sY.png",
+    "tags": "Rock;Pop",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Xianju Private Car Radio 101.0",
     "url": "http://lhttp.qingting.fm/live/5021908/64k.mp3",
     "favicon": "https://img.mp.itc.cn/q_70,c_zoom,w_640/upload/20170713/7d32f18a7490415ca4ff5ea89920f73c_th.jpg",
@@ -10111,15 +10885,6 @@
     "url": "http://lhttp.qingting.fm/live/5022603/64k.mp3",
     "favicon": "https://pic.qingting.fm/2015/0909/20150909160339469.png!200",
     "tags": "Talk;News",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
-    "name": "Xianyang Comprehensive Broadcasting",
-    "url": "https://lhttp.qingting.fm/live/5022397/64k.mp3",
-    "favicon": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/c38337e0e3f84b599f232453ff07935e~tplv-xv4ileqgde-resize-w:750.image",
-    "tags": "News;Talk",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -10167,15 +10932,6 @@
     "tags": "News;Mongolian",
     "country": "",
     "codec": "HLS",
-    "bitrate": 0
-  },
-  {
-    "name": "Xinchang People's Broadcasting Station 88.4",
-    "url": "https://lhttp.qingting.fm/live/20212423/64k.mp3",
-    "favicon": "http://pic.qtfm.cn/sso/198/1566814701439_3TFXoQbZ5.png!200",
-    "tags": "Variety;News",
-    "country": "",
-    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -10764,6 +11520,42 @@
     "bitrate": 0
   },
   {
+    "name": "Yili Comprehensive Broadcasting 95.3",
+    "url": "http://lhttp.qingting.fm/live/20211711/64k.mp3",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/03087bf40ad162d949210c441edfa9ec8b13cd9f?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2U5Mg==,g_7,xp_5,yp_5",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Yili Ha Language Radio 88.4",
+    "url": "https://lhttp.qingting.fm/live/5022692/64k.mp3",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/03087bf40ad162d949210c441edfa9ec8b13cd9f?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2U5Mg==,g_7,xp_5,yp_5",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Yili Literature and Art Traffic Broadcasting",
+    "url": "https://lhttp.qtfm.cn/live/5022689/64k.mp3",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/03087bf40ad162d949210c441edfa9ec8b13cd9f?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2U5Mg==,g_7,xp_5,yp_5/format,f_auto",
+    "tags": "Traffic;News",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Yili Uighur Radio 603/95.3",
+    "url": "http://lhttp.qingting.fm/live/5022688/64k.mp3",
+    "favicon": "https://bkimg.cdn.bcebos.com/pic/03087bf40ad162d949210c441edfa9ec8b13cd9f?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2U5Mg==,g_7,xp_5,yp_5",
+    "tags": "News;Talk",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Yingshang People's Broadcasting Station",
     "url": "http://lhttp.qingting.fm/live/20500039/64k.mp3",
     "favicon": "https://p9-bk.byteimg.com/tos-cn-i-mlhdmxsy5m/589f578aabdf482c8791ae898a2e34f7~tplv-mlhdmxsy5m-q75:1044:549.image",
@@ -10869,15 +11661,6 @@
     "tags": "Variety;News",
     "country": "",
     "codec": "HLS",
-    "bitrate": 0
-  },
-  {
-    "name": "Yongjia People's Broadcasting Station 102.2",
-    "url": "https://lhttp.qingting.fm/live/15318231/64k.mp3",
-    "favicon": "http://pix1.tvzhe.com/images/logo/channel/YJXW/YJXW_140x140.png",
-    "tags": "Talk;News",
-    "country": "",
-    "codec": "MP3",
     "bitrate": 0
   },
   {
@@ -10989,6 +11772,15 @@
     "bitrate": 0
   },
   {
+    "name": "Yunfu Traffic Music Broadcasting 96.4",
+    "url": "http://lhttp.qingting.fm/live/5022442/64k.mp3",
+    "favicon": "https://pic.qingting.fm/2016/0722/20160722005013961.png!200",
+    "tags": "Traffic;News",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
     "name": "Yunnan Economic Broadcasting 88.7",
     "url": "http://satellitepull.cnr.cn/live/wxynjjgb/playlist.m3u8",
     "favicon": "http://www.shengyuanchuanmei.com/Files/logo/20151231112210317.jpg",
@@ -11065,6 +11857,15 @@
     "url": "http://lhttp.qingting.fm/live/20211702/64k.mp3",
     "favicon": "https://pic.qingting.fm/2018/0927/20180927100414.png!200",
     "tags": "News;Cantonese",
+    "country": "",
+    "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Zezhou People's Broadcasting Station",
+    "url": "http://lhttp.qingting.fm/live/5021761/64k.mp3",
+    "favicon": "http://www.zezhou.gov.cn/images/favicon.png",
+    "tags": "Oldies;Hits",
     "country": "",
     "codec": "MP3",
     "bitrate": 0
@@ -11349,15 +12150,6 @@
     "bitrate": 0
   },
   {
-    "name": "Zhongshan Environmental Protection Tourism Voice Happy 88.8",
-    "url": "https://lhttp.qingting.fm/live/1278/64k.mp3",
-    "favicon": "https://bkimg.cdn.bcebos.com/pic/e61190ef76c6a7efce1b3ae631b3b851f3deb58fc893?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2U5Mg==,g_7,xp_5,yp_5",
-    "tags": "Cantonese;Oldies",
-    "country": "",
-    "codec": "MP3",
-    "bitrate": 0
-  },
-  {
     "name": "Zhoushan Comprehensive Broadcasting 99.8",
     "url": "https://live.xmcdn.com/live/683/64.m3u8",
     "favicon": "https://bkimg.cdn.bcebos.com/pic/d788d43f8794a4c27d1e188ae0b80cd5ad6eddc49377?x-bce-process=image/watermark,image_d2F0ZXIvYmFpa2U5Mg==,g_7,xp_5,yp_5/format,f_auto",
@@ -11463,6 +12255,15 @@
     "tags": "Traffic;News",
     "country": "",
     "codec": "MP3",
+    "bitrate": 0
+  },
+  {
+    "name": "Zibo Traffic Music Broadcasting 100.0",
+    "url": "https://live.xmcdn.com/live/817/64.m3u8",
+    "favicon": "https://imagev2.xmcdn.com/storages/31fc-audiofreehighqps/93/DD/CKwRIJEEmJX-AB67awC4Ifan.png!strip=1&quality=7&magick=jpg&op_type=5&upload_type=cover&name=web_large&device_type=ios",
+    "tags": "Traffic;Variety",
+    "country": "",
+    "codec": "HLS",
     "bitrate": 0
   },
   {
@@ -11904,15 +12705,6 @@
     "tags": "",
     "country": "CN",
     "codec": "UNKNOWN",
-    "bitrate": 0
-  },
-  {
-    "name": "RTHK Putonghua Channel",
-    "url": "http://stm.rthk.hk/radiopth",
-    "favicon": "",
-    "tags": "hong kong",
-    "country": "CN",
-    "codec": "MP3",
     "bitrate": 0
   },
   {
