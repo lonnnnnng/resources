@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-06T00:58:27.095Z",
+  "generatedAt": "2026-12-07T01:12:02.077Z",
   "video": {
     "total": 53,
     "ok": 50,
     "failed": 3
   },
   "live": {
-    "total": 376,
-    "ok": 208,
-    "failed": 39,
-    "skipped": 129
+    "total": 401,
+    "ok": 220,
+    "failed": 34,
+    "skipped": 147
   },
   "radio": {
     "total": 2163,
-    "ok": 1412,
-    "failed": 751
+    "ok": 1402,
+    "failed": 761
   },
   "podcast": {
     "total": 109,
-    "ok": 58,
-    "failed": 51
+    "ok": 60,
+    "failed": 49
   }
 }
