@@ -1,6 +1,6 @@
 # 播客源检测报告
 
-生成时间: 2026-12-11T09:43:25.484Z
+生成时间: 2026-12-12T10:07:05.856Z
 
 活跃规则: 仅保留最近 1 个月内有音频条目更新的 RSS/Atom 源。
 
@@ -99,7 +99,7 @@
    ```text
    https://open.firstory.me/rss/user/cke01v251c1r00803qbohw954
    ```
-   错误: not updated in last month, latest audio update 2024-04-08T06:01:00.000Z
+   错误: This operation was aborted
 
 14. 起朱楼宴宾客
    地址:
