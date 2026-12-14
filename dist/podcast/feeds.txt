@@ -4,17 +4,15 @@ https://crazy.capital/feed
 https://www.ximalaya.com/album/12817863.xml
 https://www.ximalaya.com/album/20119986.xml
 https://feeds.fireside.fm/architalk/rss
-https://proxy.wavpub.com/caffebreve.xml
 https://feeds.fireside.fm/thatisbiz/rss
 https://feeds.fireside.fm/latetalk/rss
 https://feeds.fireside.fm/sv101/rss
 https://feeds.fireside.fm/stovol/rss
 https://feeds.fireside.fm/leftovertalk/rss
 https://feeds.podshow.cn/smatter.xml
-https://feeds.jjldbk.com/all.xml
 https://justinyan.me/feed/podcast
 https://talich.fm/episodes/feed.xml
-https://bujuyigenm.typlog.io/feed/audio.xml
+https://anyway.fm/rss.xml
 https://zhuchangsile.xyz/episodes/feed.xml
 https://feeds.soundon.fm/podcasts/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc.xml
 https://feeds.soundon.fm/podcasts/b9b3e526-f20d-417e-9af8-e90c45c924d6.xml
@@ -33,7 +31,6 @@ https://www.ximalaya.com/album/76473718.xml
 https://www.ximalaya.com/album/41421414.xml
 https://www.ximalaya.com/album/55884537.xml
 http://www.ximalaya.com/album/47008946.xml
-https://anchor.fm/s/fcb6c04/podcast/rss
 https://www.ximalaya.com/album/20341384.xml
 https://www.ximalaya.com/album/8767520.xml
 https://oneatatime.typlog.io/feed/audio.xml
