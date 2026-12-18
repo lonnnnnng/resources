@@ -1,5 +1,6 @@
 https://feeds.fireside.fm/shengdongjixi/rss
 https://feeds.fireside.fm/guiguzaozhidao/rss
+https://uxcoffee.typlog.io/episodes/feed.xml
 https://crazy.capital/feed
 https://www.ximalaya.com/album/12817863.xml
 https://www.ximalaya.com/album/20119986.xml
