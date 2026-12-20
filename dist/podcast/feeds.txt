@@ -12,10 +12,8 @@ https://feeds.fireside.fm/sv101/rss
 https://feeds.fireside.fm/stovol/rss
 https://feeds.fireside.fm/leftovertalk/rss
 https://feeds.podshow.cn/smatter.xml
-https://feeds.jjldbk.com/all.xml
 https://justinyan.me/feed/podcast
 https://talich.fm/episodes/feed.xml
-https://anyway.fm/rss.xml
 https://bujuyigenm.typlog.io/feed/audio.xml
 https://zhuchangsile.xyz/episodes/feed.xml
 https://feeds.soundon.fm/podcasts/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc.xml
