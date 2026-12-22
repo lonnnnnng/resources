@@ -56,12 +56,20 @@
     "url": "https://feeds.podshow.cn/smatter.xml"
   },
   {
+    "title": "津津乐道",
+    "url": "https://feeds.jjldbk.com/all.xml"
+  },
+  {
     "title": "枫言枫语",
     "url": "https://justinyan.me/feed/podcast"
   },
   {
     "title": "talich 闲侃",
     "url": "https://talich.fm/episodes/feed.xml"
+  },
+  {
+    "title": "№196: 从上市公司的第一位设计师，到上架 App 的一人团队",
+    "url": "https://anyway.fm/rss.xml"
   },
   {
     "title": "不拘一格NeverMind",
@@ -134,6 +142,10 @@
   {
     "title": "Talk三联",
     "url": "https://www.ximalaya.com/album/55884537.xml"
+  },
+  {
+    "title": "限时肤浅",
+    "url": "https://www.ximalaya.com/album/41317943.xml"
   },
   {
     "title": "螺丝在拧紧",

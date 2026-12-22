@@ -12,8 +12,10 @@ https://feeds.fireside.fm/sv101/rss
 https://feeds.fireside.fm/stovol/rss
 https://feeds.fireside.fm/leftovertalk/rss
 https://feeds.podshow.cn/smatter.xml
+https://feeds.jjldbk.com/all.xml
 https://justinyan.me/feed/podcast
 https://talich.fm/episodes/feed.xml
+https://anyway.fm/rss.xml
 https://bujuyigenm.typlog.io/feed/audio.xml
 https://zhuchangsile.xyz/episodes/feed.xml
 https://feeds.soundon.fm/podcasts/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc.xml
@@ -32,6 +34,7 @@ https://www.ximalaya.com/album/12435719.xml
 https://www.ximalaya.com/album/76473718.xml
 https://www.ximalaya.com/album/41421414.xml
 https://www.ximalaya.com/album/55884537.xml
+https://www.ximalaya.com/album/41317943.xml
 http://www.ximalaya.com/album/47008946.xml
 https://anchor.fm/s/fcb6c04/podcast/rss
 https://www.ximalaya.com/album/20341384.xml
