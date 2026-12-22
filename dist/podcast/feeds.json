@@ -8,6 +8,10 @@
     "url": "https://feeds.fireside.fm/guiguzaozhidao/rss"
   },
   {
+    "title": "一天世界",
+    "url": "https://yitianshijie.net/episodes/feed.xml"
+  },
+  {
     "title": "UX Coffee 设计咖",
     "url": "https://uxcoffee.typlog.io/episodes/feed.xml"
   },
@@ -22,10 +26,6 @@
   {
     "title": "创业内幕 Startup Insider",
     "url": "https://www.ximalaya.com/album/20119986.xml"
-  },
-  {
-    "title": "所建所闻",
-    "url": "https://feeds.fireside.fm/architalk/rss"
   },
   {
     "title": "半拿铁 | 商业沉浮录",
@@ -56,10 +56,6 @@
     "url": "https://feeds.podshow.cn/smatter.xml"
   },
   {
-    "title": "津津乐道",
-    "url": "https://feeds.jjldbk.com/all.xml"
-  },
-  {
     "title": "枫言枫语",
     "url": "https://justinyan.me/feed/podcast"
   },
@@ -74,10 +70,6 @@
   {
     "title": "不拘一格NeverMind",
     "url": "https://bujuyigenm.typlog.io/feed/audio.xml"
-  },
-  {
-    "title": "主唱死了",
-    "url": "https://zhuchangsile.xyz/episodes/feed.xml"
   },
   {
     "title": "《The Real Story》By 報導者",
@@ -118,6 +110,10 @@
   {
     "title": "小房间（粤语）",
     "url": "https://proxy.wavpub.com/xiaofangjian.xml"
+  },
+  {
+    "title": "尴尬院长•粤语播客",
+    "url": "http://rss.lizhi.fm/rss/1063597.xml"
   },
   {
     "title": "来日方长｜粤语播客",
@@ -162,6 +158,10 @@
   {
     "title": "西四五条",
     "url": "https://www.ximalaya.com/album/8767520.xml"
+  },
+  {
+    "title": "好青年荼毒室",
+    "url": "https://anchor.fm/s/3f94b8a0/podcast/rss"
   },
   {
     "title": "一人有一个",

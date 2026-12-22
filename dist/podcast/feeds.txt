@@ -1,10 +1,10 @@
 https://feeds.fireside.fm/shengdongjixi/rss
 https://feeds.fireside.fm/guiguzaozhidao/rss
+https://yitianshijie.net/episodes/feed.xml
 https://uxcoffee.typlog.io/episodes/feed.xml
 https://crazy.capital/feed
 https://www.ximalaya.com/album/12817863.xml
 https://www.ximalaya.com/album/20119986.xml
-https://feeds.fireside.fm/architalk/rss
 https://proxy.wavpub.com/caffebreve.xml
 https://feeds.fireside.fm/thatisbiz/rss
 https://feeds.fireside.fm/latetalk/rss
@@ -12,12 +12,10 @@ https://feeds.fireside.fm/sv101/rss
 https://feeds.fireside.fm/stovol/rss
 https://feeds.fireside.fm/leftovertalk/rss
 https://feeds.podshow.cn/smatter.xml
-https://feeds.jjldbk.com/all.xml
 https://justinyan.me/feed/podcast
 https://talich.fm/episodes/feed.xml
 https://anyway.fm/rss.xml
 https://bujuyigenm.typlog.io/feed/audio.xml
-https://zhuchangsile.xyz/episodes/feed.xml
 https://feeds.soundon.fm/podcasts/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc.xml
 https://feeds.soundon.fm/podcasts/b9b3e526-f20d-417e-9af8-e90c45c924d6.xml
 https://open.firstory.me/rss/user/cl11qxv0101fe0h1jgg2zc2n2
@@ -28,6 +26,7 @@ https://ltsoj.com/podcast.xml
 https://anchor.fm/s/d0493934/podcast/rss
 https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/d14a562d-2c6f-465d-80d2-ae44009af53e/77c8885e-9b24-4fb4-a01c-ae44009bc0f1/podcast.rss
 https://proxy.wavpub.com/xiaofangjian.xml
+http://rss.lizhi.fm/rss/1063597.xml
 https://rss.buzzsprout.com/1985418.rss
 https://www.ximalaya.com/album/46250458.xml
 https://www.ximalaya.com/album/12435719.xml
@@ -39,6 +38,7 @@ http://www.ximalaya.com/album/47008946.xml
 https://anchor.fm/s/fcb6c04/podcast/rss
 https://www.ximalaya.com/album/20341384.xml
 https://www.ximalaya.com/album/8767520.xml
+https://anchor.fm/s/3f94b8a0/podcast/rss
 https://oneatatime.typlog.io/feed/audio.xml
 https://feeds.fireside.fm/tianyu2/rss
 https://open.firstory.me/rss/user/ckiobtbtwcoqv08505mkge1kg
