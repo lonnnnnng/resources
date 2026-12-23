@@ -7,7 +7,7 @@
     "comment": "无搜索结果",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1774
+    "speedKbps": 1782
   },
   {
     "key": "apidanaizi.com",
@@ -17,7 +17,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 3201
+    "speedKbps": 2749
   },
   {
     "key": "www.pgxdy.com",
@@ -27,7 +27,7 @@
     "comment": "无法搜索",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 3044
+    "speedKbps": 1073
   },
   {
     "key": "apilsbzy1.com",
@@ -37,7 +37,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 2364
+    "speedKbps": 1902
   },
   {
     "key": "www.msnii.com",
@@ -47,7 +47,7 @@
     "comment": "无法搜索",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 2044
+    "speedKbps": 2297
   },
   {
     "key": "155zy2.com",
@@ -57,7 +57,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 1886
   },
   {
     "key": "www.kxgav.com",
@@ -67,7 +67,7 @@
     "comment": "无法搜索",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 2542
+    "speedKbps": 1076
   },
   {
     "key": "didizy.com",
@@ -76,8 +76,8 @@
     "detail": "https://didizy.com",
     "comment": "",
     "adult": true,
-    "searchStatus": "无结果",
-    "speedKbps": 304
+    "searchStatus": "命中",
+    "speedKbps": 429
   },
   {
     "key": "doudouzy.com",
@@ -87,7 +87,7 @@
     "comment": " 不稳定 ",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 411
+    "speedKbps": 673
   },
   {
     "key": "fhapi9.com",
@@ -97,7 +97,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 1984
   },
   {
     "key": "heiliaozy.cc",
@@ -107,7 +107,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 3261
+    "speedKbps": 1591
   },
   {
     "key": "hsckzy.xyz",
@@ -117,7 +117,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 2027
+    "speedKbps": 1587
   },
   {
     "key": "www.jingpinx.com",
@@ -127,7 +127,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 6082
+    "speedKbps": 4446
   },
   {
     "key": "apilj.com",
@@ -137,7 +137,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1571
+    "speedKbps": 1907
   },
   {
     "key": "lbapi9.com",
@@ -147,7 +147,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1670
+    "speedKbps": 1988
   },
   {
     "key": "91md.me",
@@ -157,7 +157,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 669
   },
   {
     "key": "semaozy1.com",
@@ -177,7 +177,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1566
+    "speedKbps": 1825
   },
   {
     "key": "shayuapi.com",
@@ -187,7 +187,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1690
+    "speedKbps": 1886
   },
   {
     "key": "thzy8.me",
@@ -197,7 +197,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 9034
+    "speedKbps": 4897
   },
   {
     "key": "xiaojizy.live",
@@ -217,7 +217,7 @@
     "comment": "403 Forbidden",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 36
+    "speedKbps": 1921
   },
   {
     "key": "apiyutu.com",
@@ -227,7 +227,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 2736
+    "speedKbps": 4255
   },
   {
     "key": "jkunzyapi.com",
@@ -237,7 +237,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 2116
+    "speedKbps": 2441
   },
   {
     "key": "360zy.com",
@@ -317,7 +317,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 2864
   },
   {
     "key": "www.huyaapi.com",
@@ -387,7 +387,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 1583
   },
   {
     "key": "www.moduzy.net",
@@ -407,7 +407,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 963
   },
   {
     "key": "www.subozy.com",

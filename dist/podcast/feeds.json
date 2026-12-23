@@ -56,6 +56,10 @@
     "url": "https://feeds.podshow.cn/smatter.xml"
   },
   {
+    "title": "津津乐道",
+    "url": "https://feeds.jjldbk.com/all.xml"
+  },
+  {
     "title": "枫言枫语",
     "url": "https://justinyan.me/feed/podcast"
   },
@@ -70,6 +74,10 @@
   {
     "title": "不拘一格NeverMind",
     "url": "https://bujuyigenm.typlog.io/feed/audio.xml"
+  },
+  {
+    "title": "主唱死了",
+    "url": "https://zhuchangsile.xyz/episodes/feed.xml"
   },
   {
     "title": "《The Real Story》By 報導者",
@@ -146,10 +154,6 @@
   {
     "title": "螺丝在拧紧",
     "url": "http://www.ximalaya.com/album/47008946.xml"
-  },
-  {
-    "title": "读报teleread",
-    "url": "https://anchor.fm/s/fcb6c04/podcast/rss"
   },
   {
     "title": "花花局外人",
