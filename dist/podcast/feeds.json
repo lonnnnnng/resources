@@ -56,16 +56,16 @@
     "url": "https://feeds.podshow.cn/smatter.xml"
   },
   {
+    "title": "津津乐道",
+    "url": "https://feeds.jjldbk.com/all.xml"
+  },
+  {
     "title": "枫言枫语",
     "url": "https://justinyan.me/feed/podcast"
   },
   {
     "title": "talich 闲侃",
     "url": "https://talich.fm/episodes/feed.xml"
-  },
-  {
-    "title": "№196: 从上市公司的第一位设计师，到上架 App 的一人团队",
-    "url": "https://anyway.fm/rss.xml"
   },
   {
     "title": "不拘一格NeverMind",
@@ -94,6 +94,10 @@
   {
     "title": "法客電台 BY 法律白話文 Plain Law Media",
     "url": "https://open.firstory.me/rss/user/ckudnw7fn4tqg0870axzgirva"
+  },
+  {
+    "title": "聽說張大春",
+    "url": "https://open.firstory.me/rss/user/cklhiwwmzkaov0854ll997gy6"
   },
   {
     "title": "旅行熱炒店：世界地理人文探索頻道",
@@ -146,6 +150,10 @@
   {
     "title": "螺丝在拧紧",
     "url": "http://www.ximalaya.com/album/47008946.xml"
+  },
+  {
+    "title": "读报teleread",
+    "url": "https://anchor.fm/s/fcb6c04/podcast/rss"
   },
   {
     "title": "花花局外人",
@@ -214,6 +222,10 @@
   {
     "title": "这刺聊点啥",
     "url": "https://www.ximalaya.com/album/29601116.xml"
+  },
+  {
+    "title": "黑水公园",
+    "url": "http://www.ximalaya.com/album/3558668.xml"
   },
   {
     "title": "FView Friday",
