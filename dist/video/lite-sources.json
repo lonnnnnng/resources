@@ -7,7 +7,7 @@
     "comment": "",
     "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 209
+    "speedKbps": 204
   },
   {
     "key": "iqiyizyapi.com",
@@ -17,7 +17,7 @@
     "comment": "",
     "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 495
+    "speedKbps": 4414
   },
   {
     "key": "bfzy.tv",
@@ -47,7 +47,7 @@
     "comment": "",
     "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 536
+    "speedKbps": 8860
   },
   {
     "key": "api.guangsuapi.com",
@@ -77,7 +77,7 @@
     "comment": "",
     "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 115
+    "speedKbps": 9808
   },
   {
     "key": "www.huyaapi.com",
@@ -87,7 +87,7 @@
     "comment": "",
     "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 189
+    "speedKbps": 0
   },
   {
     "key": "jszyapi.com",
@@ -107,7 +107,7 @@
     "comment": "",
     "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 155
+    "speedKbps": 5744
   },
   {
     "key": "lzizy.net",
@@ -137,7 +137,7 @@
     "comment": "",
     "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 239
+    "speedKbps": 8694
   },
   {
     "key": "www.moduzy.net",
@@ -147,7 +147,7 @@
     "comment": "",
     "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 398
+    "speedKbps": 15854
   },
   {
     "key": "www.ryzyw.com",
@@ -157,7 +157,7 @@
     "comment": "",
     "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 1205
+    "speedKbps": 16254
   },
   {
     "key": "www.subozy.com",
@@ -177,7 +177,7 @@
     "comment": "",
     "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 372
+    "speedKbps": 965
   },
   {
     "key": "xinlangapi.com",
@@ -200,16 +200,6 @@
     "speedKbps": 0
   },
   {
-    "key": "zuida.xyz",
-    "name": "最大资源",
-    "api": "https://api.zuidapi.com/api.php/provide/vod",
-    "detail": "https://zuida.xyz",
-    "comment": "",
-    "kind": "lite",
-    "searchStatus": "命中",
-    "speedKbps": 872
-  },
-  {
     "key": "ikunzy.com",
     "name": "iKun资源",
     "api": "https://ikunzyapi.com/api.php/provide/vod",
@@ -217,7 +207,7 @@
     "comment": "",
     "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 497
+    "speedKbps": 105173
   },
   {
     "key": "api.ukuapi88.com",

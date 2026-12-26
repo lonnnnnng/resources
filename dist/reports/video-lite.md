@@ -1,48 +1,47 @@
 # 片库视频源 lite 检测报告
 
-生成时间: 2026-12-26T15:15:26.758Z
+生成时间: 2026-12-26T15:17:17.819Z
 
 总数: 29
-可用: 23
+可用: 22
 失败: 4
-搜索不可用: 2
+搜索不可用: 3
 
 ## 测速
 
 采样规则: 取该源列表首条带 m3u8 直链的内容（多线路时优先选 m3u8 线路），
 解析多码率列表后取码率最高一路，下载首个视频分片实测带宽。
 
-已测速: 12/23
-速度中位数: 398 KB/s
-最快: 1.2 MB/s
-最慢: 115 KB/s
+已测速: 10/22
+速度中位数: 8.7 MB/s
+最快: 102.7 MB/s
+最慢: 204 KB/s
 
 | # | 源 | 类型 | 速度 | 分片耗时 | 采样内容 | 采样主机 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | 如意资源 | lite | 1.2 MB/s | 850ms | 超级夜总会 · 20240922 | cdn.ryplay11.com |
-| 2 | 最大资源 | lite | 872 KB/s | 715ms | 12月26日 26-27赛季NBA常规赛 76人VS湖人 · 国语 | v15.zuidazym3u8.com |
-| 3 | 非凡资源 | lite | 536 KB/s | 826ms | 重返你的球场 · 第01集 | vod.ffzy-bofang.com |
-| 4 | iKun资源 | lite | 497 KB/s | 1046ms | 职来职往2026 · 第20260314期 | bfikuncdn.com |
-| 5 | 爱奇艺 | lite | 495 KB/s | 1066ms | 天赋 · 第01集 | play.ly166.com:65 |
-| 6 | 魔都资源 | lite | 398 KB/s | 677ms | 职来职往2026 · 第20260314期 | play.modujx11.com |
-| 7 | 西瓜资源 | lite | 372 KB/s | 1051ms | 喜羊羊与灰太狼之羊村守护者第二季 · 第01集 | svip.xgplay20.com |
-| 8 | 魔都动漫 | lite | 239 KB/s | 1003ms | 职来职往2026 · 第20260314期 | play.modujx11.com |
-| 9 | 360资源 | lite | 209 KB/s | 477ms | 她主规则 · 第01集 | vod1.maowushi.com |
-| 10 | 虎牙资源 | lite | 189 KB/s | 1014ms | 哈利·波特与魔法石2026 · 第1集 | 1080p.huyall.com |
-| 11 | 金鹰点播 | lite | 155 KB/s | 1027ms | 哈利·波特与魔法石2026 · 第1集 | hd.kuktxu.com |
-| 12 | 红牛资源 | lite | 115 KB/s | 1246ms | 新生 · 第1集 | hn.bfvvs.com |
+| 1 | iKun资源 | lite | 102.7 MB/s | 7ms | 职来职往2026 · 第20260314期 | bfikuncdn.com |
+| 2 | 如意资源 | lite | 15.9 MB/s | 63ms | 周游记第四季 · 20261128 | svip.ryiplay21.com |
+| 3 | 魔都资源 | lite | 15.5 MB/s | 17ms | 职来职往2026 · 第20260314期 | play.modujx11.com |
+| 4 | 红牛资源 | lite | 9.6 MB/s | 106ms | 国王信托 · 正片 | hn.bfvvs.com |
+| 5 | 非凡资源 | lite | 8.7 MB/s | 50ms | 重返你的球场 · 第01集 | vod.ffzy-bofang.com |
+| 6 | 魔都动漫 | lite | 8.5 MB/s | 31ms | 职来职往2026 · 第20260314期 | play.modujx11.com |
+| 7 | 金鹰点播 | lite | 5.6 MB/s | 181ms | 哈利·波特与魔法石2026 · 第1集 | hd.kuktxu.com |
+| 8 | 爱奇艺 | lite | 4.3 MB/s | 232ms | 天赋 · 第01集 | play.ly166.com:65 |
+| 9 | 西瓜资源 | lite | 965 KB/s | 967ms | 喜羊羊与灰太狼之羊村守护者第二季 · 第01集 | svip.xgplay20.com |
+| 10 | 360资源 | lite | 204 KB/s | 487ms | 她主规则 · 第01集 | vod1.maowushi.com |
 
-### 未测出 (11)
+### 未测出 (12)
 
 - 暴风资源 — playlist HTTP 404
 - 电影天堂 — playlist HTTP 403
-- 光速资源 — terminated
-- 豪华资源 — terminated
-- 极速资源 — terminated
+- 光速资源 — fetch failed
+- 豪华资源 — fetch failed
+- 虎牙资源 — fetch failed
+- 极速资源 — fetch failed
 - 量子影视 — playlist HTTP 404
 - 量子资源 — playlist HTTP 404
-- 速播资源 — terminated
-- 新浪资源 — terminated
+- 速播资源 — fetch failed
+- 新浪资源 — fetch failed
 - 优质资源 — playlist HTTP 403
 - U酷影视 — playlist HTTP 403
 
@@ -62,6 +61,13 @@
    ```
    原因: wd 未生效，返回与列表相同的未过滤结果
 
+3. 最大资源
+   地址:
+   ```text
+   https://api.zuidapi.com/api.php/provide/vod
+   ```
+   原因: wd 未生效，返回与列表相同的未过滤结果
+
 ## 失败项
 
 1. 索尼资源
@@ -71,7 +77,7 @@
    ```
    错误: JSON 解析失败: SyntaxError: Unexpected token '暂', "暂不支持搜索" is not valid JSON
    阶段: 搜索检测
-   HTTP: 200
+   HTTP: 200 OK
    检测地址:
    ```text
    https://suoniapi.com/api.php/provide/vod?ac=videolist&pg=1&wd=%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9
@@ -88,7 +94,7 @@
    ```
    错误: JSON 解析失败: SyntaxError: Unexpected token '暂', "暂不支持搜索" is not valid JSON
    阶段: 搜索检测
-   HTTP: 200
+   HTTP: 200 OK
    检测地址:
    ```text
    https://api.wsyzy.net/api.php/provide/vod?ac=videolist&pg=1&wd=%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9
@@ -103,9 +109,9 @@
    ```text
    https://api.maoyanapi.top/api.php/provide/vod
    ```
-   错误: HTTP 500
+   错误: HTTP 500 Internal Server Error
    阶段: 列表检测
-   HTTP: 500
+   HTTP: 500 Internal Server Error
    检测地址:
    ```text
    https://api.maoyanapi.top/api.php/provide/vod?ac=videolist&pg=1
@@ -164,7 +170,7 @@
    ```
    错误: JSON 解析失败: SyntaxError: Unexpected token '暂', "暂不支持搜索" is not valid JSON
    阶段: 搜索检测
-   HTTP: 200
+   HTTP: 200 OK
    检测地址:
    ```text
    https://api.niuniuzy.me/api.php/provide/vod?ac=videolist&pg=1&wd=%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9
