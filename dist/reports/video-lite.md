@@ -1,6 +1,6 @@
 # 片库视频源 lite 检测报告
 
-生成时间: 2026-12-26T15:17:17.819Z
+生成时间: 2026-12-26T22:47:27.955Z
 
 总数: 29
 可用: 22
@@ -12,38 +12,38 @@
 采样规则: 取该源列表首条带 m3u8 直链的内容（多线路时优先选 m3u8 线路），
 解析多码率列表后取码率最高一路，下载首个视频分片实测带宽。
 
-已测速: 10/22
-速度中位数: 8.7 MB/s
-最快: 102.7 MB/s
-最慢: 204 KB/s
+已测速: 11/22
+速度中位数: 4.3 MB/s
+最快: 7.6 MB/s
+最慢: 347 KB/s
 
 | # | 源 | 类型 | 速度 | 分片耗时 | 采样内容 | 采样主机 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | iKun资源 | lite | 102.7 MB/s | 7ms | 职来职往2026 · 第20260314期 | bfikuncdn.com |
-| 2 | 如意资源 | lite | 15.9 MB/s | 63ms | 周游记第四季 · 20261128 | svip.ryiplay21.com |
-| 3 | 魔都资源 | lite | 15.5 MB/s | 17ms | 职来职往2026 · 第20260314期 | play.modujx11.com |
-| 4 | 红牛资源 | lite | 9.6 MB/s | 106ms | 国王信托 · 正片 | hn.bfvvs.com |
-| 5 | 非凡资源 | lite | 8.7 MB/s | 50ms | 重返你的球场 · 第01集 | vod.ffzy-bofang.com |
-| 6 | 魔都动漫 | lite | 8.5 MB/s | 31ms | 职来职往2026 · 第20260314期 | play.modujx11.com |
-| 7 | 金鹰点播 | lite | 5.6 MB/s | 181ms | 哈利·波特与魔法石2026 · 第1集 | hd.kuktxu.com |
-| 8 | 爱奇艺 | lite | 4.3 MB/s | 232ms | 天赋 · 第01集 | play.ly166.com:65 |
-| 9 | 西瓜资源 | lite | 965 KB/s | 967ms | 喜羊羊与灰太狼之羊村守护者第二季 · 第01集 | svip.xgplay20.com |
-| 10 | 360资源 | lite | 204 KB/s | 487ms | 她主规则 · 第01集 | vod1.maowushi.com |
+| 1 | 魔都动漫 | lite | 7.6 MB/s | 131ms | 周游记第四季 · 第20261128期 | play.modujx17.com |
+| 2 | 魔都资源 | lite | 7.4 MB/s | 135ms | 周游记第四季 · 第20261128期 | play.modujx17.com |
+| 3 | 金鹰点播 | lite | 6.6 MB/s | 104ms | 重返你的球场 · 第1集 | hd.kuktxu.com |
+| 4 | iKun资源 | lite | 6.4 MB/s | 112ms | 奔跑吧·大湾区篇 · 第20261019期直播回放 | bfikuncdn.com |
+| 5 | 红牛资源 | lite | 4.5 MB/s | 114ms | 氧毒素：耀眼的星 · 第1集 | hn.bfvvs.com |
+| 6 | 爱奇艺 | lite | 4.3 MB/s | 230ms | 周游记第四季 · 第20261128期 | play.ly166.com:65 |
+| 7 | 如意资源 | lite | 4.2 MB/s | 175ms | 重返你的球场 · 第01集 | svip.ryiplay18.com |
+| 8 | 优质资源 | lite | 2.6 MB/s | 129ms | 说好只是演戏第三季 · 第01集 | player.yzzy38-play.vip |
+| 9 | 量子影视 | lite | 779 KB/s | 940ms | 重返你的球场 · 第01集 | v.lzv41.com |
+| 10 | 量子资源 | lite | 625 KB/s | 836ms | 猫妖少女赖上我 · 第01集 | lzv34.com |
+| 11 | 360资源 | lite | 347 KB/s | 675ms | 那个男人太无敌 · 合全集 | vod1.maowushi.com |
 
-### 未测出 (12)
+### 未测出 (11)
 
-- 暴风资源 — playlist HTTP 404
-- 电影天堂 — playlist HTTP 403
+- 暴风资源 — This operation was aborted / playlist HTTP 404
+- 电影天堂 — This operation was aborted / playlist HTTP 403
+- 非凡资源 — This operation was aborted / playlist HTTP 403
 - 光速资源 — fetch failed
 - 豪华资源 — fetch failed
 - 虎牙资源 — fetch failed
 - 极速资源 — fetch failed
-- 量子影视 — playlist HTTP 404
-- 量子资源 — playlist HTTP 404
 - 速播资源 — fetch failed
+- 西瓜资源 — segment HTTP 404
 - 新浪资源 — fetch failed
-- 优质资源 — playlist HTTP 403
-- U酷影视 — playlist HTTP 403
+- U酷影视 — This operation was aborted / playlist HTTP 403
 
 ## 搜索不可用
 
