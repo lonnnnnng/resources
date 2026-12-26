@@ -1,6 +1,6 @@
 # 播客源检测报告
 
-生成时间: 2026-12-26T15:04:40.179Z
+生成时间: 2026-12-26T15:15:26.758Z
 
 活跃规则: 仅保留最近 1 个月内有音频条目更新的 RSS/Atom 源。
 
@@ -15,4 +15,4 @@
    ```text
    https://anyway.fm/rss.xml
    ```
-   错误: not RSS/Atom XML
+   错误: This operation was aborted

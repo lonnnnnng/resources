@@ -2,7 +2,7 @@
 
 流光媒体源集合，每天由 GitHub Actions 检测并生成可用订阅。
 
-生成时间: 2026-12-26T15:04:40.179Z
+生成时间: 2026-12-26T15:15:26.758Z
 
 ## 可直接使用的源
 
@@ -18,7 +18,17 @@
    https://raw.githubusercontent.com/lonnnnnng/resources/main/dist/video/lite.json
    ```
    说明: 检测通过且搜索可用的普通片库视频源。
-2. 片库视频源 R18
+2. 片库视频源 lite 未检测版
+   主选地址（加速站点）:
+   ```text
+   https://gh-proxy.com/https://raw.githubusercontent.com/lonnnnnng/resources/main/dist/video/lite-untested.json
+   ```
+   备用地址（GitHub 直连）:
+   ```text
+   https://raw.githubusercontent.com/lonnnnnng/resources/main/dist/video/lite-untested.json
+   ```
+   说明: 直接由 `config/video-sources-lite.json` 生成，未经检测，包含全部 lite 候选源。
+3. 片库视频源 R18
    主选地址（加速站点）:
    ```text
    https://gh-proxy.com/https://raw.githubusercontent.com/lonnnnnng/resources/main/dist/video/r18.json
@@ -28,7 +38,7 @@
    https://raw.githubusercontent.com/lonnnnnng/resources/main/dist/video/r18.json
    ```
    说明: 检测通过且搜索可用的 R18 片库视频源。
-3. 电视直播源
+4. 电视直播源
    主选地址（加速站点）:
    ```text
    https://gh-proxy.com/https://raw.githubusercontent.com/lonnnnnng/resources/main/dist/live/live.m3u
@@ -38,7 +48,7 @@
    https://raw.githubusercontent.com/lonnnnnng/resources/main/dist/live/live.m3u
    ```
    说明: 标准 M3U，由本仓库频道模板、订阅入口和过滤规则生成。
-4. 电台源
+5. 电台源
    主选地址（加速站点）:
    ```text
    https://gh-proxy.com/https://raw.githubusercontent.com/lonnnnnng/resources/main/dist/radio/radio.json
@@ -48,7 +58,7 @@
    https://raw.githubusercontent.com/lonnnnnng/resources/main/dist/radio/radio.json
    ```
    说明: JSON 电台列表，符合流光电台源字段兼容规则。
-5. 播客源列表
+6. 播客源列表
    主选地址（加速站点）:
    ```text
    https://gh-proxy.com/https://raw.githubusercontent.com/lonnnnnng/resources/main/dist/podcast/feeds.txt
@@ -63,10 +73,10 @@
 
 | 类型 | 总数 | 可用 | 失败 |
 | --- | ---: | ---: | ---: |
-| 片库视频源 lite | 29 | 22，搜索不可用 3 | 4 |
+| 片库视频源 lite | 29 | 23，搜索不可用 2 | 4 |
 | 片库视频源 R18 | 23 | 17，搜索不可用 6 | 0 |
-| 电视直播源 | 331 | 210，跳过 113 | 8 |
-| 电台源 | 1259 | 1142 | 117 |
+| 电视直播源 | 331 | 191，跳过 61 | 79 |
+| 电台源 | 1259 | 1157 | 102 |
 | 播客源 | 58 | 57 | 1 |
 
 ## 报告
@@ -82,19 +92,22 @@
 采样方式: 取每个源列表里首条带 m3u8 直链的内容，解析多码率列表后取码率最高一路，
 下载首个视频分片实测带宽（与报告同一套数据，仅列出 lite 源；R18 源只在 R18 报告里出现）。
 
-9/22 个 lite 视频源测出带宽；中位数 2.0 MB/s，最快 4.2 MB/s，最慢 267 KB/s。
+12/23 个 lite 视频源测出带宽；中位数 398 KB/s，最快 1.2 MB/s，最慢 115 KB/s。
 
 | # | 源 | 速度 | 分片耗时 | 采样内容 |
 | ---: | --- | ---: | ---: | --- |
-| 1 | 魔都资源 | 4.2 MB/s | 199ms | 你好星期六 · 第20240106期 |
-| 2 | 如意资源 | 2.7 MB/s | 367ms | 周游记第四季 · 20261128 |
-| 3 | 金鹰点播 | 2.6 MB/s | 394ms | 国王信托 · 正片 |
-| 4 | 魔都动漫 | 2.3 MB/s | 361ms | 你好星期六 · 第20240106期 |
-| 5 | 非凡资源 | 2.0 MB/s | 330ms | 奔跑吧·大湾区篇 · 第20261122期 |
-| 6 | 爱奇艺 | 1.5 MB/s | 306ms | 她主规则​ · 第01集 |
-| 7 | 红牛资源 | 1.5 MB/s | 545ms | 爱恨交织 · 第1集 |
-| 8 | 西瓜资源 | 1.5 MB/s | 610ms | 天赋 · 第01集 |
-| 9 | 360资源 | 267 KB/s | 216ms | 鬼影战士 · 正片 |
+| 1 | 如意资源 | 1.2 MB/s | 850ms | 超级夜总会 · 20240922 |
+| 2 | 最大资源 | 872 KB/s | 715ms | 12月26日 26-27赛季NBA常规赛 76人VS湖人 · 国语 |
+| 3 | 非凡资源 | 536 KB/s | 826ms | 重返你的球场 · 第01集 |
+| 4 | iKun资源 | 497 KB/s | 1046ms | 职来职往2026 · 第20260314期 |
+| 5 | 爱奇艺 | 495 KB/s | 1066ms | 天赋 · 第01集 |
+| 6 | 魔都资源 | 398 KB/s | 677ms | 职来职往2026 · 第20260314期 |
+| 7 | 西瓜资源 | 372 KB/s | 1051ms | 喜羊羊与灰太狼之羊村守护者第二季 · 第01集 |
+| 8 | 魔都动漫 | 239 KB/s | 1003ms | 职来职往2026 · 第20260314期 |
+| 9 | 360资源 | 209 KB/s | 477ms | 她主规则 · 第01集 |
+| 10 | 虎牙资源 | 189 KB/s | 1014ms | 哈利·波特与魔法石2026 · 第1集 |
+| 11 | 金鹰点播 | 155 KB/s | 1027ms | 哈利·波特与魔法石2026 · 第1集 |
+| 12 | 红牛资源 | 115 KB/s | 1246ms | 新生 · 第1集 |
 
 ## 本地运行
 
@@ -105,6 +118,7 @@ npm run update
 ## 配置说明
 
 - `config/video-sources-lite.json`、`config/video-sources-r18.json` 分别持有 lite 和 R18 的视频 API 候选清单，生成 `lite.json`、`r18.json`。
+- `dist/video/lite-untested.json` 直接由 `config/video-sources-lite.json` 生成，不经检测，格式与 `dist/video/lite.json` 相同。
 - `config/live-sources.json` 持有本仓库自己的频道模板、订阅入口、别名、黑名单和本地源规则，生成 `live.m3u`。
 - 每日流水线不依赖其它仓库已经生成好的 `lite.json`、`r18.json` 或 `result.m3u` 成品文件。
 

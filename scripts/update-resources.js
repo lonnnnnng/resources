@@ -371,6 +371,14 @@ async function buildVideoSources(kind) {
       source: value
     }));
 
+  if (kind === "lite") {
+    const untested = {};
+    for (const item of [...candidates].sort((a, b) => a.name.localeCompare(b.name, "zh-Hans-CN"))) {
+      untested[item.key] = cleanVideoSource(item.source);
+    }
+    await writeJson("dist/video/lite-untested.json", untested);
+  }
+
   const checks = await limitMap(candidates, settings.concurrency, (source) => {
     return checkVideoSource(source, config.keyword || "斗破苍穹");
   });
@@ -1417,7 +1425,17 @@ async function writeReadme(results) {
    ${directBase}/video/lite.json
    \`\`\`
    说明: 检测通过且搜索可用的普通片库视频源。
-2. 片库视频源 R18
+2. 片库视频源 lite 未检测版
+   主选地址（加速站点）:
+   \`\`\`text
+   ${proxyBase}/video/lite-untested.json
+   \`\`\`
+   备用地址（GitHub 直连）:
+   \`\`\`text
+   ${directBase}/video/lite-untested.json
+   \`\`\`
+   说明: 直接由 \`config/video-sources-lite.json\` 生成，未经检测，包含全部 lite 候选源。
+3. 片库视频源 R18
    主选地址（加速站点）:
    \`\`\`text
    ${proxyBase}/video/r18.json
@@ -1427,7 +1445,7 @@ async function writeReadme(results) {
    ${directBase}/video/r18.json
    \`\`\`
    说明: 检测通过且搜索可用的 R18 片库视频源。
-3. 电视直播源
+4. 电视直播源
    主选地址（加速站点）:
    \`\`\`text
    ${proxyBase}/live/live.m3u
@@ -1437,7 +1455,7 @@ async function writeReadme(results) {
    ${directBase}/live/live.m3u
    \`\`\`
    说明: 标准 M3U，由本仓库频道模板、订阅入口和过滤规则生成。
-4. 电台源
+5. 电台源
    主选地址（加速站点）:
    \`\`\`text
    ${proxyBase}/radio/radio.json
@@ -1447,7 +1465,7 @@ async function writeReadme(results) {
    ${directBase}/radio/radio.json
    \`\`\`
    说明: JSON 电台列表，符合流光电台源字段兼容规则。
-5. 播客源列表
+6. 播客源列表
    主选地址（加速站点）:
    \`\`\`text
    ${proxyBase}/podcast/feeds.txt
@@ -1492,6 +1510,7 @@ npm run update
 ## 配置说明
 
 - \`config/video-sources-lite.json\`、\`config/video-sources-r18.json\` 分别持有 lite 和 R18 的视频 API 候选清单，生成 \`lite.json\`、\`r18.json\`。
+- \`dist/video/lite-untested.json\` 直接由 \`config/video-sources-lite.json\` 生成，不经检测，格式与 \`dist/video/lite.json\` 相同。
 - \`config/live-sources.json\` 持有本仓库自己的频道模板、订阅入口、别名、黑名单和本地源规则，生成 \`live.m3u\`。
 - 每日流水线不依赖其它仓库已经生成好的 \`lite.json\`、\`r18.json\` 或 \`result.m3u\` 成品文件。
 

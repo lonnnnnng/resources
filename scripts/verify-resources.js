@@ -100,6 +100,20 @@ for (const [kind, sources] of [["lite", lite], ["r18", r18]]) {
   }
 }
 
+const liteUntested = JSON.parse(await readFile("dist/video/lite-untested.json", "utf8"));
+if (Object.keys(liteUntested).length !== Object.keys(videoConfigLite.sources).length) {
+  throw new Error("dist/video/lite-untested.json must contain every lite config source");
+}
+for (const [key, source] of Object.entries(videoConfigLite.sources)) {
+  const item = liteUntested[key];
+  if (!item || item.name !== source.name || item.api !== source.api || item.detail !== (source.detail || "")) {
+    throw new Error(`dist/video/lite-untested.json source ${key} must match the lite config`);
+  }
+  if (Object.keys(item).sort().join(",") !== "api,detail,name") {
+    throw new Error(`dist/video/lite-untested.json source ${key} must use the same format as lite.json`);
+  }
+}
+
 for (const legacyFile of ["dist/video/adult.json", "dist/video/full.json", "dist/video/sources.json"]) {
   try {
     await readFile(legacyFile, "utf8");
