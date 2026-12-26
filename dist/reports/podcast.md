@@ -1,12 +1,12 @@
 # 播客源检测报告
 
-生成时间: 2026-12-26T01:28:59.513Z
+生成时间: 2026-12-26T02:39:35.950Z
 
 活跃规则: 仅保留最近 1 个月内有音频条目更新的 RSS/Atom 源。
 
 总数: 109
-可用: 62
-失败: 47
+可用: 58
+失败: 51
 
 ## 失败项
 
@@ -92,247 +92,275 @@
    ```text
    https://open.firstory.me/rss/user/cke01v251c1r00803qbohw954
    ```
-   错误: not updated in last month, latest audio update 2024-04-08T06:01:00.000Z
+   错误: This operation was aborted
 
 13. 起朱楼宴宾客
    地址:
    ```text
    https://feed.xyzfm.space/ahng8d9qlywl
    ```
-   错误: not RSS/Atom XML
+   错误: This operation was aborted
 
 14. 乱翻书
    地址:
    ```text
    https://feed.xyzfm.space/yxuruh3f9mc4
    ```
-   错误: not RSS/Atom XML
+   错误: This operation was aborted
 
 15. 井户端会议
    地址:
    ```text
    https://feed.xyzfm.space/68acw4ke4frl
    ```
-   错误: not RSS/Atom XML
+   错误: This operation was aborted
 
-16. Teahour
+16. 津津乐道
+   地址:
+   ```text
+   https://feeds.jjldbk.com/all.xml
+   ```
+   错误: This operation was aborted
+
+17. Teahour
    地址:
    ```text
    https://feeds.fireside.fm/teahour/rss
    ```
    错误: not updated in last month, latest audio update 2026-04-15T03:00:00.000Z
 
-17. 捕蛇者说
+18. 捕蛇者说
    地址:
    ```text
    https://pythonhunter.org/episodes/feed.xml
    ```
-   错误: not updated in last month, latest audio update 2026-06-15T21:43:19.000Z
+   错误: This operation was aborted
 
-18. 未命名播客
+19. 未命名播客
    地址:
    ```text
    https://feeds.fireside.fm/untitledpodcast/rss
    ```
    错误: not updated in last month, latest audio update 2026-08-03T14:30:00.000Z
 
-19. 硬影像
+20. 硬影像
    地址:
    ```text
    http://hardimage.pro/episodes/feed.xml
    ```
-   错误: not updated in last month, latest audio update 2026-08-20T01:21:11.000Z
+   错误: This operation was aborted
 
-20. 牛油果烤面包
+21. 牛油果烤面包
    地址:
    ```text
    https://avocadotoast.typlog.io/feed/audio.xml
    ```
    错误: not updated in last month, latest audio update 2026-09-17T02:52:37.000Z
 
-21. 新气集 ThinkAge
+22. 新气集 ThinkAge
    地址:
    ```text
    https://feeds.fireside.fm/thinkagepodcast/rss
    ```
    错误: not updated in last month, latest audio update 2026-09-14T06:00:00.000Z
 
-22. 二分电台
+23. 二分电台
    地址:
    ```text
    https://binary.2bab.me/episodes/feed.xml
    ```
-   错误: not updated in last month, latest audio update 2026-10-10T05:48:47.000Z
+   错误: This operation was aborted
 
-23. 五湖四海 5lake4sea
+24. 五湖四海 5lake4sea
    地址:
    ```text
    https://5l4s.de/feed/audio.xml
    ```
    错误: not updated in last month, latest audio update 2026-05-26T13:22:36.000Z
 
-24. 出海进行时
+25. 出海进行时
    地址:
    ```text
    https://feed.xyzfm.space/cf4yqd4g79lv
    ```
    错误: not RSS/Atom XML
 
-25. 下楼散步
+26. 下楼散步
    地址:
    ```text
    https://feed.xyzfm.space/wxvp6yquudvy
    ```
    错误: not RSS/Atom XML
 
-26. 尴尬院长·粤语播客
+27. 欸！我說到哪裡了？
+   地址:
+   ```text
+   https://open.firstory.me/rss/user/cl11qxv0101fe0h1jgg2zc2n2
+   ```
+   错误: This operation was aborted
+
+28. 法客電台 BY 法律白話文運動
+   地址:
+   ```text
+   https://open.firstory.me/rss/user/ckudnw7fn4tqg0870axzgirva
+   ```
+   错误: This operation was aborted
+
+29. 聽說張大春
+   地址:
+   ```text
+   https://open.firstory.me/rss/user/cklhiwwmzkaov0854ll997gy6
+   ```
+   错误: This operation was aborted
+
+30. 尴尬院长·粤语播客
    地址:
    ```text
    http://rss.lizhi.fm/rss/1063597.xml
    ```
    错误: This operation was aborted
 
-27. 同SC倾下偈｜粤语播客
+31. 同SC倾下偈｜粤语播客
    地址:
    ```text
    https://feed.xyzfm.space/ywn9gqpujqex
    ```
    错误: not RSS/Atom XML
 
-28. 过刊
+32. 过刊
    地址:
    ```text
    https://www.ximalaya.com/album/36470328.xml
    ```
    错误: not updated in last month, latest audio update 2026-10-27T13:39:51.000Z
 
-29. 剧谈社
+33. 剧谈社
    地址:
    ```text
    https://www.ximalaya.com/album/43127335.xml
    ```
    错误: not updated in last month, latest audio update 2026-11-03T16:07:27.000Z
 
-30. 中年少女坦白局
+34. 中年少女坦白局
    地址:
    ```text
    http://www.ximalaya.com/album/49894767.xml
    ```
    错误: not updated in last month, latest audio update 2026-11-06T00:00:00.000Z
 
-31. 螺丝在拧紧
+35. 螺丝在拧紧
    地址:
    ```text
    http://www.ximalaya.com/album/47008946.xml
    ```
    错误: not updated in last month, latest audio update 2026-11-25T23:30:00.000Z
 
-32. 普通读者
+36. 普通读者
    地址:
    ```text
    https://anchor.fm/s/3bd8896c/podcast/rss
    ```
    错误: not updated in last month, latest audio update 2026-10-17T15:18:22.000Z
 
-33. 例外状态 State of Exception
+37. 例外状态 State of Exception
    地址:
    ```text
    https://anchor.fm/s/5d9c1a28/podcast/rss
    ```
    错误: not updated in last month, latest audio update 2026-10-27T03:16:53.000Z
 
-34. 蜜獾吃书
+38. 蜜獾吃书
    地址:
    ```text
    https://www.ximalaya.com/album/64689453.xml
    ```
    错误: not updated in last month, latest audio update 2026-07-11T11:59:09.000Z
 
-35. 漂浮绿洲 Floating Oasis
+39. 漂浮绿洲 Floating Oasis
    地址:
    ```text
    https://anchor.fm/s/e60787d0/podcast/rss
    ```
    错误: not RSS/Atom XML
 
-36. 互不联网
+40. 互不联网
    地址:
    ```text
    https://www.ximalaya.com/album/77112790.xml
    ```
    错误: not updated in last month, latest audio update 2026-08-26T07:45:02.000Z
 
-37. 姬羊同笼（新）
+41. 姬羊同笼（新）
    地址:
    ```text
    https://sheepchick.typlog.io/feed/audio.xml
    ```
    错误: not updated in last month, latest audio update 2026-08-09T23:55:00.000Z
 
-38. 当户织-木兰的播客
+42. 当户织-木兰的播客
    地址:
    ```text
    https://www.ximalaya.com/album/69138237.xml
    ```
    错误: not updated in last month, latest audio update 2026-10-25T10:26:00.000Z
 
-39. 无人知晓
+43. 无人知晓
    地址:
    ```text
    https://feed.xyzfm.space/ypn9dydpbxpc
    ```
    错误: not RSS/Atom XML
 
-40. 范特西码后炮
+44. 范特西码后炮
    地址:
    ```text
    https://anchor.fm/s/6ade80f4/podcast/rss
    ```
    错误: not updated in last month, latest audio update 2026-10-28T06:59:46.000Z
 
-41. 嘻谈录
+45. 嘻谈录
    地址:
    ```text
    https://www.ximalaya.com/album/43044571.xml
    ```
    错误: not updated in last month, latest audio update 2025-07-26T15:30:00.000Z
 
-42. 奇妙店台
+46. 奇妙店台
    地址:
    ```text
    http://www.ximalaya.com/album/8224043.xml
    ```
    错误: not updated in last month, latest audio update 2025-06-16T01:07:36.000Z
 
-43. RustTalk
+47. RustTalk
    地址:
    ```text
    https://rusttalk.github.io/podcast/index.xml
    ```
    错误: not updated in last month, latest audio update 2026-08-06T13:20:31.000Z
 
-44. Kotlin 炉边漫谈
+48. Kotlin 炉边漫谈
    地址:
    ```text
    https://www.ximalaya.com/album/68370676.xml
    ```
    错误: not updated in last month, latest audio update 2025-04-07T08:17:21.000Z
 
-45. 夸夸歧谈
+49. 夸夸歧谈
    地址:
    ```text
    https://anchor.fm/s/9422c4e8/podcast/rss
    ```
    错误: not updated in last month, latest audio update 2025-06-02T23:25:58.000Z
 
-46. 酒嗝播客
+50. 酒嗝播客
    地址:
    ```text
    http://rss.lizhi.fm/rss/171448272.xml
    ```
    错误: not updated in last month, latest audio update 2025-01-27T03:53:37.000Z
 
-47. 南方聲活
+51. 南方聲活
    地址:
    ```text
    https://feeds.soundon.fm/podcasts/dce49dcf-aadf-43d6-8b24-4e7ed3e37da6.xml

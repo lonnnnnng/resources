@@ -4,11 +4,6 @@
     "api": "https://360zyzz.com/api.php/provide/vod",
     "detail": "https://360zy.com"
   },
-  "iqiyizyapi.com": {
-    "name": "爱奇艺",
-    "api": "https://iqiyizyapi.com/api.php/provide/vod",
-    "detail": "https://iqiyizyapi.com"
-  },
   "bfzy.tv": {
     "name": "暴风资源",
     "api": "https://bfzyapi.com/api.php/provide/vod",
@@ -168,6 +163,11 @@
     "name": "🔞桃花资源",
     "api": "https://thzy1.me/api.php/provide/vod",
     "detail": "https://thzy8.me"
+  },
+  "xiaojizy.live": {
+    "name": "🔞小鸡资源",
+    "api": "https://api.xiaojizy.live/provide/vod",
+    "detail": "https://xiaojizy.live"
   },
   "xingba111.com": {
     "name": "🔞杏吧资源",
