@@ -1,6 +1,6 @@
 # 片库视频源 lite 检测报告
 
-生成时间: 2026-12-26T15:00:23.422Z
+生成时间: 2026-12-26T15:04:40.179Z
 
 总数: 29
 可用: 22
@@ -12,37 +12,37 @@
 采样规则: 取该源列表首条带 m3u8 直链的内容（多线路时优先选 m3u8 线路），
 解析多码率列表后取码率最高一路，下载首个视频分片实测带宽。
 
-已测速: 14/22
-速度中位数: 157 KB/s
-最快: 850 KB/s
-最慢: 69 KB/s
+已测速: 9/22
+速度中位数: 2.0 MB/s
+最快: 4.2 MB/s
+最慢: 267 KB/s
 
 | # | 源 | 类型 | 速度 | 分片耗时 | 采样内容 | 采样主机 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | 魔都资源 | lite | 850 KB/s | 317ms | 职来职往2026 · 第20260314期 | play.modujx11.com |
-| 2 | 量子资源 | lite | 715 KB/s | 1007ms | 超级夜总会 · 20220702 | vip.lz-cdn12.com |
-| 3 | 虎牙资源 | lite | 297 KB/s | 1023ms | 哈利·波特与魔法石2026 · 第1集 | 1080p.huyall.com |
-| 4 | 量子影视 | lite | 271 KB/s | 1122ms | 超级夜总会 · 20220702 | vip.lz-cdn12.com |
-| 5 | 魔都动漫 | lite | 229 KB/s | 1175ms | 职来职往2026 · 第20260314期 | play.modujx11.com |
-| 6 | 爱奇艺 | lite | 189 KB/s | 1015ms | 天赋 · 第01集 | play.ly166.com:65 |
-| 7 | iKun资源 | lite | 157 KB/s | 1329ms | 职来职往2026 · 第20260314期 | bfikuncdn.com |
-| 8 | 金鹰点播 | lite | 154 KB/s | 1038ms | 情人与黑帮 · 第1集 | hd.kuktxu.com |
-| 9 | 豪华资源 | lite | 113 KB/s | 1274ms | 哈利·波特与魔法石2026 · 第1集 | play.hhuus.com |
-| 10 | 红牛资源 | lite | 103 KB/s | 1086ms | 新生 · 第1集 | hn.bfvvs.com |
-| 11 | 新浪资源 | lite | 91 KB/s | 1055ms | 情人与黑帮 · 第1集 | play.xluuss.com |
-| 12 | 光速资源 | lite | 88 KB/s | 1082ms | 情人与黑帮 · 第1集 | v.gsuus.com |
-| 13 | 极速资源 | lite | 88 KB/s | 1989ms | 哈利·波特与魔法石2026 · 第1集 | vv.jisuzyv.com |
-| 14 | 非凡资源 | lite | 69 KB/s | 1154ms | 重返你的球场 · 第01集 | vod.ffzy-bofang.com |
+| 1 | 魔都资源 | lite | 4.2 MB/s | 199ms | 你好星期六 · 第20240106期 | play.modujx12.com |
+| 2 | 如意资源 | lite | 2.7 MB/s | 367ms | 周游记第四季 · 20261128 | svip.ryiplay21.com |
+| 3 | 金鹰点播 | lite | 2.6 MB/s | 394ms | 国王信托 · 正片 | hd.kuktxu.com |
+| 4 | 魔都动漫 | lite | 2.3 MB/s | 361ms | 你好星期六 · 第20240106期 | play.modujx12.com |
+| 5 | 非凡资源 | lite | 2.0 MB/s | 330ms | 奔跑吧·大湾区篇 · 第20261122期 | vod.ffzy-bofang.com |
+| 6 | 爱奇艺 | lite | 1.5 MB/s | 306ms | 她主规则​ · 第01集 | play.ly166.com:65 |
+| 7 | 红牛资源 | lite | 1.5 MB/s | 545ms | 爱恨交织 · 第1集 | hn.bfvvs.com |
+| 8 | 西瓜资源 | lite | 1.5 MB/s | 610ms | 天赋 · 第01集 | svip.xgplay20.com |
+| 9 | 360资源 | lite | 267 KB/s | 216ms | 鬼影战士 · 正片 | vod1.maowushi.com |
 
-### 未测出 (8)
+### 未测出 (13)
 
-- 360资源 — This operation was aborted
 - 暴风资源 — This operation was aborted / playlist HTTP 404
 - 电影天堂 — This operation was aborted / playlist HTTP 403
-- 如意资源 — This operation was aborted
-- 速播资源 — This operation was aborted
-- 西瓜资源 — This operation was aborted
-- 优质资源 — This operation was aborted
+- 光速资源 — This operation was aborted / fetch failed
+- 豪华资源 — fetch failed
+- 虎牙资源 — fetch failed
+- 极速资源 — fetch failed / This operation was aborted
+- 量子影视 — playlist HTTP 404
+- 量子资源 — This operation was aborted / playlist HTTP 404
+- 速播资源 — This operation was aborted / fetch failed
+- 新浪资源 — This operation was aborted / fetch failed
+- 优质资源 — playlist HTTP 403
+- iKun资源 — This operation was aborted / playlist HTTP 500
 - U酷影视 — This operation was aborted / playlist HTTP 403
 
 ## 搜索不可用
@@ -59,7 +59,7 @@
    ```text
    https://api.wujinapi.me/api.php/provide/vod
    ```
-   原因: HTTP 403
+   原因: wd 未生效，返回与列表相同的未过滤结果
 
 3. 最大资源
    地址:
@@ -77,7 +77,7 @@
    ```
    错误: JSON 解析失败: SyntaxError: Unexpected token '暂', "暂不支持搜索" is not valid JSON
    阶段: 搜索检测
-   HTTP: 200
+   HTTP: 200 OK
    检测地址:
    ```text
    https://suoniapi.com/api.php/provide/vod?ac=videolist&pg=1&wd=%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9
@@ -94,7 +94,7 @@
    ```
    错误: JSON 解析失败: SyntaxError: Unexpected token '暂', "暂不支持搜索" is not valid JSON
    阶段: 搜索检测
-   HTTP: 200
+   HTTP: 200 OK
    检测地址:
    ```text
    https://api.wsyzy.net/api.php/provide/vod?ac=videolist&pg=1&wd=%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9
@@ -109,9 +109,9 @@
    ```text
    https://api.maoyanapi.top/api.php/provide/vod
    ```
-   错误: HTTP 500
+   错误: HTTP 500 Internal Server Error
    阶段: 列表检测
-   HTTP: 500
+   HTTP: 500 Internal Server Error
    检测地址:
    ```text
    https://api.maoyanapi.top/api.php/provide/vod?ac=videolist&pg=1
@@ -170,7 +170,7 @@
    ```
    错误: JSON 解析失败: SyntaxError: Unexpected token '暂', "暂不支持搜索" is not valid JSON
    阶段: 搜索检测
-   HTTP: 200
+   HTTP: 200 OK
    检测地址:
    ```text
    https://api.niuniuzy.me/api.php/provide/vod?ac=videolist&pg=1&wd=%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9
