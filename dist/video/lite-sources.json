@@ -1,171 +1,11 @@
 [
   {
-    "key": "apidanaizi.com",
-    "name": "🔞-大奶子-",
-    "api": "https://apidanaizi.com/api.php/provide/vod",
-    "detail": "https://apidanaizi.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 4429
-  },
-  {
-    "key": "apilsbzy1.com",
-    "name": "🔞-老色逼-",
-    "api": "https://apilsbzy1.com/api.php/provide/vod",
-    "detail": "https://apilsbzy1.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 3659
-  },
-  {
-    "key": "155zy2.com",
-    "name": "🔞155-资源",
-    "api": "https://155api.com/api.php/provide/vod",
-    "detail": "https://155zy2.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 1221
-  },
-  {
-    "key": "fhapi9.com",
-    "name": "🔞番号资源",
-    "api": "http://fhapi9.com/api.php/provide/vod",
-    "detail": "http://fhapi9.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 1212
-  },
-  {
-    "key": "heiliaozy.cc",
-    "name": "🔞黑料资源",
-    "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
-    "detail": "https://heiliaozy.cc",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 5069
-  },
-  {
-    "key": "hsckzy.xyz",
-    "name": "🔞黄色仓库",
-    "api": "https://hsckzy.xyz/api.php/provide/vod",
-    "detail": "https://hsckzy.xyz",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 2569
-  },
-  {
-    "key": "www.jingpinx.com",
-    "name": "🔞精品资源",
-    "api": "https://www.jingpinx.com/api.php/provide/vod",
-    "detail": "https://www.jingpinx.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 3946
-  },
-  {
-    "key": "apilj.com",
-    "name": "🔞辣椒资源",
-    "api": "https://apilj.com/api.php/provide/vod",
-    "detail": "https://apilj.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 1208
-  },
-  {
-    "key": "lbapi9.com",
-    "name": "🔞乐播资源",
-    "api": "https://lbapi9.com/api.php/provide/vod",
-    "detail": "https://lbapi9.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 1205
-  },
-  {
-    "key": "91md.me",
-    "name": "🔞麻豆视频",
-    "api": "https://91md.me/api.php/provide/vod",
-    "detail": "https://91md.me",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 1198
-  },
-  {
-    "key": "slapibf.com",
-    "name": "🔞森林资源",
-    "api": "https://beiyong.slapibf.com/api.php/provide/vod",
-    "detail": "https://slapibf.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 1166
-  },
-  {
-    "key": "shayuapi.com",
-    "name": "🔞鲨鱼资源",
-    "api": "https://shayuapi.com/api.php/provide/vod",
-    "detail": "https://shayuapi.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 1212
-  },
-  {
-    "key": "thzy8.me",
-    "name": "🔞桃花资源",
-    "api": "https://thzy1.me/api.php/provide/vod",
-    "detail": "https://thzy8.me",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 3916
-  },
-  {
-    "key": "xingba111.com",
-    "name": "🔞杏吧资源",
-    "api": "https://xingba222.com/api.php/provide/vod",
-    "detail": "https://xingba111.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 1198
-  },
-  {
-    "key": "apiyutu.com",
-    "name": "🔞玉兔资源",
-    "api": "https://apiyutu.com/api.php/provide/vod",
-    "detail": "https://apiyutu.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 4319
-  },
-  {
-    "key": "jkunzyapi.com",
-    "name": "🔞jkun资源",
-    "api": "https://jkunzyapi.com/api.php/provide/vod",
-    "detail": "https://jkunzyapi.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 4620
-  },
-  {
     "key": "360zy.com",
     "name": "360资源",
     "api": "https://360zyzz.com/api.php/provide/vod",
     "detail": "https://360zy.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
     "speedKbps": 0
   },
@@ -175,9 +15,9 @@
     "api": "https://iqiyizyapi.com/api.php/provide/vod",
     "detail": "https://iqiyizyapi.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 189
   },
   {
     "key": "bfzy.tv",
@@ -185,7 +25,7 @@
     "api": "https://bfzyapi.com/api.php/provide/vod",
     "detail": "https://bfzy.tv",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
     "speedKbps": 0
   },
@@ -195,7 +35,7 @@
     "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
     "detail": "http://caiji.dyttzyapi.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
     "speedKbps": 0
   },
@@ -205,9 +45,9 @@
     "api": "https://api.ffzyapi.com/api.php/provide/vod",
     "detail": "https://cj.ffzyapi.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 69
   },
   {
     "key": "api.guangsuapi.com",
@@ -215,9 +55,9 @@
     "api": "https://api.guangsuapi.com/api.php/provide/vod",
     "detail": "https://api.guangsuapi.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 88
   },
   {
     "key": "www.haohuazy.com",
@@ -225,9 +65,9 @@
     "api": "https://hhzyapi.com/api.php/provide/vod",
     "detail": "https://www.haohuazy.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 113
   },
   {
     "key": "www.hongniuzy.com",
@@ -235,9 +75,9 @@
     "api": "https://www.hongniuzy2.com/api.php/provide/vod",
     "detail": "https://www.hongniuzy.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 103
   },
   {
     "key": "www.huyaapi.com",
@@ -245,9 +85,9 @@
     "api": "https://www.huyaapi.com/api.php/provide/vod",
     "detail": "https://www.huyaapi.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 297
   },
   {
     "key": "jszyapi.com",
@@ -255,9 +95,9 @@
     "api": "https://jszyapi.com/api.php/provide/vod",
     "detail": "https://jszyapi.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 88
   },
   {
     "key": "jinyingzy.com",
@@ -265,9 +105,9 @@
     "api": "https://jinyingzy.com/api.php/provide/vod",
     "detail": "https://jinyingzy.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 154
   },
   {
     "key": "lzizy.net",
@@ -275,9 +115,9 @@
     "api": "https://cj.lziapi.com/api.php/provide/vod",
     "detail": "https://lzizy.net",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 271
   },
   {
     "key": "cj.lzcaiji.com",
@@ -285,9 +125,9 @@
     "api": "https://cj.lzcaiji.com/api.php/provide/vod",
     "detail": "https://cj.lzcaiji.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 715
   },
   {
     "key": "caiji.moduapi.cc",
@@ -295,9 +135,9 @@
     "api": "https://caiji.moduapi.cc/api.php/provide/vod",
     "detail": "https://caiji.moduapi.cc",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 229
   },
   {
     "key": "www.moduzy.net",
@@ -305,9 +145,9 @@
     "api": "https://www.mdzyapi.com/api.php/provide/vod",
     "detail": "https://www.moduzy.net",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 850
   },
   {
     "key": "www.ryzyw.com",
@@ -315,9 +155,9 @@
     "api": "https://cj.rycjapi.com/api.php/provide/vod",
     "detail": "https://www.ryzyw.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 5753
+    "speedKbps": 0
   },
   {
     "key": "www.subozy.com",
@@ -325,7 +165,7 @@
     "api": "https://subocaiji.com/api.php/provide/vod",
     "detail": "https://www.subozy.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
     "speedKbps": 0
   },
@@ -335,7 +175,7 @@
     "api": "https://caiji.xgzyapi.com/api.php/provide/vod",
     "detail": "https://xgplay13.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
     "speedKbps": 0
   },
@@ -345,9 +185,9 @@
     "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
     "detail": "https://xinlangapi.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 91
   },
   {
     "key": "1080zyk4.com",
@@ -355,7 +195,7 @@
     "api": "https://api.yzzy-api.com/inc/apijson.php",
     "detail": "https://1080zyk4.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
     "speedKbps": 0
   },
@@ -365,9 +205,9 @@
     "api": "https://ikunzyapi.com/api.php/provide/vod",
     "detail": "https://ikunzy.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 157
   },
   {
     "key": "api.ukuapi88.com",
@@ -375,7 +215,7 @@
     "api": "https://api.ukuapi88.com/api.php/provide/vod",
     "detail": "https://www.ukuzy.com",
     "comment": "",
-    "adult": false,
+    "kind": "lite",
     "searchStatus": "命中",
     "speedKbps": 0
   }

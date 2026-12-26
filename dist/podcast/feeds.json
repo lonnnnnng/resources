@@ -1,13 +1,5 @@
 [
   {
-    "title": "声东击西",
-    "url": "https://feeds.fireside.fm/shengdongjixi/rss"
-  },
-  {
-    "title": "What's Next｜科技早知道",
-    "url": "https://feeds.fireside.fm/guiguzaozhidao/rss"
-  },
-  {
     "title": "一天世界",
     "url": "https://yitianshijie.net/episodes/feed.xml"
   },
@@ -30,22 +22,6 @@
   {
     "title": "半拿铁 | 商业沉浮录",
     "url": "https://proxy.wavpub.com/caffebreve.xml"
-  },
-  {
-    "title": "商业就是这样",
-    "url": "https://feeds.fireside.fm/thatisbiz/rss"
-  },
-  {
-    "title": "晚点聊 LateTalk",
-    "url": "https://feeds.fireside.fm/latetalk/rss"
-  },
-  {
-    "title": "硅谷101",
-    "url": "https://feeds.fireside.fm/sv101/rss"
-  },
-  {
-    "title": "随机波动StochasticVolatility",
-    "url": "https://feeds.fireside.fm/stovol/rss"
   },
   {
     "title": "边角聊",
@@ -132,6 +108,10 @@
     "url": "https://www.ximalaya.com/album/41317943.xml"
   },
   {
+    "title": "读报teleread",
+    "url": "https://anchor.fm/s/fcb6c04/podcast/rss"
+  },
+  {
     "title": "花花局外人",
     "url": "https://www.ximalaya.com/album/20341384.xml"
   },
@@ -150,6 +130,14 @@
   {
     "title": "TIANYU2FM— 对谈未知领域",
     "url": "https://feeds.fireside.fm/tianyu2/rss"
+  },
+  {
+    "title": "蘑菇食堂 - 韓劇、韓綜 Fan心聊",
+    "url": "https://open.firstory.me/rss/user/ckiobtbtwcoqv08505mkge1kg"
+  },
+  {
+    "title": "尼我喝牛奶：你的次文化指南",
+    "url": "https://open.firstory.me/rss/user/cjyqpmw8l2qci07437m3pfqe6"
   },
   {
     "title": "宇宙乘客",

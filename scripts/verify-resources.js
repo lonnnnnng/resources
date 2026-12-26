@@ -10,7 +10,8 @@ const forbiddenRuntimeDependencies = [
 
 const filesToScan = [
   "README.md",
-  "config/video-sources.json",
+  "config/video-sources-lite.json",
+  "config/video-sources-r18.json",
   "config/live-sources.json",
   "scripts/update-resources.js"
 ];
@@ -34,17 +35,30 @@ try {
   if (error.code !== "ENOENT") throw error;
 }
 
-const videoConfig = JSON.parse(await readFile("config/video-sources.json", "utf8"));
+const videoConfigLite = JSON.parse(await readFile("config/video-sources-lite.json", "utf8"));
+const videoConfigR18 = JSON.parse(await readFile("config/video-sources-r18.json", "utf8"));
 const liveConfig = JSON.parse(await readFile("config/live-sources.json", "utf8"));
 
-if (!videoConfig.sources || Object.keys(videoConfig.sources).length === 0) {
-  throw new Error("config/video-sources.json must contain local sources");
+for (const [kind, videoConfig] of [["lite", videoConfigLite], ["r18", videoConfigR18]]) {
+  if (!videoConfig.sources || Object.keys(videoConfig.sources).length === 0) {
+    throw new Error(`config/video-sources-${kind}.json must contain local sources`);
+  }
+  for (const [key, source] of Object.entries(videoConfig.sources)) {
+    if (!source.name || !source.api) {
+      throw new Error(`video source ${key} is missing name or api`);
+    }
+    const isR18 = String(source.name).trim().startsWith("🔞");
+    if (kind === "lite" && isR18) throw new Error(`lite config source ${key} must not be R18`);
+    if (kind === "r18" && !isR18) throw new Error(`r18 config source ${key} must be R18`);
+  }
 }
 
-for (const [key, source] of Object.entries(videoConfig.sources)) {
-  if (!source.name || !source.api) {
-    throw new Error(`video source ${key} is missing name or api`);
-  }
+const videoConfigKeys = [
+  ...Object.keys(videoConfigLite.sources),
+  ...Object.keys(videoConfigR18.sources)
+];
+if (new Set(videoConfigKeys).size !== videoConfigKeys.length) {
+  throw new Error("lite and r18 video configs must not share a source key");
 }
 
 if (!Array.isArray(liveConfig.channelGroups) || liveConfig.channelGroups.length === 0) {
@@ -60,33 +74,38 @@ if (liveCandidateCount === 0) {
 }
 
 const lite = JSON.parse(await readFile("dist/video/lite.json", "utf8"));
-const adult = JSON.parse(await readFile("dist/video/adult.json", "utf8"));
-const full = JSON.parse(await readFile("dist/video/full.json", "utf8"));
-const expectedFull = { ...lite, ...adult };
-
-if (JSON.stringify(full) !== JSON.stringify(expectedFull)) {
-  throw new Error("dist/video/full.json must equal lite.json + adult.json");
-}
+const r18 = JSON.parse(await readFile("dist/video/r18.json", "utf8"));
 
 for (const [key, source] of Object.entries(lite)) {
   if (String(source.name || "").trim().startsWith("🔞")) {
-    throw new Error(`lite source ${key} must not be adult`);
+    throw new Error(`lite source ${key} must not be R18`);
   }
 }
 
-for (const [key, source] of Object.entries(adult)) {
+for (const [key, source] of Object.entries(r18)) {
   if (!String(source.name || "").trim().startsWith("🔞")) {
-    throw new Error(`adult source ${key} must be adult`);
+    throw new Error(`r18 source ${key} must be R18`);
   }
 }
 
-const videoSources = JSON.parse(await readFile("dist/video/sources.json", "utf8"));
-if (videoSources.length !== Object.keys(full).length) {
-  throw new Error("dist/video/sources.json must match full.json");
+for (const [kind, sources] of [["lite", lite], ["r18", r18]]) {
+  const details = JSON.parse(await readFile(`dist/video/${kind}-sources.json`, "utf8"));
+  if (details.length !== Object.keys(sources).length) {
+    throw new Error(`dist/video/${kind}-sources.json must match ${kind}.json`);
+  }
+  for (const source of details) {
+    if (source.searchStatus !== "命中") {
+      throw new Error(`video source ${source.key} must be searchable`);
+    }
+  }
 }
-for (const source of videoSources) {
-  if (source.searchStatus !== "命中") {
-    throw new Error(`video source ${source.key} must be searchable`);
+
+for (const legacyFile of ["dist/video/adult.json", "dist/video/full.json", "dist/video/sources.json"]) {
+  try {
+    await readFile(legacyFile, "utf8");
+    throw new Error(`${legacyFile} must not exist`);
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
   }
 }
 

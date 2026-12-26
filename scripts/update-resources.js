@@ -29,19 +29,23 @@ const podcastFreshAfter = subtractMonths(now, 1);
 
 await ensureDirs();
 
-const [videoResult, liveResult, radioResult, podcastResult] = await Promise.all([
-  buildVideoSources(),
+const [videoLiteResult, videoR18Result, liveResult, radioResult, podcastResult] = await Promise.all([
+  buildVideoSources("lite"),
+  buildVideoSources("r18"),
   buildLiveSources(),
   buildRadioSources(),
   buildPodcastSources()
 ]);
 
-await writeReports({ videoResult, liveResult, radioResult, podcastResult });
-await writeReadme({ videoResult, liveResult, radioResult, podcastResult });
+await writeReports({ videoLiteResult, videoR18Result, liveResult, radioResult, podcastResult });
+await writeReadme({ videoLiteResult, videoR18Result, liveResult, radioResult, podcastResult });
 
 const summary = {
   generatedAt,
-  video: summaryCounts(videoResult),
+  video: {
+    lite: summaryCounts(videoLiteResult),
+    r18: summaryCounts(videoR18Result)
+  },
   live: summaryCounts(liveResult),
   radio: summaryCounts(radioResult),
   podcast: summaryCounts(podcastResult)
@@ -50,7 +54,7 @@ const summary = {
 await writeJson("dist/summary.json", summary);
 console.log(JSON.stringify(summary, null, 2));
 
-if (isCheckOnly && [videoResult, liveResult, radioResult, podcastResult].some((result) => result.ok.length === 0)) {
+if (isCheckOnly && [videoLiteResult, videoR18Result, liveResult, radioResult, podcastResult].some((result) => result.ok.length === 0)) {
   process.exitCode = 1;
 }
 
@@ -353,8 +357,8 @@ function summaryCounts(result) {
   return summary;
 }
 
-async function buildVideoSources() {
-  const config = await readJson("config/video-sources.json");
+async function buildVideoSources(kind) {
+  const config = await readJson(`config/video-sources-${kind}.json`);
   const candidates = Object.entries(config.sources || {})
     .filter(([, value]) => value?.api)
     .map(([key, value]) => ({
@@ -363,7 +367,7 @@ async function buildVideoSources() {
       api: normalizeUrl(value.api),
       detail: value.detail || "",
       comment: value._comment || "",
-      adult: isAdultVideoSource(value),
+      kind,
       source: value
     }));
 
@@ -374,24 +378,15 @@ async function buildVideoSources() {
   const ok = listOk.filter((item) => item.searchable);
   const searchFailed = listOk.filter((item) => !item.searchable);
   const failed = checks.filter((item) => !item.ok);
-  const lite = {};
-  const adult = {};
+  const sourceMap = {};
 
   for (const item of ok.sort((a, b) => a.name.localeCompare(b.name, "zh-Hans-CN"))) {
-    const target = item.adult ? adult : lite;
-    target[item.key] = cleanVideoSource(item.source);
+    sourceMap[item.key] = cleanVideoSource(item.source);
   }
 
-  const full = { ...lite, ...adult };
-  await writeJson("dist/video/lite.json", lite);
-  await writeJson("dist/video/adult.json", adult);
-  await writeJson("dist/video/full.json", full);
-  await writeJson("dist/video/sources.json", ok.map(stripCheckFields));
-  return { total: checks.length, ok, failed, searchFailed };
-}
-
-function isAdultVideoSource(source) {
-  return String(source.name || "").trim().startsWith("🔞");
+  await writeJson(`dist/video/${kind}.json`, sourceMap);
+  await writeJson(`dist/video/${kind}-sources.json`, ok.map(stripCheckFields));
+  return { kind, total: checks.length, ok, failed, searchFailed };
 }
 
 function cleanVideoSource(source) {
@@ -1151,7 +1146,8 @@ function stripCheckFields(item) {
 }
 
 async function writeReports(results) {
-  await writeText("dist/reports/video.md", renderVideoReport(results.videoResult));
+  await writeText("dist/reports/video-lite.md", renderVideoReport(results.videoLiteResult));
+  await writeText("dist/reports/video-r18.md", renderVideoReport(results.videoR18Result));
   await writeText("dist/reports/live.md", renderReport("电视直播源", results.liveResult, liveReportNotes(results.liveResult)));
   await writeText("dist/reports/radio.md", renderReport("电台源", results.radioResult));
   await writeText("dist/reports/podcast.md", renderReport("播客源", results.podcastResult, [
@@ -1201,22 +1197,19 @@ function renderReport(title, result, notes = []) {
 }
 
 function renderVideoReport(result) {
-  const liteCount = result.ok.filter((item) => !item.adult).length;
-  const adultCount = result.ok.filter((item) => item.adult).length;
+  const label = result.kind === "r18" ? "R18" : "lite";
   const measured = result.ok
     .filter((item) => item.speedKbps > 0)
     .sort((a, b) => b.speedKbps - a.speedKbps);
   const unmeasured = result.ok.filter((item) => !(item.speedKbps > 0));
   const lines = [
-    "# 片库视频源检测报告",
+    `# 片库视频源 ${label} 检测报告`,
     "",
     `生成时间: ${generatedAt}`,
     "",
     `总数: ${result.total}`,
     `可用: ${result.ok.length}`,
     `失败: ${result.failed.length}`,
-    `普通源: ${liteCount}`,
-    `成人源: ${adultCount}`,
     ...(result.searchFailed?.length ? [`搜索不可用: ${result.searchFailed.length}`] : []),
     "",
     ...renderVideoSpeedSection(result, measured, unmeasured),
@@ -1273,11 +1266,11 @@ function renderVideoSpeedSection(result, measured, unmeasured) {
       "| ---: | --- | --- | ---: | ---: | --- | --- |",
       ...measured.map((item, index) => {
         const host = safeHost(item.speedUrl);
-        // 成人源的采样标题不落盘：公开仓库不公开具体片名
-        const sample = item.adult
+        // R18 源的采样标题不落盘：公开仓库不公开具体片名
+        const sample = result.kind === "r18"
           ? "（已隐藏）"
           : [item.speedVod, item.speedEpisode].filter(Boolean).join(" · ") || "-";
-        return `| ${index + 1} | ${escapeTableCell(item.name)} | ${item.adult ? "成人" : "普通"} | ${formatKbps(item.speedKbps)} | ${item.speedMs ?? "-"}ms | ${escapeTableCell(sample)} | ${escapeTableCell(host)} |`;
+        return `| ${index + 1} | ${escapeTableCell(item.name)} | ${result.kind === "r18" ? "R18" : "lite"} | ${formatKbps(item.speedKbps)} | ${item.speedMs ?? "-"}ms | ${escapeTableCell(sample)} | ${escapeTableCell(host)} |`;
       })
     );
   }
@@ -1378,17 +1371,17 @@ function cleanCodeBlockText(value) {
 function renderReadmeVideoSpeed(result) {
   if (!settings.videoSpeedTest) return ["测速已关闭（VIDEO_SPEED_TEST=0）。"];
 
-  const liteOk = result.ok.filter((item) => !item.adult);
+  const liteOk = result.ok;
   const measured = liteOk
     .filter((item) => item.speedKbps > 0)
     .sort((a, b) => b.speedKbps - a.speedKbps);
 
-  if (!liteOk.length) return ["本次没有可用的普通源。"];
-  if (!measured.length) return ["本次未取得普通源测速结果。"];
+  if (!liteOk.length) return ["本次没有可用的 lite 视频源。"];
+  if (!measured.length) return ["本次未取得 lite 视频源测速结果。"];
 
   const speeds = measured.map((item) => item.speedKbps).sort((a, b) => a - b);
   return [
-    `${measured.length}/${liteOk.length} 个普通源测出带宽；中位数 ${formatKbps(speeds[Math.floor(speeds.length / 2)])}，` +
+    `${measured.length}/${liteOk.length} 个 lite 视频源测出带宽；中位数 ${formatKbps(speeds[Math.floor(speeds.length / 2)])}，` +
       `最快 ${formatKbps(speeds[speeds.length - 1])}，最慢 ${formatKbps(speeds[0])}。`,
     "",
     "| # | 源 | 速度 | 分片耗时 | 采样内容 |",
@@ -1424,27 +1417,17 @@ async function writeReadme(results) {
    ${directBase}/video/lite.json
    \`\`\`
    说明: 检测通过且搜索可用的普通片库视频源。
-2. 片库视频源 adult
+2. 片库视频源 R18
    主选地址（加速站点）:
    \`\`\`text
-   ${proxyBase}/video/adult.json
+   ${proxyBase}/video/r18.json
    \`\`\`
    备用地址（GitHub 直连）:
    \`\`\`text
-   ${directBase}/video/adult.json
+   ${directBase}/video/r18.json
    \`\`\`
-   说明: 检测通过且搜索可用的成人片库视频源。
-3. 片库视频源 full
-   主选地址（加速站点）:
-   \`\`\`text
-   ${proxyBase}/video/full.json
-   \`\`\`
-   备用地址（GitHub 直连）:
-   \`\`\`text
-   ${directBase}/video/full.json
-   \`\`\`
-   说明: \`lite.json\` + \`adult.json\` 汇总。
-4. 电视直播源
+   说明: 检测通过且搜索可用的 R18 片库视频源。
+3. 电视直播源
    主选地址（加速站点）:
    \`\`\`text
    ${proxyBase}/live/live.m3u
@@ -1454,7 +1437,7 @@ async function writeReadme(results) {
    ${directBase}/live/live.m3u
    \`\`\`
    说明: 标准 M3U，由本仓库频道模板、订阅入口和过滤规则生成。
-5. 电台源
+4. 电台源
    主选地址（加速站点）:
    \`\`\`text
    ${proxyBase}/radio/radio.json
@@ -1464,7 +1447,7 @@ async function writeReadme(results) {
    ${directBase}/radio/radio.json
    \`\`\`
    说明: JSON 电台列表，符合流光电台源字段兼容规则。
-6. 播客源列表
+5. 播客源列表
    主选地址（加速站点）:
    \`\`\`text
    ${proxyBase}/podcast/feeds.txt
@@ -1479,24 +1462,26 @@ async function writeReadme(results) {
 
 | 类型 | 总数 | 可用 | 失败 |
 | --- | ---: | ---: | ---: |
-| 片库视频源 | ${results.videoResult.total} | ${results.videoResult.ok.length}${results.videoResult.searchFailed?.length ? `，搜索不可用 ${results.videoResult.searchFailed.length}` : ""} | ${results.videoResult.failed.length} |
+| 片库视频源 lite | ${results.videoLiteResult.total} | ${results.videoLiteResult.ok.length}${results.videoLiteResult.searchFailed?.length ? `，搜索不可用 ${results.videoLiteResult.searchFailed.length}` : ""} | ${results.videoLiteResult.failed.length} |
+| 片库视频源 R18 | ${results.videoR18Result.total} | ${results.videoR18Result.ok.length}${results.videoR18Result.searchFailed?.length ? `，搜索不可用 ${results.videoR18Result.searchFailed.length}` : ""} | ${results.videoR18Result.failed.length} |
 | 电视直播源 | ${results.liveResult.total} | ${results.liveResult.ok.length}${results.liveResult.skipped?.length ? `，跳过 ${results.liveResult.skipped.length}` : ""} | ${results.liveResult.failed.length} |
 | 电台源 | ${results.radioResult.total} | ${results.radioResult.ok.length} | ${results.radioResult.failed.length} |
 | 播客源 | ${results.podcastResult.total} | ${results.podcastResult.ok.length} | ${results.podcastResult.failed.length} |
 
 ## 报告
 
-- [片库视频源报告](${pageBase}/reports/video.md)
+- [片库视频源 lite 报告](${pageBase}/reports/video-lite.md)
+- [片库视频源 R18 报告](${pageBase}/reports/video-r18.md)
 - [电视直播源报告](${pageBase}/reports/live.md)
 - [电台源报告](${pageBase}/reports/radio.md)
 - [播客源报告](${pageBase}/reports/podcast.md)
 
-## 普通影视源测速
+## 片库视频源 lite 测速
 
 采样方式: 取每个源列表里首条带 m3u8 直链的内容，解析多码率列表后取码率最高一路，
-下载首个视频分片实测带宽（与报告同一套数据，仅列出普通源；成人源只在报告里出现）。
+下载首个视频分片实测带宽（与报告同一套数据，仅列出 lite 源；R18 源只在 R18 报告里出现）。
 
-${renderReadmeVideoSpeed(results.videoResult).join("\n")}
+${renderReadmeVideoSpeed(results.videoLiteResult).join("\n")}
 
 ## 本地运行
 
@@ -1506,9 +1491,9 @@ npm run update
 
 ## 配置说明
 
-- \`config/video-sources.json\` 持有本仓库自己的视频 API 候选清单，生成 \`lite.json\`、\`adult.json\`、\`full.json\`。
+- \`config/video-sources-lite.json\`、\`config/video-sources-r18.json\` 分别持有 lite 和 R18 的视频 API 候选清单，生成 \`lite.json\`、\`r18.json\`。
 - \`config/live-sources.json\` 持有本仓库自己的频道模板、订阅入口、别名、黑名单和本地源规则，生成 \`live.m3u\`。
-- 每日流水线不依赖其它仓库已经生成好的 \`lite.json\`、\`full.json\`、\`adult.json\` 或 \`result.m3u\` 成品文件。
+- 每日流水线不依赖其它仓库已经生成好的 \`lite.json\`、\`r18.json\` 或 \`result.m3u\` 成品文件。
 
 \`\`\`bash
 npm run verify
@@ -1531,9 +1516,9 @@ LIVE_SPEED_MAX_BYTES=1048576 npm run update   # 单次最多下载字节数
 LIVE_SPEED_MAX_DURATION_MS=1000 npm run update # 单次测速最长耗时
 \`\`\`
 
-片库视频源也会测速，结果写进 [片库视频源报告](${pageBase}/reports/video.md)：
+片库视频源也会测速，结果写进 [片库视频源 lite 报告](${pageBase}/reports/video-lite.md) 和 [片库视频源 R18 报告](${pageBase}/reports/video-r18.md)：
 取每个源列表里首条带 m3u8 直链的内容（多线路时优先 m3u8 线路），解析多码率列表后
-取码率最高一路，下载首个分片实测带宽。测速只影响报告，不影响 \`lite.json\` 等成品。
+取码率最高一路，下载首个分片实测带宽。测速只影响报告，不影响 \`lite.json\`、\`r18.json\` 等成品。
 
 \`\`\`bash
 VIDEO_SPEED_TEST=0 npm run update              # 关闭片库测速
