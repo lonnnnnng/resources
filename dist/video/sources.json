@@ -1,15 +1,5 @@
 [
   {
-    "key": "ckzy.me",
-    "name": "🔞 CK-资源",
-    "api": "https://ckzy.me/api.php/provide/vod",
-    "detail": "https://ckzy.me",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 1791
-  },
-  {
     "key": "apidanaizi.com",
     "name": "🔞-大奶子-",
     "api": "https://apidanaizi.com/api.php/provide/vod",
@@ -17,17 +7,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 3436
-  },
-  {
-    "key": "www.pgxdy.com",
-    "name": "🔞-黄AVZY",
-    "api": "https://www.pgxdy.com/api/json.php",
-    "detail": "https://www.pgxdy.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 760
   },
   {
     "key": "apilsbzy1.com",
@@ -37,17 +17,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 17408
-  },
-  {
-    "key": "www.msnii.com",
-    "name": "🔞-美少女-",
-    "api": "https://www.msnii.com/api/json.php",
-    "detail": "https://www.msnii.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 1078
   },
   {
     "key": "155zy2.com",
@@ -57,37 +27,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1638
-  },
-  {
-    "key": "www.kxgav.com",
-    "name": "🔞白嫖资源",
-    "api": "https://www.kxgav.com/api/json.php",
-    "detail": "https://www.kxgav.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 2821
-  },
-  {
-    "key": "didizy.com",
-    "name": "🔞滴滴资源",
-    "api": "https://api.ddapi.cc/api.php/provide/vod",
-    "detail": "https://didizy.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 2718
-  },
-  {
-    "key": "doudouzy.com",
-    "name": "🔞豆豆资源",
-    "api": "https://api.douapi.cc/api.php/provide/vod",
-    "detail": "https://doudouzy.com",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 3897
+    "speedKbps": 732
   },
   {
     "key": "fhapi9.com",
@@ -97,7 +37,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1353
+    "speedKbps": 556
   },
   {
     "key": "heiliaozy.cc",
@@ -107,7 +47,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1575
+    "speedKbps": 889
   },
   {
     "key": "hsckzy.xyz",
@@ -117,7 +57,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1623
+    "speedKbps": 414
   },
   {
     "key": "www.jingpinx.com",
@@ -127,7 +67,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 2393
+    "speedKbps": 893
   },
   {
     "key": "apilj.com",
@@ -137,7 +77,17 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1524
+    "speedKbps": 719
+  },
+  {
+    "key": "lbapi9.com",
+    "name": "🔞乐播资源",
+    "api": "https://lbapi9.com/api.php/provide/vod",
+    "detail": "https://lbapi9.com",
+    "comment": "",
+    "adult": true,
+    "searchStatus": "命中",
+    "speedKbps": 642
   },
   {
     "key": "91md.me",
@@ -147,7 +97,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 780
+    "speedKbps": 486
   },
   {
     "key": "slapibf.com",
@@ -157,7 +107,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1367
+    "speedKbps": 481
   },
   {
     "key": "shayuapi.com",
@@ -167,7 +117,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1340
+    "speedKbps": 866
   },
   {
     "key": "thzy8.me",
@@ -177,17 +127,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 0
-  },
-  {
-    "key": "xiaojizy.live",
-    "name": "🔞小鸡资源",
-    "api": "https://api.xiaojizy.live/provide/vod",
-    "detail": "https://xiaojizy.live",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 15614
+    "speedKbps": 903
   },
   {
     "key": "xingba111.com",
@@ -197,7 +137,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1346
+    "speedKbps": 574
   },
   {
     "key": "apiyutu.com",
@@ -207,7 +147,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 2565
+    "speedKbps": 482
   },
   {
     "key": "jkunzyapi.com",
@@ -217,7 +157,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 2260
+    "speedKbps": 720
   },
   {
     "key": "360zy.com",
@@ -227,7 +167,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 159
+    "speedKbps": 344
   },
   {
     "key": "iqiyizyapi.com",
@@ -237,7 +177,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 377
+    "speedKbps": 870
   },
   {
     "key": "bfzy.tv",
@@ -297,7 +237,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 251
   },
   {
     "key": "www.huyaapi.com",
@@ -307,7 +247,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 438
   },
   {
     "key": "jszyapi.com",
@@ -327,7 +267,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 376
   },
   {
     "key": "lzizy.net",
@@ -357,7 +297,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 1646
+    "speedKbps": 1193
   },
   {
     "key": "www.moduzy.net",
@@ -367,7 +307,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 1653
+    "speedKbps": 445
   },
   {
     "key": "www.ryzyw.com",
@@ -377,7 +317,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 3170
+    "speedKbps": 608
   },
   {
     "key": "www.subozy.com",
@@ -417,7 +357,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 2865
+    "speedKbps": 792
   },
   {
     "key": "api.ukuapi88.com",

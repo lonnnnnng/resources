@@ -368,7 +368,7 @@ async function buildVideoSources() {
     }));
 
   const checks = await limitMap(candidates, settings.concurrency, (source) => {
-    return checkVideoSource(source, config.keyword || "你好");
+    return checkVideoSource(source, config.keyword || "斗破苍穹");
   });
   const listOk = checks.filter((item) => item.ok);
   const ok = listOk.filter((item) => item.searchable);
@@ -431,10 +431,7 @@ async function checkVideoSource(source, keyword) {
       });
     }
 
-    const firstName = Array.isArray(json.list)
-      ? json.list.map((item) => item?.vod_name).find(Boolean)
-      : "";
-    const searchWord = firstName || keyword;
+    const searchWord = keyword || "斗破苍穹";
     if (searchWord) {
       const searchUrl = appendQuery(source.api, `ac=videolist&pg=1&wd=${encodeURIComponent(searchWord)}`);
       for (let attempt = 0; attempt < 3; attempt++) {
