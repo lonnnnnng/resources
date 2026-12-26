@@ -7,7 +7,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 5575
+    "speedKbps": 4429
   },
   {
     "key": "apilsbzy1.com",
@@ -17,7 +17,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 3399
+    "speedKbps": 3659
   },
   {
     "key": "155zy2.com",
@@ -27,7 +27,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1208
+    "speedKbps": 1221
   },
   {
     "key": "fhapi9.com",
@@ -37,7 +37,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1228
+    "speedKbps": 1212
   },
   {
     "key": "heiliaozy.cc",
@@ -47,7 +47,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 2335
+    "speedKbps": 5069
   },
   {
     "key": "hsckzy.xyz",
@@ -57,7 +57,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 2749
+    "speedKbps": 2569
   },
   {
     "key": "www.jingpinx.com",
@@ -67,7 +67,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 4039
+    "speedKbps": 3946
   },
   {
     "key": "apilj.com",
@@ -77,7 +77,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1226
+    "speedKbps": 1208
   },
   {
     "key": "lbapi9.com",
@@ -87,7 +87,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1089
+    "speedKbps": 1205
   },
   {
     "key": "91md.me",
@@ -97,7 +97,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 993
+    "speedKbps": 1198
   },
   {
     "key": "slapibf.com",
@@ -107,7 +107,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1192
+    "speedKbps": 1166
   },
   {
     "key": "shayuapi.com",
@@ -117,7 +117,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1206
+    "speedKbps": 1212
   },
   {
     "key": "thzy8.me",
@@ -127,17 +127,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 3857
-  },
-  {
-    "key": "xiaojizy.live",
-    "name": "🔞小鸡资源",
-    "api": "https://api.xiaojizy.live/provide/vod",
-    "detail": "https://xiaojizy.live",
-    "comment": "",
-    "adult": true,
-    "searchStatus": "命中",
-    "speedKbps": 0
+    "speedKbps": 3916
   },
   {
     "key": "xingba111.com",
@@ -147,7 +137,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 1218
+    "speedKbps": 1198
   },
   {
     "key": "apiyutu.com",
@@ -157,7 +147,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 4352
+    "speedKbps": 4319
   },
   {
     "key": "jkunzyapi.com",
@@ -167,7 +157,7 @@
     "comment": "",
     "adult": true,
     "searchStatus": "命中",
-    "speedKbps": 6134
+    "speedKbps": 4620
   },
   {
     "key": "360zy.com",
@@ -177,7 +167,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 364
+    "speedKbps": 0
   },
   {
     "key": "iqiyizyapi.com",
@@ -187,7 +177,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 3367
+    "speedKbps": 0
   },
   {
     "key": "bfzy.tv",
@@ -277,7 +267,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 5121
+    "speedKbps": 0
   },
   {
     "key": "lzizy.net",
@@ -307,7 +297,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 7014
+    "speedKbps": 0
   },
   {
     "key": "www.moduzy.net",
@@ -317,7 +307,7 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 7367
+    "speedKbps": 0
   },
   {
     "key": "www.ryzyw.com",
@@ -327,13 +317,23 @@
     "comment": "",
     "adult": false,
     "searchStatus": "命中",
-    "speedKbps": 4676
+    "speedKbps": 5753
   },
   {
     "key": "www.subozy.com",
     "name": "速播资源",
     "api": "https://subocaiji.com/api.php/provide/vod",
     "detail": "https://www.subozy.com",
+    "comment": "",
+    "adult": false,
+    "searchStatus": "命中",
+    "speedKbps": 0
+  },
+  {
+    "key": "xgplay13.com",
+    "name": "西瓜资源",
+    "api": "https://caiji.xgzyapi.com/api.php/provide/vod",
+    "detail": "https://xgplay13.com",
     "comment": "",
     "adult": false,
     "searchStatus": "命中",

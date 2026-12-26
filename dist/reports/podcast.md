@@ -1,13 +1,32 @@
 # 播客源检测报告
 
-生成时间: 2026-12-26T04:16:24.545Z
+生成时间: 2026-12-26T14:51:31.058Z
 
 活跃规则: 仅保留最近 1 个月内有音频条目更新的 RSS/Atom 源。
 
 总数: 58
-可用: 58
-失败: 0
+可用: 55
+失败: 3
 
 ## 失败项
 
-- 无
+1. 读报teleread
+   地址:
+   ```text
+   https://anchor.fm/s/fcb6c04/podcast/rss
+   ```
+   错误: This operation was aborted
+
+2. 蘑菇食堂 - 韓劇、韓綜 Fan心聊
+   地址:
+   ```text
+   https://open.firstory.me/rss/user/ckiobtbtwcoqv08505mkge1kg
+   ```
+   错误: This operation was aborted
+
+3. 尼我喝牛奶：你的次文化指南
+   地址:
+   ```text
+   https://open.firstory.me/rss/user/cjyqpmw8l2qci07437m3pfqe6
+   ```
+   错误: This operation was aborted

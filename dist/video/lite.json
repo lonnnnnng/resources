@@ -84,6 +84,11 @@
     "api": "https://subocaiji.com/api.php/provide/vod",
     "detail": "https://www.subozy.com"
   },
+  "xgplay13.com": {
+    "name": "西瓜资源",
+    "api": "https://caiji.xgzyapi.com/api.php/provide/vod",
+    "detail": "https://xgplay13.com"
+  },
   "xinlangapi.com": {
     "name": "新浪资源",
     "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
