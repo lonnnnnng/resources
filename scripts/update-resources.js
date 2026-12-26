@@ -687,7 +687,8 @@ function liveLocalEntries(config) {
     .map((entry) => ({
       name: entry.name,
       tvgName: entry.name,
-      group: "",
+      logo: entry.logo || "",
+      group: entry.group || "",
       url: entry.url,
       whitelist: Boolean(entry.whitelist),
       source: "local"

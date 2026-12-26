@@ -51,8 +51,12 @@ if (!Array.isArray(liveConfig.channelGroups) || liveConfig.channelGroups.length 
   throw new Error("config/live-sources.json must contain channelGroups");
 }
 
-if (!Array.isArray(liveConfig.subscriptions) || liveConfig.subscriptions.length === 0) {
-  throw new Error("config/live-sources.json must contain subscriptions");
+const liveCandidateCount =
+  (Array.isArray(liveConfig.subscriptions) ? liveConfig.subscriptions.length : 0) +
+  (Array.isArray(liveConfig.local) ? liveConfig.local.length : 0);
+
+if (liveCandidateCount === 0) {
+  throw new Error("config/live-sources.json must contain subscriptions or local sources");
 }
 
 const lite = JSON.parse(await readFile("dist/video/lite.json", "utf8"));
