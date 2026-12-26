@@ -1,11 +1,11 @@
 # 片库视频源检测报告
 
-生成时间: 2026-12-26T02:39:35.950Z
+生成时间: 2026-12-26T04:16:24.545Z
 
 总数: 44
-可用: 37
-失败: 1
-普通源: 20
+可用: 38
+失败: 0
+普通源: 21
 成人源: 17
 搜索不可用: 6
 
@@ -14,53 +14,54 @@
 采样规则: 取该源列表首条带 m3u8 直链的内容（多线路时优先选 m3u8 线路），
 解析多码率列表后取码率最高一路，下载首个视频分片实测带宽。
 
-已测速: 8/37
-速度中位数: 1.9 MB/s
-最快: 2.1 MB/s
-最慢: 1.8 MB/s
+已测速: 22/38
+速度中位数: 3.3 MB/s
+最快: 7.2 MB/s
+最慢: 364 KB/s
 
 | # | 源 | 类型 | 速度 | 分片耗时 | 采样内容 | 采样主机 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | 🔞桃花资源 | 成人 | 2.1 MB/s | 236ms | （已隐藏） | aim3u8.vip |
-| 2 | 🔞精品资源 | 成人 | 2.1 MB/s | 242ms | （已隐藏） | aim3u8.vip |
-| 3 | 🔞森林资源 | 成人 | 1.9 MB/s | 522ms | （已隐藏） | 2612.senlin2026.com |
-| 4 | 🔞黑料资源 | 成人 | 1.9 MB/s | 335ms | （已隐藏） | bf.qugt.com:65 |
-| 5 | 🔞杏吧资源 | 成人 | 1.9 MB/s | 535ms | （已隐藏） | v.xbcdn12.com |
-| 6 | 🔞辣椒资源 | 成人 | 1.9 MB/s | 538ms | （已隐藏） | 2612.lajiao2026.com |
-| 7 | 🔞鲨鱼资源 | 成人 | 1.9 MB/s | 539ms | （已隐藏） | 2612.sysl2026.com |
-| 8 | 🔞乐播资源 | 成人 | 1.8 MB/s | 546ms | （已隐藏） | lbpl26.com |
+| 1 | 魔都资源 | 普通 | 7.2 MB/s | 139ms | 美人识云澈 · 全集 | play.modujx17.com |
+| 2 | 魔都动漫 | 普通 | 6.8 MB/s | 146ms | 美人识云澈 · 全集 | play.modujx17.com |
+| 3 | 🔞jkun资源 | 成人 | 6.0 MB/s | 119ms | （已隐藏） | sryndbsfvd.com |
+| 4 | 🔞-大奶子- | 成人 | 5.4 MB/s | 143ms | （已隐藏） | voddadaizi7.com:52866 |
+| 5 | 金鹰点播 | 普通 | 5.0 MB/s | 119ms | 金潮 · 第01集 | hd.kuktxu.com |
+| 6 | 如意资源 | 普通 | 4.6 MB/s | 219ms | 英超联赛 诺丁汉森林VS埃弗顿20261220 · 20261220 | svip.ryiplay20.com |
+| 7 | 🔞玉兔资源 | 成人 | 4.3 MB/s | 132ms | （已隐藏） | lsbbf12.com |
+| 8 | 🔞精品资源 | 成人 | 3.9 MB/s | 127ms | （已隐藏） | aim3u8.vip |
+| 9 | 🔞桃花资源 | 成人 | 3.8 MB/s | 133ms | （已隐藏） | aim3u8.vip |
+| 10 | 🔞-老色逼- | 成人 | 3.3 MB/s | 169ms | （已隐藏） | lsbbf12.com |
+| 11 | 爱奇艺 | 普通 | 3.3 MB/s | 250ms | 晋公的君团 · 第01集 | play.ly166.com:65 |
+| 12 | 🔞黄色仓库 | 成人 | 2.7 MB/s | 157ms | （已隐藏） | hsm3.hwzcfz.com |
+| 13 | 🔞黑料资源 | 成人 | 2.3 MB/s | 151ms | （已隐藏） | bf.qugt.com:65 |
+| 14 | 🔞番号资源 | 成人 | 1.2 MB/s | 834ms | （已隐藏） | 2612.fhv2026.com |
+| 15 | 🔞辣椒资源 | 成人 | 1.2 MB/s | 835ms | （已隐藏） | 2612.lajiao2026.com |
+| 16 | 🔞杏吧资源 | 成人 | 1.2 MB/s | 841ms | （已隐藏） | v.xbcdn12.com |
+| 17 | 🔞155-资源 | 成人 | 1.2 MB/s | 848ms | （已隐藏） | 2612.v155p.com |
+| 18 | 🔞鲨鱼资源 | 成人 | 1.2 MB/s | 849ms | （已隐藏） | 2612.sysl2026.com |
+| 19 | 🔞森林资源 | 成人 | 1.2 MB/s | 859ms | （已隐藏） | 2612.senlin2026.com |
+| 20 | 🔞乐播资源 | 成人 | 1.1 MB/s | 940ms | （已隐藏） | lbpl26.com |
+| 21 | 🔞麻豆视频 | 成人 | 993 KB/s | 812ms | （已隐藏） | t27.cdn2020.com |
+| 22 | 360资源 | 普通 | 364 KB/s | 861ms | 合伙婚姻       漫剧 · 合全集 | vod1.maowushi.com |
 
-### 未测出 (29)
+### 未测出 (16)
 
-- 🔞-大奶子- — This operation was aborted
-- 🔞-老色逼- — This operation was aborted
-- 🔞155-资源 — This operation was aborted
-- 🔞番号资源 — This operation was aborted
-- 🔞黄色仓库 — This operation was aborted
-- 🔞麻豆视频 — This operation was aborted
-- 🔞小鸡资源 — This operation was aborted
-- 🔞玉兔资源 — This operation was aborted
-- 🔞jkun资源 — This operation was aborted
-- 360资源 — This operation was aborted
-- 暴风资源 — This operation was aborted
-- 电影天堂 — playlist HTTP 403 / This operation was aborted
-- 非凡资源 — This operation was aborted
-- 光速资源 — fetch failed / This operation was aborted
-- 豪华资源 — This operation was aborted
+- 🔞小鸡资源 — 未找到 m3u8 播放地址
+- 暴风资源 — This operation was aborted / playlist HTTP 404
+- 电影天堂 — This operation was aborted / playlist HTTP 403
+- 非凡资源 — This operation was aborted / playlist HTTP 403
+- 光速资源 — This operation was aborted / fetch failed
+- 豪华资源 — fetch failed
 - 红牛资源 — This operation was aborted
-- 虎牙资源 — This operation was aborted
-- 极速资源 — fetch failed / This operation was aborted
-- 金鹰点播 — This operation was aborted
-- 量子影视 — This operation was aborted
-- 量子资源 — This operation was aborted
-- 魔都动漫 — This operation was aborted
-- 魔都资源 — This operation was aborted
-- 如意资源 — This operation was aborted
-- 速播资源 — This operation was aborted
-- 新浪资源 — fetch failed / This operation was aborted
-- 优质资源 — This operation was aborted
-- iKun资源 — fetch failed / This operation was aborted
-- U酷影视 — This operation was aborted
+- 虎牙资源 — fetch failed
+- 极速资源 — This operation was aborted / fetch failed
+- 量子影视 — playlist HTTP 404
+- 量子资源 — This operation was aborted / playlist HTTP 404
+- 速播资源 — This operation was aborted / fetch failed
+- 新浪资源 — This operation was aborted / fetch failed
+- 优质资源 — playlist HTTP 403
+- iKun资源 — This operation was aborted / playlist HTTP 500
+- U酷影视 — This operation was aborted / playlist HTTP 403
 
 ## 搜索不可用
 
@@ -108,14 +109,4 @@
 
 ## 失败项
 
-1. 爱奇艺
-   地址:
-   ```text
-   https://iqiyizyapi.com/api.php/provide/vod
-   ```
-   错误: 请求失败: AbortError: This operation was aborted
-   阶段: 列表检测
-   检测地址:
-   ```text
-   https://iqiyizyapi.com/api.php/provide/vod?ac=videolist&pg=1
-   ```
+- 无
