@@ -69,11 +69,6 @@
     "api": "https://apilj.com/api.php/provide/vod",
     "detail": "https://apilj.com"
   },
-  "lbapi9.com": {
-    "name": "🔞乐播资源",
-    "api": "https://lbapi9.com/api.php/provide/vod",
-    "detail": "https://lbapi9.com"
-  },
   "91md.me": {
     "name": "🔞麻豆视频",
     "api": "https://91md.me/api.php/provide/vod",
