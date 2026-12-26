@@ -349,6 +349,7 @@ function summaryCounts(result) {
     failed: result.failed.length
   };
   if (result.skipped?.length) summary.skipped = result.skipped.length;
+  if (result.searchFailed?.length) summary.searchFailed = result.searchFailed.length;
   return summary;
 }
 
@@ -369,7 +370,9 @@ async function buildVideoSources() {
   const checks = await limitMap(candidates, settings.concurrency, (source) => {
     return checkVideoSource(source, config.keyword || "你好");
   });
-  const ok = checks.filter((item) => item.ok);
+  const listOk = checks.filter((item) => item.ok);
+  const ok = listOk.filter((item) => item.searchable);
+  const searchFailed = listOk.filter((item) => !item.searchable);
   const failed = checks.filter((item) => !item.ok);
   const lite = {};
   const adult = {};
@@ -384,7 +387,7 @@ async function buildVideoSources() {
   await writeJson("dist/video/adult.json", adult);
   await writeJson("dist/video/full.json", full);
   await writeJson("dist/video/sources.json", ok.map(stripCheckFields));
-  return { total: checks.length, ok, failed };
+  return { total: checks.length, ok, failed, searchFailed };
 }
 
 function isAdultVideoSource(source) {
@@ -402,9 +405,22 @@ function cleanVideoSource(source) {
 async function checkVideoSource(source, keyword) {
   const started = Date.now();
   let searchStatus = "未检测";
+  let searchable = false;
+  let searchNote = "";
   try {
     const listUrl = appendQuery(source.api, "ac=videolist&pg=1");
-    const { response, json } = await fetchVideoJson(listUrl, "列表检测");
+    let listData;
+    try {
+      listData = await fetchVideoJson(listUrl, "列表检测");
+    } catch (error) {
+      const fallbackUrl = appendQuery(source.api, "ac=list&pg=1");
+      try {
+        listData = await fetchVideoJson(fallbackUrl, "列表检测（轻量）");
+      } catch {
+        throw error;
+      }
+    }
+    const { response, json } = listData;
     if (!Array.isArray(json.list) && !Array.isArray(json.class) && json.page == null) {
       throw createVideoCheckError("响应缺少 list/class/page 字段", {
         stage: "列表检测",
@@ -421,11 +437,26 @@ async function checkVideoSource(source, keyword) {
     const searchWord = firstName || keyword;
     if (searchWord) {
       const searchUrl = appendQuery(source.api, `ac=videolist&pg=1&wd=${encodeURIComponent(searchWord)}`);
-      const search = await fetchVideoJson(searchUrl, "搜索检测", { failOnHttpError: false });
-      if (!search.response.ok) {
-        searchStatus = formatHttpError(search.response);
-      } else {
-        searchStatus = Array.isArray(search.json.list) && search.json.list.length > 0 ? "命中" : "无结果";
+      for (let attempt = 0; attempt < 3; attempt++) {
+        const search = await fetchVideoJson(searchUrl, "搜索检测", { failOnHttpError: false });
+        if (!search.response.ok) {
+          searchStatus = formatHttpError(search.response);
+          searchNote = searchStatus;
+          break;
+        }
+        const hits = Array.isArray(search.json?.list) ? search.json.list : [];
+        if (!hits.length) {
+          searchStatus = "无结果";
+          searchNote = String(search.json?.msg || "").trim();
+        } else if (isUnfilteredVideoSearch(search.json, json)) {
+          searchStatus = "关键词被忽略";
+          searchNote = "wd 未生效，返回与列表相同的未过滤结果";
+        } else {
+          searchStatus = "命中";
+          searchable = true;
+          break;
+        }
+        if (attempt < 2) await sleep(300 * (attempt + 1));
       }
     }
 
@@ -435,7 +466,9 @@ async function checkVideoSource(source, keyword) {
       status: response.status,
       elapsedMs: Date.now() - started,
       count: Array.isArray(json.list) ? json.list.length : 0,
-      searchStatus
+      searchStatus,
+      searchable,
+      searchNote
     };
 
     if (settings.videoSpeedTest) {
@@ -467,11 +500,22 @@ async function checkVideoSource(source, keyword) {
   }
 }
 
+function isUnfilteredVideoSearch(searchJson, listJson) {
+  const hits = Array.isArray(searchJson?.list) ? searchJson.list : [];
+  const original = Array.isArray(listJson?.list) ? listJson.list : [];
+  if (!hits.length || !original.length) return false;
+  const hitTotal = Number(searchJson.total);
+  const originalTotal = Number(listJson.total);
+  if (Number.isFinite(hitTotal) && Number.isFinite(originalTotal) && hitTotal === originalTotal) return true;
+  const ids = (items) => items.slice(0, 10).map((item) => String(item?.vod_id ?? item?.vod_name ?? "")).join("|");
+  return hits.length >= original.length && ids(hits) === ids(original);
+}
+
 async function fetchVideoJson(url, stage, options = {}) {
   const failOnHttpError = options.failOnHttpError !== false;
   let fetched;
   try {
-    fetched = await fetchTextWithRetry(url);
+    fetched = await fetchTextWithRetry(url, options.timeoutMs || settings.timeoutMs, {}, options.retries ?? 2);
   } catch (error) {
     throw createVideoCheckError(`请求失败: ${formatError(error)}`, {
       stage,
@@ -1101,6 +1145,8 @@ function stripCheckFields(item) {
     speedUrl,
     speedError,
     probeMs,
+    searchable,
+    searchNote,
     ...rest
   } = item;
   return rest;
@@ -1173,8 +1219,23 @@ function renderVideoReport(result) {
     `失败: ${result.failed.length}`,
     `普通源: ${liteCount}`,
     `成人源: ${adultCount}`,
+    ...(result.searchFailed?.length ? [`搜索不可用: ${result.searchFailed.length}`] : []),
     "",
     ...renderVideoSpeedSection(result, measured, unmeasured),
+    ...(result.searchFailed?.length
+      ? [
+          "## 搜索不可用",
+          "",
+          ...renderReportItems(
+            result.searchFailed.map((item) => ({
+              ...item,
+              error: item.searchNote || item.searchStatus || "搜索不可用"
+            })),
+            "原因"
+          ),
+          ""
+        ]
+      : []),
     "## 失败项",
     "",
     ...renderVideoReportItems(result.failed)
@@ -1364,7 +1425,7 @@ async function writeReadme(results) {
    \`\`\`text
    ${directBase}/video/lite.json
    \`\`\`
-   说明: 检测通过的普通片库视频源。
+   说明: 检测通过且搜索可用的普通片库视频源。
 2. 片库视频源 adult
    主选地址（加速站点）:
    \`\`\`text
@@ -1374,7 +1435,7 @@ async function writeReadme(results) {
    \`\`\`text
    ${directBase}/video/adult.json
    \`\`\`
-   说明: 检测通过的成人片库视频源。
+   说明: 检测通过且搜索可用的成人片库视频源。
 3. 片库视频源 full
    主选地址（加速站点）:
    \`\`\`text
@@ -1420,7 +1481,7 @@ async function writeReadme(results) {
 
 | 类型 | 总数 | 可用 | 失败 |
 | --- | ---: | ---: | ---: |
-| 片库视频源 | ${results.videoResult.total} | ${results.videoResult.ok.length} | ${results.videoResult.failed.length} |
+| 片库视频源 | ${results.videoResult.total} | ${results.videoResult.ok.length}${results.videoResult.searchFailed?.length ? `，搜索不可用 ${results.videoResult.searchFailed.length}` : ""} | ${results.videoResult.failed.length} |
 | 电视直播源 | ${results.liveResult.total} | ${results.liveResult.ok.length}${results.liveResult.skipped?.length ? `，跳过 ${results.liveResult.skipped.length}` : ""} | ${results.liveResult.failed.length} |
 | 电台源 | ${results.radioResult.total} | ${results.radioResult.ok.length} | ${results.radioResult.failed.length} |
 | 播客源 | ${results.podcastResult.total} | ${results.podcastResult.ok.length} | ${results.podcastResult.failed.length} |

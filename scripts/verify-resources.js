@@ -76,6 +76,16 @@ for (const [key, source] of Object.entries(adult)) {
   }
 }
 
+const videoSources = JSON.parse(await readFile("dist/video/sources.json", "utf8"));
+if (videoSources.length !== Object.keys(full).length) {
+  throw new Error("dist/video/sources.json must match full.json");
+}
+for (const source of videoSources) {
+  if (source.searchStatus !== "命中") {
+    throw new Error(`video source ${source.key} must be searchable`);
+  }
+}
+
 const liveM3u = await readFile("dist/live/live.m3u", "utf8");
 if (!liveM3u.includes("#EXTM3U") || !liveM3u.includes("#EXTINF:")) {
   throw new Error("dist/live/live.m3u must contain M3U entries");
