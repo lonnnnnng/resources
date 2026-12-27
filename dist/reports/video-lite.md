@@ -1,6 +1,6 @@
 # 片库视频源 lite 检测报告
 
-生成时间: 2026-12-26T22:47:27.955Z
+生成时间: 2026-12-27T22:52:22.271Z
 
 总数: 29
 可用: 22
@@ -12,37 +12,37 @@
 采样规则: 取该源列表首条带 m3u8 直链的内容（多线路时优先选 m3u8 线路），
 解析多码率列表后取码率最高一路，下载首个视频分片实测带宽。
 
-已测速: 11/22
-速度中位数: 4.3 MB/s
-最快: 7.6 MB/s
-最慢: 347 KB/s
+已测速: 7/22
+速度中位数: 6.6 MB/s
+最快: 7.5 MB/s
+最慢: 162 KB/s
 
 | # | 源 | 类型 | 速度 | 分片耗时 | 采样内容 | 采样主机 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | 魔都动漫 | lite | 7.6 MB/s | 131ms | 周游记第四季 · 第20261128期 | play.modujx17.com |
-| 2 | 魔都资源 | lite | 7.4 MB/s | 135ms | 周游记第四季 · 第20261128期 | play.modujx17.com |
-| 3 | 金鹰点播 | lite | 6.6 MB/s | 104ms | 重返你的球场 · 第1集 | hd.kuktxu.com |
-| 4 | iKun资源 | lite | 6.4 MB/s | 112ms | 奔跑吧·大湾区篇 · 第20261019期直播回放 | bfikuncdn.com |
-| 5 | 红牛资源 | lite | 4.5 MB/s | 114ms | 氧毒素：耀眼的星 · 第1集 | hn.bfvvs.com |
-| 6 | 爱奇艺 | lite | 4.3 MB/s | 230ms | 周游记第四季 · 第20261128期 | play.ly166.com:65 |
-| 7 | 如意资源 | lite | 4.2 MB/s | 175ms | 重返你的球场 · 第01集 | svip.ryiplay18.com |
-| 8 | 优质资源 | lite | 2.6 MB/s | 129ms | 说好只是演戏第三季 · 第01集 | player.yzzy38-play.vip |
-| 9 | 量子影视 | lite | 779 KB/s | 940ms | 重返你的球场 · 第01集 | v.lzv41.com |
-| 10 | 量子资源 | lite | 625 KB/s | 836ms | 猫妖少女赖上我 · 第01集 | lzv34.com |
-| 11 | 360资源 | lite | 347 KB/s | 675ms | 那个男人太无敌 · 合全集 | vod1.maowushi.com |
+| 1 | 金鹰点播 | lite | 7.5 MB/s | 128ms | 记得吻过 · 第1集 | hd.kuktxu.com |
+| 2 | 红牛资源 | lite | 7.5 MB/s | 135ms | 告解 · 第1集 | hn.bfvvs.com |
+| 3 | 魔都动漫 | lite | 6.8 MB/s | 148ms | 神之珠 · 第01集 | play.modujx17.com |
+| 4 | 魔都资源 | lite | 6.6 MB/s | 151ms | 神之珠 · 第01集 | play.modujx17.com |
+| 5 | 西瓜资源 | lite | 1.2 MB/s | 860ms | 神之珠 · 第01集 | svip.xgplay20.com |
+| 6 | 爱奇艺 | lite | 484 KB/s | 669ms | 听，谁在唱歌第二季 · 第20261011期 | play.ly166.com:65 |
+| 7 | 360资源 | lite | 162 KB/s | 282ms | 暗杀者们 · 正片 | vod1.maowushi.com |
 
-### 未测出 (11)
+### 未测出 (15)
 
 - 暴风资源 — This operation was aborted / playlist HTTP 404
 - 电影天堂 — This operation was aborted / playlist HTTP 403
 - 非凡资源 — This operation was aborted / playlist HTTP 403
 - 光速资源 — fetch failed
-- 豪华资源 — fetch failed
+- 豪华资源 — This operation was aborted / fetch failed
 - 虎牙资源 — fetch failed
 - 极速资源 — fetch failed
+- 量子影视 — playlist HTTP 404 / This operation was aborted
+- 量子资源 — This operation was aborted / playlist HTTP 404
+- 如意资源 — This operation was aborted / playlist HTTP 403
 - 速播资源 — fetch failed
-- 西瓜资源 — segment HTTP 404
 - 新浪资源 — fetch failed
+- 优质资源 — This operation was aborted / playlist HTTP 403
+- iKun资源 — fetch failed
 - U酷影视 — This operation was aborted / playlist HTTP 403
 
 ## 搜索不可用

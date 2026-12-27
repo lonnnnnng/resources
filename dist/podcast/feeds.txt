@@ -14,8 +14,8 @@ https://feeds.fireside.fm/leftovertalk/rss
 https://feeds.podshow.cn/smatter.xml
 https://justinyan.me/feed/podcast
 https://talich.fm/episodes/feed.xml
+https://anyway.fm/rss.xml
 https://bujuyigenm.typlog.io/feed/audio.xml
-https://zhuchangsile.xyz/episodes/feed.xml
 https://feeds.soundon.fm/podcasts/c1f1f3c9-8d28-42ad-9f1c-908018b8d9fc.xml
 https://feeds.soundon.fm/podcasts/b9b3e526-f20d-417e-9af8-e90c45c924d6.xml
 https://feeds.soundon.fm/podcasts/6731d283-54f0-49ec-a040-e5a641c3125f.xml
@@ -30,9 +30,7 @@ https://www.ximalaya.com/album/76473718.xml
 https://www.ximalaya.com/album/41421414.xml
 https://www.ximalaya.com/album/55884537.xml
 https://www.ximalaya.com/album/41317943.xml
-https://anchor.fm/s/fcb6c04/podcast/rss
 https://www.ximalaya.com/album/20341384.xml
-https://www.ximalaya.com/album/8767520.xml
 https://anchor.fm/s/3f94b8a0/podcast/rss
 https://oneatatime.typlog.io/feed/audio.xml
 https://feeds.fireside.fm/tianyu2/rss

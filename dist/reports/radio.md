@@ -1,660 +1,513 @@
 # 电台源检测报告
 
-生成时间: 2026-12-26T22:47:27.955Z
+生成时间: 2026-12-27T22:52:22.271Z
 
 总数: 1259
-可用: 1166
-失败: 93
+可用: 1187
+失败: 72
 
 ## 失败项
 
-1. 80后音悦台
-   地址:
-   ```text
-   https://live.ximalaya.com/radio-first-page-app/live/2684/64.m3u8?transcode=ts
-   ```
-   错误: This operation was aborted
-
-2. AikosRadio
+1. AikosRadio
    地址:
    ```text
    https://stream.zeno.fm/7tlyb215x5xtv
    ```
    错误: This operation was aborted
 
-3. AKB48 Lover
+2. AKB48 Lover
    地址:
    ```text
    https://stream.zeno.fm/paxe8r07y98uv
    ```
    错误: This operation was aborted
 
-4. Asia Extreme FM
+3. Asia Extreme FM
    地址:
    ```text
    https://stream.zeno.fm/v4a0afms4awvv
    ```
    错误: This operation was aborted
 
-5. Beijing Traffic
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/336/64k.mp3
-   ```
-   错误: This operation was aborted
-
-6. Bridge Radio - BEATS E.D.M. （2）
+4. Bridge Radio - BEATS E.D.M. （2）
    地址:
    ```text
    https://streaming.live365.com/a19203_2
    ```
    错误: This operation was aborted
 
-7. Bridge Radio - HOT MIX UNCENSORED
+5. Bridge Radio - HOT MIX UNCENSORED
    地址:
    ```text
    https://streaming.live365.com/a36860
    ```
    错误: This operation was aborted
 
-8. Bridge Radio - 华语 HITS （2）
+6. Bridge Radio - 华语 HITS （2）
    地址:
    ```text
    https://streaming.live365.com/a57743_2
    ```
    错误: This operation was aborted
 
-9. Bunibear 一
+7. Bunibear 一
    地址:
    ```text
    https://www.dropbox.com/scl/fi/ahal4h56yg96o9xj2vs60/Bunibear-11songs.mp3?rlkey=7iic8giau54krzcn3qh02vafs&st=r1oij2k1&raw=1
    ```
    错误: This operation was aborted
 
-10. AXR
+8. CETV早期教育广播
+   地址:
+   ```text
+   https://stream.zeno.fm/qefuzz74kfhvv
+   ```
+   错误: This operation was aborted
+
+9. club hot
+   地址:
+   ```text
+   https://stream.zeno.fm/189p85yqyhhvv
+   ```
+   错误: This operation was aborted
+
+10. CNR-11 བོད་སྐད་རླུང་འཕྲིན་ལས།
+   地址:
+   ```text
+   http://satellitepull.cnr.cn/live/wxzygb/playlist.m3u8?wsSession=d966c1f28016a758d88ba0c2-174726593981287&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
+   ```
+   错误: This operation was aborted
+
+11. CNR-13 ئۇيغۇرچە رادىيو
+   地址:
+   ```text
+   http://satellitepull.cnr.cn/live/wxwygb/playlist.m3u8?wsSession=c650605f64c6488d38b66982-174726578692450&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
+   ```
+   错误: This operation was aborted
+
+12. CNR-15 中国交通广播
+   地址:
+   ```text
+   https://satellitepull.cnr.cn/live/wxzgjtgb/playlist.m3u8?wsSession=28e11e3debee46427a9d53dc-174908170190549&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3
+   ```
+   错误: This operation was aborted
+
+13. AXR
    地址:
    ```text
    https://hongkongstream.axr.online/
    ```
    错误: This operation was aborted
 
-11. AXR Hong Kong
+14. AXR Hong Kong
    地址:
    ```text
    http://hongkongstream.axr.online/
    ```
    错误: This operation was aborted
 
-12. 中山環保旅遊之聲
+15. CNR-14 香港之聲
+   地址:
+   ```text
+   https://satellitepull.cnr.cn/live/wxxgzs/playlist.m3u8?wsSession=5849bb6c90cf7fc1a7e3eae9-174908181231216&wsIPSercert=f7b6cfa8467acd0836b62cf14aa786d3
+   ```
+   错误: This operation was aborted
+
+16. radio 1
+   地址:
+   ```text
+   https://rthkaudio1-lh.akamaihd.net/i/radio1_1@355864/index_56_a-p.m3u8
+   ```
+   错误: This operation was aborted
+
+17. RTHK radio 2
+   地址:
+   ```text
+   https://rthkaudio2-lh.akamaihd.net/i/radio2_1@355865/index_56_a-p.m3u8
+   ```
+   错误: This operation was aborted
+
+18. RTHK radio 3
+   地址:
+   ```text
+   https://rthkaudio3-lh.akamaihd.net/i/radio3_1@355866/index_56_a-p.m3u8
+   ```
+   错误: This operation was aborted
+
+19. 中山環保旅遊之聲
    地址:
    ```text
    https://lhttp.qingting.fm/live/1278/64k.mp3
    ```
    错误: This operation was aborted
 
-13. 台山電台
+20. Boss Online Radio
    地址:
    ```text
-   https://lhttp-hw.qtfm.cn/live/5022062/64k.mp3
-   ```
-   错误: This operation was aborted
-
-14. 深圳新聞廣播
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/1270/64k.mp3
-   ```
-   错误: This operation was aborted
-
-15. 熱血時報
-   地址:
-   ```text
-   https://ptmirror3.passiontimes.hk/hls3/stream.m3u8
-   ```
-   错误: HTTP 403
-
-16. 中國華藝廣播公司 AM873
-   地址:
-   ```text
-   https://lhttp-hw.qtfm.cn/live/20500139/64k.mp3
-   ```
-   错误: This operation was aborted
-
-17. 泉州金門-大金廣播電台
-   地址:
-   ```text
-   http://61.220.75.207:8106/
+   https://n06.radiojar.com/ehzvurp9tv8uv?rj-ttl=5&rj-tok=AAABnm0O7A8AApuzVhj7xc204g
    ```
    错误: fetch failed
 
-18. 91.5 HIT FM MACAU (成都）
+21. Anyang Traffic Broadcasting 89.0
    地址:
    ```text
-   http://lhttp.qingting.fm/live/15318703/64k.mp3
+   https://lhttp.qingting.fm/live/2138/64k.mp3
    ```
    错误: This operation was aborted
 
-19. Beihai Traffic Music Broadcasting
+22. Arirang Mobile Broadcasting
+   地址:
+   ```text
+   https://lhttp.qingting.fm/live/5022144/64k.mp3
+   ```
+   错误: This operation was aborted
+
+23. Baotou Urban and Rural Radio
+   地址:
+   ```text
+   https://lhttp.qingting.fm/live/1889/64k.mp3
+   ```
+   错误: This operation was aborted
+
+24. Beautiful Music Online Radio Station
+   地址:
+   ```text
+   http://lhttp.qingting.fm/live/5022107/64k.mp3
+   ```
+   错误: HTTP 404
+
+25. Beihai Traffic Music Broadcasting
    地址:
    ```text
    https://lhttp.qingting.fm/live/20211621/64k.mp3
    ```
    错误: This operation was aborted
 
-20. Beijing News Radio 100.6/828
+26. Beijing Music Radio 97.4
    地址:
    ```text
-   http://lhttp.qingting.fm/live/339/64k.mp3
+   http://lhttp.qingting.fm/live/332/64k.mp3
    ```
    错误: This operation was aborted
 
-21. Bengbu Comprehensive Broadcasting 107.9
+27. Changchun Traffic Voice 96.8
    地址:
    ```text
-   http://lhttp.qingting.fm/live/20154/64k.mp3
+   http://lhttp.qingting.fm/live/4967/64k.mp3
    ```
    错误: This operation was aborted
 
-22. Binchow Music Radio 105.7
+28. Changsha Wangcheng District
    地址:
    ```text
-   http://lhttp.qingting.fm/live/21341/64k.mp3
+   http://lhttp.qingting.fm/live/5022076/64k.mp3
    ```
    错误: This operation was aborted
 
-23. Changsha Big Radio 88.6
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/20847/64k.mp3
-   ```
-   错误: This operation was aborted
-
-24. Changsha News Broadcast 105.0
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/4877/64k.mp3
-   ```
-   错误: This operation was aborted
-
-25. Chaozhou Traffic Music Broadcasting 91.4
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/4594/64k.mp3
-   ```
-   错误: This operation was aborted
-
-26. Chengde Tourism Life Radio 100.6
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/15318158/64k.mp3
-   ```
-   错误: This operation was aborted
-
-27. Chengtu Story Radio 88.2
+29. Chengtu Story Radio 88.2
    地址:
    ```text
    http://lhttp.qingting.fm/live/5022004/64k.mp3
    ```
    错误: HTTP 404
 
-28. Chenzhou Traffic Broadcasting 102.8
+30. Dali City Radio 99.9
    地址:
    ```text
-   https://lhttp.qingting.fm/live/20867/64k.mp3
+   https://lhttp.qingting.fm/live/1940/64k.mp3
    ```
    错误: This operation was aborted
 
-29. Chizhou Comprehensive Broadcasting
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/5022373/64k.mp3
-   ```
-   错误: This operation was aborted
-
-30. Chuxiong Comprehensive Broadcasting 106.1
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/4030/64k.mp3
-   ```
-   错误: This operation was aborted
-
-31. Conghua People's Broadcasting Station 95.4
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/15318698/64k.mp3
-   ```
-   错误: This operation was aborted
-
-32. Dafeng People's Broadcasting Station 95.1
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/20211708/64k.mp3
-   ```
-   错误: This operation was aborted
-
-33. Daxinganling Comprehensive Broadcasting
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/20500057/64k.mp3
-   ```
-   错误: This operation was aborted
-
-34. Dengfeng People's Broadcasting Station 89.1
+31. Dengfeng People's Broadcasting Station 89.1
    地址:
    ```text
    https://lhttp.qingting.fm/live/5022077/64k.mp3
    ```
    错误: This operation was aborted
 
-35. Ezhou Comprehensive Broadcasting
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/21025/64k.mp3
-   ```
-   错误: This operation was aborted
-
-36. Fogang People's Broadcasting Station 98.0
+32. Fogang People's Broadcasting Station 98.0
    地址:
    ```text
    https://lhttp.qingting.fm/live/15318379/64k.mp3
    ```
    错误: HTTP 404
 
-37. Guangdong Radio Suixi Station 104.8
+33. Gensokyo Radio
+   地址:
+   ```text
+   https://stream.gensokyoradio.net/1/
+   ```
+   错误: HTTP 401
+
+34. Guangdong Radio Suixi Station 104.8
    地址:
    ```text
    https://lhttp.qtfm.cn/live/1284/64k.mp3
    ```
    错误: HTTP 404
 
-38. Gucheng People's Broadcasting Station 95.9
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/20212269/64k.mp3
-   ```
-   错误: This operation was aborted
-
-39. Hohhot Comprehensive Broadcasting 92.9
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/5021543/64k.mp3
-   ```
-   错误: HTTP 404
-
-40. Hohhot Traffic Broadcasting 107.4
+35. Hohhot Traffic Broadcasting 107.4
    地址:
    ```text
    https://lhttp.qingting.fm/live/5021545/64k.mp3
    ```
    错误: HTTP 404
 
-41. Huaibei Traffic Broadcasting 100.4
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/20211648/64k.mp3
-   ```
-   错误: HTTP 404
-
-42. Huanggang Traffic Music Broadcasting 91.4
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/20207776/64k.mp3
-   ```
-   错误: This operation was aborted
-
-43. Huangmei County Huangmei Voice
-   地址:
-   ```text
-   https://lhttp.qtfm.cn/live/5022280/64k.mp3
-   ```
-   错误: This operation was aborted
-
-44. Huangshi Economic Broadcasting
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/3964/64k.mp3
-   ```
-   错误: This operation was aborted
-
-45. Huaihua Traffic Arts Broadcasting 103.8
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/5022070/64k.mp3
-   ```
-   错误: HTTP 404
-
-46. Huaiji The Sound of Music
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/4804/64k.mp3
-   ```
-   错误: This operation was aborted
-
-47. Huanren People's Broadcasting Station 96.5
+36. Huanren People's Broadcasting Station 96.5
    地址:
    ```text
    http://lhttp.qingting.fm/live/5022699/64k.mp3
    ```
    错误: HTTP 404
 
-48. Huzhou Comprehensive Broadcasting 105.0
+37. Huizhou Comprehensive Broadcasting 100.0
    地址:
    ```text
-   https://lhttp.qingting.fm/live/2810/64k.mp3
+   https://lhttp.qtfm.cn/live/5016/64k.mp3
    ```
    错误: This operation was aborted
 
-49. Jiangxi Fashion Radio
+38. Jiangxi Radio and Television Station Literary Music Broadcasting
    地址:
    ```text
-   http://lhttp.qingting.fm/live/20500092/64k.mp3
+   http://lhttp.qingting.fm/live/1802/64k.mp3
    ```
    错误: This operation was aborted
 
-50. Jimei People's Broadcasting Station 89.2
+39. Kids Talk Radio China
    地址:
    ```text
-   http://lhttp.qingting.fm/live/5022479/64k.mp3
+   https://stream-177.surfernetwork.com/rzn7m1uhfanuv
    ```
    错误: This operation was aborted
 
-51. Kunming Comprehensive Broadcasting 100.8
+40. Kuitun Comprehensive Broadcasting 101.9
    地址:
    ```text
-   https://lhttp.qtfm.cn/live/1934/64k.mp3
+   https://lhttp.qtfm.cn/live/20500121/64k.mp3
    ```
    错误: This operation was aborted
 
-52. Langfang Opera Radio 105.0
+41. Kunming Elderly Radio 105.0
    地址:
    ```text
-   http://lhttp.qingting.fm/live/20211678/64k.mp3
+   https://lhttp.qtfm.cn/live/1937/64k.mp3
    ```
    错误: This operation was aborted
 
-53. Laoshan Hearing The Good Times 92.1
+42. Langzhong Comprehensive Broadcasting
    地址:
    ```text
-   http://lhttp.qingting.fm/live/20212426/64k.mp3
+   https://lhttp.qtfm.cn/live/20500020/64k.mp3
    ```
    错误: This operation was aborted
 
-54. Lhasa Comprehensive Broadcasting
+43. Liuzhou Traffic Broadcasting 99.1
    地址:
    ```text
-   http://lhttp.qingting.fm/live/5022138/64k.mp3
+   http://lhttp.qingting.fm/live/20571/64k.mp3
    ```
-   错误: This operation was aborted
+   错误: HTTP 404
 
-55. Lianjiang Radio Station 92.3
+44. Liuzhou Comprehensive Broadcasting 102.9
    地址:
    ```text
-   https://lhttp.qingting.fm/live/20211578/64k.mp3
+   http://lhttp.qingting.fm/live/21043/64k.mp3
    ```
-   错误: This operation was aborted
+   错误: HTTP 404
 
-56. Liaoning Radio and Television Station Life Broadcast 103.4
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/1102/64k.mp3
-   ```
-   错误: This operation was aborted
-
-57. Loudi Comprehensive Radio 98.0/107.2
+45. Loudi Comprehensive Radio 98.0/107.2
    地址:
    ```text
    https://lhttp.qingting.fm/live/21213/64k.mp3
    ```
    错误: HTTP 404
 
-58. Luzhou Agricultural Economic Life Broadcasting
+46. Nantong Tongzhou District Radio Station
    地址:
    ```text
-   http://lhttp.qingting.fm/live/5021565/64k.mp3
+   http://lhttp.qingting.fm/live/20211586/64k.mp3?
    ```
    错误: This operation was aborted
 
-59. Ninghai People's Broadcasting Station
+47. Public Security County Comprehensive Broadcasting
    地址:
    ```text
-   https://lhttp.qingting.fm/live/5022406/64k.mp3
+   https://lhttp.qtfm.cn/live/5063/64k.mp3
    ```
    错误: This operation was aborted
 
-60. Ningsia Music Radio 104.7
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/15318294/64k.mp3
-   ```
-   错误: This operation was aborted
-
-61. Qingyuan Comprehensive Broadcasting 88.7
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/15318668/64k.mp3
-   ```
-   错误: This operation was aborted
-
-62. Qujing Traffic Radio 91.0
+48. Qujing Traffic Radio 91.0
    地址:
    ```text
    http://live.xmcdn.com/live/2015/64.m3u8
    ```
    错误: not an HLS playlist
 
-63. Shahe City Radio Station 104.0
+49. Shaoyang Comprehensive Broadcasting 95.4
    地址:
    ```text
-   https://lhttp.qtfm.cn/live/5022484/64k.mp3
+   http://lhttp.qingting.fm/live/20148/64k.mp3
    ```
    错误: This operation was aborted
 
-64. Shansi News Radio 101.8
+50. Southern News Comprehensive 95.3
    地址:
    ```text
-   http://lhttp.qingting.fm/live/20491/64k.mp3
+   https://lhttp.qingting.fm/live/20525/64k.mp3
    ```
    错误: This operation was aborted
 
-65. Shenyang Classic Music Radio 98.6
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/5022520/64k.mp3
-   ```
-   错误: This operation was aborted
-
-66. Southwest Guizhou Transportation and Tourism Broadcasting 88.3
+51. Southwest Guizhou Transportation and Tourism Broadcasting 88.3
    地址:
    ```text
    https://lhttp.qingting.fm/live/5045/64k.mp3
    ```
    错误: This operation was aborted
 
-67. Suyu People's Broadcasting Station 106.3
+52. Suyu People's Broadcasting Station 106.3
    地址:
    ```text
    https://lhttp.qingting.fm/live/5005/64k.mp3
    ```
    错误: This operation was aborted
 
-68. Suzhou Literature and Art Broadcasting
-   地址:
-   ```text
-   https://lhttp.qtfm.cn/live/5022400/64k.mp3
-   ```
-   错误: This operation was aborted
-
-69. Suzhou People's Broadcasting Station 106.6
+53. Suzhou People's Broadcasting Station 106.6
    地址:
    ```text
    https://lhttp.qingting.fm/live/15318602/64k.mp3
    ```
    错误: This operation was aborted
 
-70. Taiyuan Music Radio 102.6
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/1185/64k.mp3
-   ```
-   错误: This operation was aborted
-
-71. Taizhou Comprehensive Broadcasting
+54. Taizhou Comprehensive Broadcasting
    地址:
    ```text
    https://lhttp.qingting.fm/live/1145/64k.mp3
    ```
    错误: This operation was aborted
 
-72. Taizhou Music Broadcasting
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/1144/64k.mp3
-   ```
-   错误: This operation was aborted
-
-73. Taizhou Traffic Broadcasting 102.7
+55. Taizhou Traffic Broadcasting 102.7
    地址:
    ```text
    https://lhttp.qingting.fm/live/1146/64k.mp3
    ```
    错误: This operation was aborted
 
-74. Tangshan Comprehensive Broadcasting
-   地址:
-   ```text
-   https://lhttp.qtfm.cn/live/1657/64k.mp3
-   ```
-   错误: This operation was aborted
-
-75. The Sound of Quanzhou Erythrina 105.9
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/5022360/64k.mp3
-   ```
-   错误: This operation was aborted
-
-76. The Voice of Tongzi Loushan 101.2
-   地址:
-   ```text
-   https://lhttp.qtfm.cn/live/20212410/64k.mp3
-   ```
-   错误: This operation was aborted
-
-77. Tongren Traffic and Tourism Broadcasting
+56. Tongren Traffic and Tourism Broadcasting
    地址:
    ```text
    https://lhttp.qingting.fm/live/20211615/64k.mp3
    ```
    错误: This operation was aborted
 
-78. Urumqi Midong District People's Broadcasting Station
+57. Tongzhou People's Broadcasting Station-2 Sunshine Broadcasting
+   地址:
+   ```text
+   http://lhttp.qingting.fm/live/20211586/64k.mp3
+   ```
+   错误: This operation was aborted
+
+58. Urumqi Midong District People's Broadcasting Station
    地址:
    ```text
    http://lhttp.qingting.fm/live/21001/64k.mp3
    ```
-   错误: This operation was aborted
+   错误: HTTP 404
 
-79. Urumqi Traffic Radio 97.4
-   地址:
-   ```text
-   https://lhttp.qtfm.cn/live/1919/64k.mp3
-   ```
-   错误: This operation was aborted
-
-80. Urumqi Uighur Radio
+59. Urumqi Uighur Radio
    地址:
    ```text
    https://lhttp.qtfm.cn/live/1923/64k.mp3
    ```
    错误: This operation was aborted
 
-81. Voice of Hubei 774/104.6
-   地址:
-   ```text
-   https://lhttp.qingting.fm/live/1303/64k.mp3
-   ```
-   错误: This operation was aborted
-
-82. Voice of Ruzhou
+60. Voice of Ruzhou
    地址:
    ```text
    https://lhttp.qtfm.cn/live/5022650/64k.mp3
    ```
    错误: HTTP 404
 
-83. Wenling People's Broadcasting 103.6
+61. Voice of Xijiang
    地址:
    ```text
-   http://lhttp.qingting.fm/live/4567/64k.mp3
+   https://lhttp.qingting.fm/live/5022379/64k.mp3
+   ```
+   错误: HTTP 404
+
+62. Xiamen Comprehensive Broadcasting
+   地址:
+   ```text
+   http://lhttp.qingting.fm/live/1737/64k.mp3
    ```
    错误: This operation was aborted
 
-84. Wuchuan Comprehensive Broadcasting
+63. Xiangzhou People's Broadcasting Station 89.0
    地址:
    ```text
-   https://lhttp.qtfm.cn/live/20211643/64k.mp3
+   https://lhttp.qingting.fm/live/20500108/64k.mp3
    ```
    错误: This operation was aborted
 
-85. Xianju Private Car Radio 101.0
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/5021908/64k.mp3
-   ```
-   错误: This operation was aborted
-
-86. Xinxiang Traffic Broadcasting 107.7
+64. Xinxiang Traffic Broadcasting 107.7
    地址:
    ```text
    https://lhttp.qtfm.cn/live/1229/64k.mp3
    ```
    错误: This operation was aborted
 
-87. Xuchang Comprehensive Broadcasting 106.0/1287
+65. Xuancheng Comprehensive Broadcasting 1170/100.6
+   地址:
+   ```text
+   https://lhttp.qingting.fm/live/5022/64k.mp3
+   ```
+   错误: This operation was aborted
+
+66. Xuchang Comprehensive Broadcasting 106.0/1287
    地址:
    ```text
    https://lhttp.qtfm.cn/live/5022092/64k.mp3
    ```
    错误: This operation was aborted
 
-88. Xuzhou Rural Radio 105.0
+67. Xuzhou Traffic Broadcasting 103.3
    地址:
    ```text
-   https://lhttp.qingting.fm/live/20211623/64k.mp3
+   https://lhttp.qingting.fm/live/4924/64k.mp3
    ```
    错误: This operation was aborted
 
-89. Yanji Traffic Sound 91.4
+68. Yiyang Comprehensive Broadcasting
    地址:
    ```text
-   http://lhttp.qingting.fm/live/15318331/64k.mp3
+   https://lhttp.qingting.fm/live/20314/64k.mp3
    ```
    错误: This operation was aborted
 
-90. Zhenjiang Comprehensive Broadcasting 104.0
+69. Youxi People's Broadcasting Station 106.6
+   地址:
+   ```text
+   http://lhttp.qingting.fm/live/5022498/64k.mp3
+   ```
+   错误: HTTP 404
+
+70. Zhenjiang Comprehensive Broadcasting 104.0
    地址:
    ```text
    https://lhttp.qtfm.cn/live/3984/64k.mp3
    ```
    错误: This operation was aborted
 
-91. Zhuozhou People's Broadcasting Station 95.9
-   地址:
-   ```text
-   http://lhttp.qingting.fm/live/20211619/64k.mp3
-   ```
-   错误: This operation was aborted
-
-92. Zigong Comprehensive Broadcasting 97.7
-   地址:
-   ```text
-   https://lhttp.qtfm.cn/live/20207784/64k.mp3
-   ```
-   错误: This operation was aborted
-
-93. China Guangdong Folks Network
+71. China Guangdong Folks Network
    地址:
    ```text
    http://n14.rcs.revma.com/k6q5h6yy2tzuv?rj-ttl=5&rj-tok=AAABfdt5__oAJkwOwvD71EY6bw
+   ```
+   错误: This operation was aborted
+
+72. UFO Network 92.1
+   地址:
+   ```text
+   http://n05a-eu.rcs.revma.com/4yevzvbeewzuv.m4a?1616990709=&rj-tok=AAABfdqxI7cAD9NeeVarQoQ0NQ&rj-ttl=5
    ```
    错误: This operation was aborted
