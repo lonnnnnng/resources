@@ -1181,24 +1181,6 @@
   "whitelist": [],
   "local": [
     {
-      "name": "江苏卫视",
-      "url": "http://101.66.198.104:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/江苏卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "江苏卫视",
-      "url": "http://101.66.198.56:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/江苏卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "江苏卫视",
-      "url": "http://8.138.7.223/tv/jsws4k.php",
-      "logo": "https://gitee.com/suxuang/logo/raw/master/mylogo/江苏卫视4K.png",
-      "group": "📡卫视"
-    },
-    {
       "name": "河北卫视",
       "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北卫视.png",
@@ -1206,19 +1188,7 @@
     },
     {
       "name": "河北卫视",
-      "url": "http://101.66.194.243:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "河北卫视",
       "url": "http://222.223.41.27:8888/hls/16/index.m3u8",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "河北卫视",
-      "url": "http://101.66.195.168:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/河北卫视.png",
       "group": "📡卫视"
     },
@@ -1302,24 +1272,6 @@
     },
     {
       "name": "浙江卫视",
-      "url": "http://101.66.195.168:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/浙江卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "浙江卫视",
-      "url": "http://101.66.198.104:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/浙江卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "浙江卫视",
-      "url": "http://101.66.194.243:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/浙江卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "浙江卫视",
       "url": "http://107.150.60.122/live/zjwshd.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/浙江卫视.png",
       "group": "📡卫视"
@@ -1329,18 +1281,6 @@
       "url": "http://38.75.136.137:98/gslb/dsdqbv/zjws4k.m3u8?auth=test20251009",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/浙江卫视.png",
       "group": "📡卫视"
-    },
-    {
-      "name": "CCTV-1",
-      "url": "http://101.66.194.149:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-1",
-      "url": "http://101.66.198.154:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png",
-      "group": "📺央视"
     },
     {
       "name": "CCTV-1",
@@ -1355,36 +1295,6 @@
       "group": "📺央视"
     },
     {
-      "name": "CCTV-1",
-      "url": "http://101.66.194.243:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-2",
-      "url": "http://101.66.198.104:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-2",
-      "url": "http://101.66.198.56:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-2",
-      "url": "http://101.66.194.243:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-2",
-      "url": "http://101.66.194.149:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png",
-      "group": "📺央视"
-    },
-    {
       "name": "CCTV-2",
       "url": "http://113.90.154.189:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png",
@@ -1394,30 +1304,6 @@
       "name": "CCTV-3",
       "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
       "logo": "",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-3",
-      "url": "http://101.66.199.59:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-3",
-      "url": "http://101.66.194.243:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-3",
-      "url": "http://101.66.198.104:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-3",
-      "url": "http://101.66.198.56:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png",
       "group": "📺央视"
     },
     {
@@ -1458,50 +1344,8 @@
     },
     {
       "name": "CCTV-5",
-      "url": "http://101.66.194.243:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-5",
       "url": "http://122.136.195.178:8085/hls/5/index.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-5",
-      "url": "http://101.66.194.149:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-5",
-      "url": "http://101.66.195.168:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-6",
-      "url": "http://101.66.195.168:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-6",
-      "url": "http://101.66.199.59:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-6",
-      "url": "http://101.66.194.243:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-6",
-      "url": "http://101.66.198.56:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png",
       "group": "📺央视"
     },
     {
@@ -1518,38 +1362,8 @@
     },
     {
       "name": "CCTV-7",
-      "url": "http://101.66.199.59:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-7",
       "url": "http://221.226.51.220:50081/newlive/live/hls/8/live.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-7",
-      "url": "http://101.66.198.154:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-7",
-      "url": "http://101.66.194.243:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-8",
-      "url": "http://101.66.194.243:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-8",
-      "url": "http://101.66.199.59:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png",
       "group": "📺央视"
     },
     {
@@ -1559,69 +1373,9 @@
       "group": "📺央视"
     },
     {
-      "name": "CCTV-8",
-      "url": "http://101.66.198.56:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-8",
-      "url": "http://101.66.195.168:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV8.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-9",
-      "url": "http://101.66.194.149:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-9",
-      "url": "http://101.66.198.154:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-9",
-      "url": "http://101.66.198.104:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png",
-      "group": "📺央视"
-    },
-    {
       "name": "CCTV-9",
       "url": "http://122.136.195.178:8085/hls/9/index.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-9",
-      "url": "http://101.66.194.243:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-10",
-      "url": "http://101.66.194.243:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV10.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-10",
-      "url": "http://101.66.194.149:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV10.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-10",
-      "url": "http://101.66.195.168:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV10.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-10",
-      "url": "http://101.66.198.56:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV10.png",
       "group": "📺央视"
     },
     {
@@ -1631,87 +1385,9 @@
       "group": "📺央视"
     },
     {
-      "name": "CCTV-11",
-      "url": "http://101.66.194.149:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-11",
-      "url": "http://101.66.198.104:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-11",
-      "url": "http://101.66.199.59:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-11",
-      "url": "http://101.66.195.168:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-11",
-      "url": "http://101.66.198.154:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png",
-      "group": "📺央视"
-    },
-    {
       "name": "CCTV-12",
       "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
       "logo": "",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-12",
-      "url": "http://101.66.198.154:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV12.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-12",
-      "url": "http://101.66.195.168:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV12.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-12",
-      "url": "http://101.66.194.149:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV12.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-12",
-      "url": "http://101.66.199.59:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV12.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-13",
-      "url": "http://101.66.194.149:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-13",
-      "url": "http://101.66.195.168:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-13",
-      "url": "http://101.66.194.243:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-13",
-      "url": "http://101.66.198.154:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV13.png",
       "group": "📺央视"
     },
     {
@@ -1728,56 +1404,8 @@
     },
     {
       "name": "CCTV-14",
-      "url": "http://101.66.199.59:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-14",
-      "url": "http://101.66.194.149:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-14",
-      "url": "http://101.66.198.56:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-14",
       "url": "http://222.223.41.27:8888/hls/14/index.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-15",
-      "url": "http://101.66.198.56:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-15",
-      "url": "http://101.66.198.154:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-15",
-      "url": "http://101.66.198.104:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-15",
-      "url": "http://101.66.194.149:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-15",
-      "url": "http://101.66.194.243:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png",
       "group": "📺央视"
     },
     {
@@ -1860,12 +1488,6 @@
     },
     {
       "name": "北京卫视",
-      "url": "http://101.66.198.56:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/北京卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "北京卫视",
       "url": "http://198.204.228.26/live/bjwshd.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/北京卫视.png",
       "group": "📡卫视"
@@ -1890,32 +1512,8 @@
     },
     {
       "name": "湖南卫视",
-      "url": "http://101.66.198.56:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖南卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "湖南卫视",
       "url": "http://192.151.150.154/live/hnws4k.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖南卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "东方卫视",
-      "url": "http://101.66.198.104:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/东方卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "东方卫视",
-      "url": "http://101.66.195.168:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/东方卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "东方卫视",
-      "url": "http://101.66.194.243:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/东方卫视.png",
       "group": "📡卫视"
     },
     {
@@ -1939,12 +1537,6 @@
     {
       "name": "四川卫视",
       "url": "http://101.66.198.104:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/四川卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "四川卫视",
-      "url": "http://180.113.167.105:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/四川卫视.png",
       "group": "📡卫视"
     },
@@ -2064,26 +1656,8 @@
     },
     {
       "name": "广西卫视",
-      "url": "http://101.66.198.154:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/广西卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "广西卫视",
-      "url": "http://101.66.195.168:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/广西卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "广西卫视",
       "url": "http://45.192.97.170:8880/play/265887.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/广西卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "江西卫视",
-      "url": "http://101.66.199.59:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/江西卫视.png",
       "group": "📡卫视"
     },
     {
@@ -2117,30 +1691,6 @@
       "group": "📡卫视"
     },
     {
-      "name": "湖北卫视",
-      "url": "http://101.66.198.154:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖北卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "湖北卫视",
-      "url": "http://101.66.198.56:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖北卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "湖北卫视",
-      "url": "http://101.66.195.168:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖北卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "山西卫视",
-      "url": "http://101.66.198.104:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/山西卫视.png",
-      "group": "📡卫视"
-    },
-    {
       "name": "山西卫视",
       "url": "http://101.66.194.149:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/山西卫视.png",
@@ -2171,24 +1721,6 @@
       "group": "📡卫视"
     },
     {
-      "name": "东南卫视",
-      "url": "http://101.66.198.154:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/东南卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "贵州卫视",
-      "url": "http://101.66.198.154:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/贵州卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "贵州卫视",
-      "url": "http://101.66.194.243:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/贵州卫视.png",
-      "group": "📡卫视"
-    },
-    {
       "name": "贵州卫视",
       "url": "http://198.204.228.26/live/gzwshd.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/贵州卫视.png",
@@ -2198,24 +1730,6 @@
       "name": "贵州卫视",
       "url": "http://45.192.97.170:8880/play/265888.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/贵州卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "辽宁卫视",
-      "url": "http://101.66.194.243:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/辽宁卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "辽宁卫视",
-      "url": "http://101.66.199.59:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/辽宁卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "辽宁卫视",
-      "url": "http://101.66.195.168:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/辽宁卫视.png",
       "group": "📡卫视"
     },
     {
@@ -2670,18 +2184,6 @@
     },
     {
       "name": "CCTV-7",
-      "url": "http://101.66.195.168:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-7",
-      "url": "http://101.66.198.56:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png",
-      "group": "📺央视"
-    },
-    {
-      "name": "CCTV-7",
       "url": "http://121.57.88.206:898/hls/7/index.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV7.png",
       "group": "📺央视"
@@ -2849,12 +2351,6 @@
       "group": "📡卫视"
     },
     {
-      "name": "湖南卫视",
-      "url": "http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/湖南卫视.png",
-      "group": "📡卫视"
-    },
-    {
       "name": "东方卫视",
       "url": "http://198.204.228.26/live/dfwshd.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/东方卫视.png",
@@ -3000,12 +2496,6 @@
     },
     {
       "name": "黑龙江卫视",
-      "url": "http://101.66.194.243:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/黑龙江卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "黑龙江卫视",
       "url": "http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/黑龙江卫视.png",
       "group": "📡卫视"
@@ -3013,12 +2503,6 @@
     {
       "name": "陕西卫视",
       "url": "http://173.208.212.130:8181/1080p/snwshd.m3u8",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/陕西卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "陕西卫视",
-      "url": "http://101.66.198.154:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/陕西卫视.png",
       "group": "📡卫视"
     },
@@ -3114,12 +2598,6 @@
     },
     {
       "name": "云南卫视",
-      "url": "http://101.66.195.168:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/云南卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "云南卫视",
       "url": "http://192.151.150.154/live/ynwshd.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/云南卫视.png",
       "group": "📡卫视"
@@ -3145,12 +2623,6 @@
     {
       "name": "云南卫视",
       "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8",
-      "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/云南卫视.png",
-      "group": "📡卫视"
-    },
-    {
-      "name": "云南卫视",
-      "url": "http://45.192.97.170:8880/play/265901.m3u8",
       "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/云南卫视.png",
       "group": "📡卫视"
     },
