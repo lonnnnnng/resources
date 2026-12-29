@@ -1,5 +1,13 @@
 [
   {
+    "title": "声东击西",
+    "url": "https://feeds.fireside.fm/shengdongjixi/rss"
+  },
+  {
+    "title": "What's Next｜科技早知道",
+    "url": "https://feeds.fireside.fm/guiguzaozhidao/rss"
+  },
+  {
     "title": "一天世界",
     "url": "https://yitianshijie.net/episodes/feed.xml"
   },
@@ -24,8 +32,20 @@
     "url": "https://proxy.wavpub.com/caffebreve.xml"
   },
   {
+    "title": "商业就是这样",
+    "url": "https://feeds.fireside.fm/thatisbiz/rss"
+  },
+  {
     "title": "晚点聊 LateTalk",
     "url": "https://feeds.fireside.fm/latetalk/rss"
+  },
+  {
+    "title": "硅谷101",
+    "url": "https://feeds.fireside.fm/sv101/rss"
+  },
+  {
+    "title": "随机波动StochasticVolatility",
+    "url": "https://feeds.fireside.fm/stovol/rss"
   },
   {
     "title": "边角聊",
@@ -64,10 +84,6 @@
     "url": "https://ltsoj.com/podcast.xml"
   },
   {
-    "title": "港識多史｜香港歷史社會研究社",
-    "url": "https://anchor.fm/s/d0493934/podcast/rss"
-  },
-  {
     "title": "东谈西论",
     "url": "https://www.omnycontent.com/d/playlist/d9486183-3dd4-4ad6-aebe-a4c1008455d5/d14a562d-2c6f-465d-80d2-ae44009af53e/77c8885e-9b24-4fb4-a01c-ae44009bc0f1/podcast.rss"
   },
@@ -104,10 +120,6 @@
     "url": "https://www.ximalaya.com/album/41317943.xml"
   },
   {
-    "title": "花花局外人",
-    "url": "https://www.ximalaya.com/album/20341384.xml"
-  },
-  {
     "title": "西四五条",
     "url": "https://www.ximalaya.com/album/8767520.xml"
   },
@@ -122,14 +134,6 @@
   {
     "title": "TIANYU2FM— 对谈未知领域",
     "url": "https://feeds.fireside.fm/tianyu2/rss"
-  },
-  {
-    "title": "蘑菇食堂 - 韓劇、韓綜 Fan心聊",
-    "url": "https://open.firstory.me/rss/user/ckiobtbtwcoqv08505mkge1kg"
-  },
-  {
-    "title": "尼我喝牛奶：你的次文化指南",
-    "url": "https://open.firstory.me/rss/user/cjyqpmw8l2qci07437m3pfqe6"
   },
   {
     "title": "宇宙乘客",

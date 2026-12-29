@@ -1,6 +1,6 @@
 # 片库视频源 lite 检测报告
 
-生成时间: 2026-12-29T06:21:11.250Z
+生成时间: 2026-12-29T06:23:21.206Z
 
 总数: 29
 可用: 22
@@ -12,38 +12,38 @@
 采样规则: 取该源列表首条带 m3u8 直链的内容（多线路时优先选 m3u8 线路），
 解析多码率列表后取码率最高一路，下载首个视频分片实测带宽。
 
-已测速: 11/22
-速度中位数: 77 KB/s
-最快: 319 KB/s
-最慢: 26 KB/s
+已测速: 6/22
+速度中位数: 2.1 MB/s
+最快: 2.5 MB/s
+最慢: 555 KB/s
 
 | # | 源 | 类型 | 速度 | 分片耗时 | 采样内容 | 采样主机 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | 西瓜资源 | lite | 319 KB/s | 1003ms | 针线缘 · 第01集 | svip.xgplay20.com |
-| 2 | 爱奇艺 | lite | 269 KB/s | 1011ms | 新人教练金软景2 · 第01集 | play.ly166.com:65 |
-| 3 | 魔都资源 | lite | 160 KB/s | 1100ms | 全民星攻略 · 第20240101期 | play.modujx12.com |
-| 4 | 360资源 | lite | 141 KB/s | 1009ms | 宝岛西米乐 · 第01集 | vod1.maowushi.com |
-| 5 | 魔都动漫 | lite | 131 KB/s | 1095ms | 全民星攻略 · 第20240101期 | play.modujx12.com |
-| 6 | 虎牙资源 | lite | 77 KB/s | 1038ms | 僵尸搜寻中 · 第1集 | 1080p.huyall.com |
-| 7 | 如意资源 | lite | 46 KB/s | 1038ms | 孤勇者2026 · 第01集 | svip.ryiplay18.com |
-| 8 | iKun资源 | lite | 33 KB/s | 1474ms | 一年一度笑声大会 · 第20261210期后台探班 | bfikuncdn.com |
-| 9 | 金鹰点播 | lite | 30 KB/s | 1610ms | 僵尸搜寻中 · 第1集 | hd.kuktxu.com |
-| 10 | 红牛资源 | lite | 29 KB/s | 1089ms | 12月28日26-27赛季英超联赛曼联vs诺丁汉森林 · 正片 | hn.bfvvs.com |
-| 11 | 暴风资源 | lite | 26 KB/s | 1831ms | 家庭关系证明书 · 第1集 | v.fengbao14.com |
+| 1 | 虎牙资源 | lite | 2.5 MB/s | 333ms | 妈妈发疯了 · 第1集 | 1080p.huyall.com |
+| 2 | 魔都资源 | lite | 2.4 MB/s | 367ms | 宝岛西米乐 · 第01集 | play.modujx11.com |
+| 3 | 如意资源 | lite | 2.1 MB/s | 378ms | 我的血腥情人节[电影解说] · HD中字 | svip.ryiplay20.com |
+| 4 | 魔都动漫 | lite | 1.7 MB/s | 301ms | 全民星攻略 · 第20240101期 | play.modujx12.com |
+| 5 | 爱奇艺 | lite | 799 KB/s | 1001ms | 新人教练金软景2 · 第01集 | play.ly166.com:65 |
+| 6 | 暴风资源 | lite | 555 KB/s | 328ms | 家庭关系证明书 · 第1集 | v.fengbao14.com |
 
-### 未测出 (11)
+### 未测出 (16)
 
-- 电影天堂 — playlist HTTP 403
-- 非凡资源 — playlist HTTP 403
-- 光速资源 — terminated
-- 豪华资源 — terminated
-- 极速资源 — terminated
-- 量子影视 — playlist HTTP 404
-- 量子资源 — playlist HTTP 404
-- 速播资源 — terminated
-- 新浪资源 — terminated
-- 优质资源 — playlist HTTP 403
-- U酷影视 — playlist HTTP 403
+- 360资源 — This operation was aborted
+- 电影天堂 — This operation was aborted
+- 非凡资源 — This operation was aborted
+- 光速资源 — fetch failed
+- 豪华资源 — fetch failed / This operation was aborted
+- 红牛资源 — This operation was aborted
+- 极速资源 — fetch failed / This operation was aborted
+- 金鹰点播 — This operation was aborted
+- 量子影视 — playlist HTTP 404 / This operation was aborted
+- 量子资源 — This operation was aborted
+- 速播资源 — fetch failed / This operation was aborted
+- 西瓜资源 — This operation was aborted
+- 新浪资源 — fetch failed
+- 优质资源 — This operation was aborted
+- iKun资源 — This operation was aborted
+- U酷影视 — This operation was aborted / playlist HTTP 403
 
 ## 搜索不可用
 
@@ -77,7 +77,7 @@
    ```
    错误: JSON 解析失败: SyntaxError: Unexpected token '暂', "暂不支持搜索" is not valid JSON
    阶段: 搜索检测
-   HTTP: 200
+   HTTP: 200 OK
    检测地址:
    ```text
    https://suoniapi.com/api.php/provide/vod?ac=videolist&pg=1&wd=%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9
@@ -94,7 +94,7 @@
    ```
    错误: JSON 解析失败: SyntaxError: Unexpected token '暂', "暂不支持搜索" is not valid JSON
    阶段: 搜索检测
-   HTTP: 200
+   HTTP: 200 OK
    检测地址:
    ```text
    https://api.wsyzy.net/api.php/provide/vod?ac=videolist&pg=1&wd=%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9
@@ -109,9 +109,9 @@
    ```text
    https://api.maoyanapi.top/api.php/provide/vod
    ```
-   错误: HTTP 500
+   错误: HTTP 500 Internal Server Error
    阶段: 列表检测
-   HTTP: 500
+   HTTP: 500 Internal Server Error
    检测地址:
    ```text
    https://api.maoyanapi.top/api.php/provide/vod?ac=videolist&pg=1
@@ -170,7 +170,7 @@
    ```
    错误: JSON 解析失败: SyntaxError: Unexpected token '暂', "暂不支持搜索" is not valid JSON
    阶段: 搜索检测
-   HTTP: 200
+   HTTP: 200 OK
    检测地址:
    ```text
    https://api.niuniuzy.me/api.php/provide/vod?ac=videolist&pg=1&wd=%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9
