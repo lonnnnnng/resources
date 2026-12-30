@@ -1,6 +1,6 @@
 # 片库视频源 lite 检测报告
 
-生成时间: 2026-12-29T06:23:21.206Z
+生成时间: 2026-12-30T00:37:54.093Z
 
 总数: 29
 可用: 22
@@ -12,38 +12,38 @@
 采样规则: 取该源列表首条带 m3u8 直链的内容（多线路时优先选 m3u8 线路），
 解析多码率列表后取码率最高一路，下载首个视频分片实测带宽。
 
-已测速: 6/22
-速度中位数: 2.1 MB/s
-最快: 2.5 MB/s
-最慢: 555 KB/s
+已测速: 3/22
+速度中位数: 3.8 MB/s
+最快: 17.5 MB/s
+最慢: 3.7 MB/s
 
 | # | 源 | 类型 | 速度 | 分片耗时 | 采样内容 | 采样主机 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | 虎牙资源 | lite | 2.5 MB/s | 333ms | 妈妈发疯了 · 第1集 | 1080p.huyall.com |
-| 2 | 魔都资源 | lite | 2.4 MB/s | 367ms | 宝岛西米乐 · 第01集 | play.modujx11.com |
-| 3 | 如意资源 | lite | 2.1 MB/s | 378ms | 我的血腥情人节[电影解说] · HD中字 | svip.ryiplay20.com |
-| 4 | 魔都动漫 | lite | 1.7 MB/s | 301ms | 全民星攻略 · 第20240101期 | play.modujx12.com |
-| 5 | 爱奇艺 | lite | 799 KB/s | 1001ms | 新人教练金软景2 · 第01集 | play.ly166.com:65 |
-| 6 | 暴风资源 | lite | 555 KB/s | 328ms | 家庭关系证明书 · 第1集 | v.fengbao14.com |
+| 1 | 如意资源 | lite | 17.5 MB/s | 57ms | 妓疗师 · 第01集 | svip.ryiplay18.com |
+| 2 | 魔都资源 | lite | 3.8 MB/s | 66ms | 金潮 · 第01集 | play.modujx17.com |
+| 3 | 魔都动漫 | lite | 3.7 MB/s | 67ms | 金潮 · 第01集 | play.modujx17.com |
 
-### 未测出 (16)
+### 未测出 (19)
 
 - 360资源 — This operation was aborted
+- 爱奇艺 — This operation was aborted
+- 暴风资源 — This operation was aborted
 - 电影天堂 — This operation was aborted
 - 非凡资源 — This operation was aborted
-- 光速资源 — fetch failed
-- 豪华资源 — fetch failed / This operation was aborted
+- 光速资源 — This operation was aborted / fetch failed
+- 豪华资源 — fetch failed
 - 红牛资源 — This operation was aborted
-- 极速资源 — fetch failed / This operation was aborted
+- 虎牙资源 — fetch failed
+- 极速资源 — This operation was aborted
 - 金鹰点播 — This operation was aborted
-- 量子影视 — playlist HTTP 404 / This operation was aborted
+- 量子影视 — playlist HTTP 404
 - 量子资源 — This operation was aborted
-- 速播资源 — fetch failed / This operation was aborted
-- 西瓜资源 — This operation was aborted
-- 新浪资源 — fetch failed
-- 优质资源 — This operation was aborted
+- 速播资源 — This operation was aborted / fetch failed
+- 西瓜资源 — This operation was aborted / segment HTTP 404
+- 新浪资源 — This operation was aborted / fetch failed
+- 优质资源 — playlist HTTP 403
 - iKun资源 — This operation was aborted
-- U酷影视 — This operation was aborted / playlist HTTP 403
+- U酷影视 — This operation was aborted
 
 ## 搜索不可用
 
