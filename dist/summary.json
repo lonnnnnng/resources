@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:37:54.093Z",
+  "generatedAt": "2026-12-31T00:27:37.820Z",
   "video": {
     "lite": {
       "total": 29,
@@ -16,18 +16,18 @@
   },
   "live": {
     "total": 243,
-    "ok": 168,
-    "failed": 17,
-    "skipped": 58
+    "ok": 172,
+    "failed": 7,
+    "skipped": 64
   },
   "radio": {
     "total": 1123,
-    "ok": 969,
-    "failed": 154
+    "ok": 1038,
+    "failed": 85
   },
   "podcast": {
     "total": 56,
-    "ok": 52,
-    "failed": 4
+    "ok": 51,
+    "failed": 5
   }
 }

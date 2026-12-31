@@ -1,6 +1,6 @@
 # 片库视频源 lite 检测报告
 
-生成时间: 2026-12-30T00:37:54.093Z
+生成时间: 2026-12-31T00:27:37.820Z
 
 总数: 29
 可用: 22
@@ -12,38 +12,38 @@
 采样规则: 取该源列表首条带 m3u8 直链的内容（多线路时优先选 m3u8 线路），
 解析多码率列表后取码率最高一路，下载首个视频分片实测带宽。
 
-已测速: 3/22
-速度中位数: 3.8 MB/s
-最快: 17.5 MB/s
-最慢: 3.7 MB/s
+已测速: 5/22
+速度中位数: 3.4 MB/s
+最快: 4.2 MB/s
+最慢: 2.3 MB/s
 
 | # | 源 | 类型 | 速度 | 分片耗时 | 采样内容 | 采样主机 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | 如意资源 | lite | 17.5 MB/s | 57ms | 妓疗师 · 第01集 | svip.ryiplay18.com |
-| 2 | 魔都资源 | lite | 3.8 MB/s | 66ms | 金潮 · 第01集 | play.modujx17.com |
-| 3 | 魔都动漫 | lite | 3.7 MB/s | 67ms | 金潮 · 第01集 | play.modujx17.com |
+| 1 | 金鹰点播 | lite | 4.2 MB/s | 242ms | 野兽游戏第三季 · 第1期 | hd.kuktxu.com |
+| 2 | 红牛资源 | lite | 4.1 MB/s | 248ms | 野兽游戏第三季 · 第1期 | hn.bfvvs.com |
+| 3 | 如意资源 | lite | 3.4 MB/s | 293ms | 筑爱于心 · 第01集 | svip.ryiplay18.com |
+| 4 | 爱奇艺 | lite | 3.4 MB/s | 200ms | 明日乐园 · 第01集 | play.ly166.com:65 |
+| 5 | 魔都动漫 | lite | 2.3 MB/s | 235ms | 偏爱之恋第二季 · 第20261017期超前速递 | play.modujx17.com |
 
-### 未测出 (19)
+### 未测出 (17)
 
 - 360资源 — This operation was aborted
-- 爱奇艺 — This operation was aborted
-- 暴风资源 — This operation was aborted
+- 暴风资源 — This operation was aborted / playlist HTTP 404
 - 电影天堂 — This operation was aborted
-- 非凡资源 — This operation was aborted
+- 非凡资源 — This operation was aborted / playlist HTTP 403
 - 光速资源 — This operation was aborted / fetch failed
 - 豪华资源 — fetch failed
-- 红牛资源 — This operation was aborted
 - 虎牙资源 — fetch failed
-- 极速资源 — This operation was aborted
-- 金鹰点播 — This operation was aborted
+- 极速资源 — This operation was aborted / fetch failed
 - 量子影视 — playlist HTTP 404
-- 量子资源 — This operation was aborted
+- 量子资源 — This operation was aborted / playlist HTTP 404
+- 魔都资源 — This operation was aborted
 - 速播资源 — This operation was aborted / fetch failed
-- 西瓜资源 — This operation was aborted / segment HTTP 404
-- 新浪资源 — This operation was aborted / fetch failed
+- 西瓜资源 — segment HTTP 404
+- 新浪资源 — This operation was aborted
 - 优质资源 — playlist HTTP 403
 - iKun资源 — This operation was aborted
-- U酷影视 — This operation was aborted
+- U酷影视 — This operation was aborted / playlist HTTP 403
 
 ## 搜索不可用
 
