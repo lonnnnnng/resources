@@ -8,6 +8,14 @@
     "url": "https://feeds.fireside.fm/guiguzaozhidao/rss"
   },
   {
+    "title": "一天世界",
+    "url": "https://yitianshijie.net/episodes/feed.xml"
+  },
+  {
+    "title": "UX Coffee 设计咖",
+    "url": "https://uxcoffee.typlog.io/episodes/feed.xml"
+  },
+  {
     "title": "疯投圈",
     "url": "https://crazy.capital/feed"
   },
@@ -40,12 +48,20 @@
     "url": "https://feeds.fireside.fm/stovol/rss"
   },
   {
+    "title": "边角聊",
+    "url": "https://feeds.fireside.fm/leftovertalk/rss"
+  },
+  {
     "title": "一知半解",
     "url": "https://feeds.podshow.cn/smatter.xml"
   },
   {
     "title": "枫言枫语",
     "url": "https://justinyan.me/feed/podcast"
+  },
+  {
+    "title": "talich 闲侃",
+    "url": "https://talich.fm/episodes/feed.xml"
   },
   {
     "title": "不拘一格NeverMind",
@@ -124,16 +140,12 @@
     "url": "https://anchor.fm/s/3f94b8a0/podcast/rss"
   },
   {
+    "title": "一人有一个",
+    "url": "https://oneatatime.typlog.io/feed/audio.xml"
+  },
+  {
     "title": "TIANYU2FM— 对谈未知领域",
     "url": "https://feeds.fireside.fm/tianyu2/rss"
-  },
-  {
-    "title": "蘑菇食堂 - 韓劇、韓綜 Fan心聊",
-    "url": "https://open.firstory.me/rss/user/ckiobtbtwcoqv08505mkge1kg"
-  },
-  {
-    "title": "尼我喝牛奶：你的次文化指南",
-    "url": "https://open.firstory.me/rss/user/cjyqpmw8l2qci07437m3pfqe6"
   },
   {
     "title": "宇宙乘客",
