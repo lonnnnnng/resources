@@ -64,6 +64,11 @@
     "api": "https://cj.lzcaiji.com/api.php/provide/vod",
     "detail": "https://cj.lzcaiji.com"
   },
+  "www.maoyanzy.com": {
+    "name": "猫眼资源",
+    "api": "https://api.maoyanapi.top/api.php/provide/vod",
+    "detail": "https://www.maoyanzy.com"
+  },
   "caiji.moduapi.cc": {
     "name": "魔都动漫",
     "api": "https://caiji.moduapi.cc/api.php/provide/vod",
